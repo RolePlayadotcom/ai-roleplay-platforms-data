@@ -1,0 +1,10 @@
+App,Free option,Entry plan,Main or top plan,Adverts on free,Notes,row_source_urls,page_sources_note,checked,published_at
+Character.AI,Yes,c.ai lite $4.99,c.ai+ $9.99 ($94.99 a year),Yes,Only c.ai+ removes adverts; filter is the same on every plan,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+PolyBuzz,Yes,Shown in the app,Shown in the app,Not checked,Off both app stores; web still works,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+Chai,"Partly, metered",Premium $13.99 (reported),Ultra $29.99 (reported),Yes,Premium unlimited ends 11 January 2027,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+Janitor AI,Yes,Janitor+ $12.99 (reported),Same,Not checked,Or bring your own paid API key,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+SpicyChat,Yes,Get A Taste $5.95,I'm All In $29.95,Yes,Voice only on the top tier,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+RolePlaya,"Yes, 50 messages a day",Bit of a Playa $11.99 ($89.99 a year),Total Playa $21.99 ($189.99 a year),No,Day passes $2.49 to $8.99; no adverts on any plan,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+Kindroid,"No, one-time preview",About $13.99 on the web (reported),Higher add-on tiers,Not applicable,Calls and video use points on top,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+Nomi,"Yes, limited",Launch $9.99,Standard $15.99 ($99.99 a year),Not checked,Credit packs from $4.99,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/
+SillyTavern,Free software,$0,$0,No,You pay for your model or hardware,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/character-ai-alternative/

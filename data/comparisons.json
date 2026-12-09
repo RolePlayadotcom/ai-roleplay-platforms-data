@@ -1,0 +1,2140 @@
+{
+  "description": "Comparison tables from roleplaya.com guides, one entry per table, with the date each page was last checked.",
+  "tables": [
+    {
+      "page": "AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/ai-roleplay-long-term-memory/",
+      "checked": "2026-12-09",
+      "table": "What each site publishes about memory",
+      "file": "data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv",
+      "columns": [
+        "Product",
+        "Recent chat it keeps in view",
+        "Saved long-term memory",
+        "What you pay for more"
+      ],
+      "rows": [
+        {
+          "Product": "Kindroid",
+          "Recent chat it keeps in view": "Not published as a figure",
+          "Saved long-term memory": "Backstory, key memories and long-term recall; Cascaded Memory for subscribers",
+          "What you pay for more": "Subscription, $15.99 a month on the App Store, about $13.99 on the web (reported). No free tier since 1 October 2026",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Nomi",
+          "Recent chat it keeps in view": "Not published as a figure",
+          "Saved long-term memory": "Short, medium and long-term memory",
+          "What you pay for more": "Launch Plan $9.99, Standard Plan $15.99 a month",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Recent chat it keeps in view": "40 messages free, 100 on Bit of a Playa, the whole conversation on Total Playa",
+          "Saved long-term memory": "Up to 150 permanent memories per character, plus Worlds where a cast shares what happened",
+          "What you pay for more": "Total Playa $21.99 a month, or Playa Points on any plan including free",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SillyTavern",
+          "Recent chat it keeps in view": "Set by the model you connect",
+          "Saved long-term memory": "World Info lore, plus memory extensions you install",
+          "What you pay for more": "The software is free; you pay your model provider",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SpicyChat",
+          "Recent chat it keeps in view": "4K tokens on free and Get A Taste, 8K on True Supporter, up to 32K on I'm All In",
+          "Saved long-term memory": "Memory Manager on paid plans",
+          "What you pay for more": "Plans from $5.95 a month",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Character.AI",
+          "Recent chat it keeps in view": "Basic in-session memory on the free plan",
+          "Saved long-term memory": "Up to 5 pinned messages per chat; enhanced memory on c.ai+",
+          "What you pay for more": "c.ai+ subscription",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Recent chat it keeps in view": "About 9K tokens free, five times that on Janitor+",
+          "Saved long-term memory": "Not published",
+          "What you pay for more": "Janitor+ subscription",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Chub AI",
+          "Recent chat it keeps in view": "8K on Mercury, 30K on one Mars model (reported)",
+          "Saved long-term memory": "Lorebooks",
+          "What you pay for more": "Mercury at a reported $5 a month, Mars above it",
+          "row_source_urls": []
+        },
+        {
+          "Product": "CrushOn AI",
+          "Recent chat it keeps in view": "8K free, 16K paid (reported)",
+          "Saved long-term memory": "Not published",
+          "What you pay for more": "Paid plans",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Replika",
+          "Recent chat it keeps in view": "Not published",
+          "Saved long-term memory": "Remembers people, routines and goals (its own description)",
+          "What you pay for more": "Pro, $19.99 a month",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Candy AI",
+          "Recent chat it keeps in view": "Not published",
+          "Saved long-term memory": "Stories reset after 48 to 72 hours (reported)",
+          "What you pay for more": "Subscription plus tokens",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Perchance",
+          "Recent chat it keeps in view": "About 6,000 tokens in total (reported)",
+          "Saved long-term memory": "Off by default and kept to one thread",
+          "What you pay for more": "Free",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Chai",
+          "Recent chat it keeps in view": "Not published",
+          "Saved long-term memory": "Extra memory can cost pieces (reported)",
+          "What you pay for more": "Pieces or a subscription",
+          "row_source_urls": []
+        },
+        {
+          "Product": "PolyBuzz",
+          "Recent chat it keeps in view": "Not published",
+          "Saved long-term memory": "Not published",
+          "What you pay for more": "Coins or a subscription",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Talkie",
+          "Recent chat it keeps in view": "Not published",
+          "Saved long-term memory": "Not published",
+          "What you pay for more": "Subscription",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Character AI Alternatives: 8 Apps Compared for 2026",
+      "published_at": "https://roleplaya.com/character-ai-alternative/",
+      "checked": "2026-12-09",
+      "table": "Character AI alternatives at a glance",
+      "file": "data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv",
+      "columns": [
+        "App",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Adult content rules",
+        "Memory",
+        "Platforms",
+        "Source"
+      ],
+      "rows": [
+        {
+          "App": "PolyBuzz",
+          "Best for": "A big catalogue in a casual chat style",
+          "Free tier": "Yes, free to start",
+          "Entry paid price": "Shown in the app",
+          "Adult content rules": "Community guidelines reported to ban sexual content for all users",
+          "Memory": "Not published",
+          "Platforms": "Web only for now; off the App Store since October and Google Play since 5 December",
+          "Source": "CompanionHunt, RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "App": "Chai",
+          "Best for": "Quick, short chats with lots of bots",
+          "Free tier": "Partly: daily pieces, about one per message, plus ads",
+          "Entry paid price": "$13.99 a month (US App Store, reported)",
+          "Adult content rules": "November 2026 rules ban explicit romantic and sexual themes in public bots",
+          "Memory": "Not published",
+          "Platforms": "Android and web; iPhone app unavailable since 22 October",
+          "Source": "RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "App": "Janitor AI",
+          "Best for": "A huge card library and the option to bring your own model",
+          "Free tier": "Yes, unlimited chats on standard models",
+          "Entry paid price": "$12.99 a month for Janitor+ (reported)",
+          "Adult content rules": "Adults only; age checks for adult content in Australia, Brazil and the UK",
+          "Memory": "About 9k tokens free, 5x more on Janitor+",
+          "Platforms": "Web, iOS, Android",
+          "Source": "Janitor help centre",
+          "row_source_urls": []
+        },
+        {
+          "App": "SpicyChat",
+          "Best for": "A large adult library with a cheap first tier",
+          "Free tier": "Yes, with adverts and short memory",
+          "Entry paid price": "$5.95 a month",
+          "Adult content rules": "NSFW content needs age verification in the UK, France, Italy, Australia and 26 US states",
+          "Memory": "4K on the first tier, 8K plus semantic memory, up to 32K on the top tier",
+          "Platforms": "Web, Android download; no iOS app",
+          "Source": "SpicyChat docs",
+          "row_source_urls": []
+        },
+        {
+          "App": "RolePlaya",
+          "Best for": "Adults who want long, mature roleplay with memory and no adverts in a browser",
+          "Free tier": "Yes, 50 messages a day, no adverts, no card",
+          "Entry paid price": "$11.99 a month, or a $2.49 day pass",
+          "Adult content rules": "18+ only with age checks, mature themes between adult characters, images never contain nudity",
+          "Memory": "40 recent messages free, 100 on Bit of a Playa, unlimited on Total Playa, plus up to 150 permanent memories per character",
+          "Platforms": "Web, install to home screen, Android APK",
+          "Source": "RolePlaya pricing",
+          "row_source_urls": []
+        },
+        {
+          "App": "Kindroid",
+          "Best for": "One deeply customised companion with voice and video calls",
+          "Free tier": "No: a one-time 50 interaction preview, then read-only",
+          "Entry paid price": "About $13.99 a month on the web (reported)",
+          "Adult content rules": "18+ only; explicit material not allowed in shared content",
+          "Memory": "Backstory, key memories, long-term memory, Cascaded Memory for subscribers",
+          "Platforms": "Web, iPhone, iPad, Android",
+          "Source": "Kindroid, WeavAI",
+          "row_source_urls": []
+        },
+        {
+          "App": "Nomi",
+          "Best for": "Emotional continuity with a companion",
+          "Free tier": "Yes, limited daily messages and images",
+          "Entry paid price": "$9.99 a month (Launch plan, App Store)",
+          "Adult content rules": "Rated 18+ on the App Store, with sexual content listed",
+          "Memory": "Short, medium and long-term memory",
+          "Platforms": "Web, iOS, Android",
+          "Source": "Nomi, App Store",
+          "row_source_urls": []
+        },
+        {
+          "App": "SillyTavern",
+          "Best for": "Total control, local models, deep lore",
+          "Free tier": "Free, open-source software",
+          "Entry paid price": "$0, plus whatever your model costs",
+          "Adult content rules": "Set by the model you connect",
+          "Memory": "Set by your model, plus World Info",
+          "Platforms": "Windows, Mac, Linux, Android via Termux, Docker",
+          "Source": "SillyTavern docs",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Character AI Alternatives: 8 Apps Compared for 2026",
+      "published_at": "https://roleplaya.com/character-ai-alternative/",
+      "checked": "2026-12-09",
+      "table": "Price comparison",
+      "file": "data/comparisons/character_ai_alternative__price_comparison.csv",
+      "columns": [
+        "App",
+        "Free option",
+        "Entry plan",
+        "Main or top plan",
+        "Adverts on free",
+        "Notes"
+      ],
+      "rows": [
+        {
+          "App": "Character.AI",
+          "Free option": "Yes",
+          "Entry plan": "c.ai lite $4.99",
+          "Main or top plan": "c.ai+ $9.99 ($94.99 a year)",
+          "Adverts on free": "Yes",
+          "Notes": "Only c.ai+ removes adverts; filter is the same on every plan",
+          "row_source_urls": []
+        },
+        {
+          "App": "PolyBuzz",
+          "Free option": "Yes",
+          "Entry plan": "Shown in the app",
+          "Main or top plan": "Shown in the app",
+          "Adverts on free": "Not checked",
+          "Notes": "Off both app stores; web still works",
+          "row_source_urls": []
+        },
+        {
+          "App": "Chai",
+          "Free option": "Partly, metered",
+          "Entry plan": "Premium $13.99 (reported)",
+          "Main or top plan": "Ultra $29.99 (reported)",
+          "Adverts on free": "Yes",
+          "Notes": "Premium unlimited ends 11 January 2027",
+          "row_source_urls": []
+        },
+        {
+          "App": "Janitor AI",
+          "Free option": "Yes",
+          "Entry plan": "Janitor+ $12.99 (reported)",
+          "Main or top plan": "Same",
+          "Adverts on free": "Not checked",
+          "Notes": "Or bring your own paid API key",
+          "row_source_urls": []
+        },
+        {
+          "App": "SpicyChat",
+          "Free option": "Yes",
+          "Entry plan": "Get A Taste $5.95",
+          "Main or top plan": "I'm All In $29.95",
+          "Adverts on free": "Yes",
+          "Notes": "Voice only on the top tier",
+          "row_source_urls": []
+        },
+        {
+          "App": "RolePlaya",
+          "Free option": "Yes, 50 messages a day",
+          "Entry plan": "Bit of a Playa $11.99 ($89.99 a year)",
+          "Main or top plan": "Total Playa $21.99 ($189.99 a year)",
+          "Adverts on free": "No",
+          "Notes": "Day passes $2.49 to $8.99; no adverts on any plan",
+          "row_source_urls": []
+        },
+        {
+          "App": "Kindroid",
+          "Free option": "No, one-time preview",
+          "Entry plan": "About $13.99 on the web (reported)",
+          "Main or top plan": "Higher add-on tiers",
+          "Adverts on free": "Not applicable",
+          "Notes": "Calls and video use points on top",
+          "row_source_urls": []
+        },
+        {
+          "App": "Nomi",
+          "Free option": "Yes, limited",
+          "Entry plan": "Launch $9.99",
+          "Main or top plan": "Standard $15.99 ($99.99 a year)",
+          "Adverts on free": "Not checked",
+          "Notes": "Credit packs from $4.99",
+          "row_source_urls": []
+        },
+        {
+          "App": "SillyTavern",
+          "Free option": "Free software",
+          "Entry plan": "$0",
+          "Main or top plan": "$0",
+          "Adverts on free": "No",
+          "Notes": "You pay for your model or hardware",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/janitor-ai-alternative/",
+      "checked": "2026-12-09",
+      "table": "The 8 Janitor AI alternatives at a glance",
+      "file": "data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv",
+      "columns": [
+        "Site",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Adult content",
+        "Needs API key",
+        "Memory",
+        "Card import",
+        "Source"
+      ],
+      "rows": [
+        {
+          "Site": "Janitor AI (for reference)",
+          "Best for": "Huge library, free unlimited chat",
+          "Free tier": "Yes, unlimited chats",
+          "Entry paid price": "$12.99 Janitor+",
+          "Adult content": "App rated 18+, age check in Australia, Brazil and the UK",
+          "Needs API key": "No, optional for better models",
+          "Memory": "About 9K tokens free, 5x on Janitor+",
+          "Card import": "Cards exported with third-party tools",
+          "Source": "Janitor help centre, App Store",
+          "row_source_urls": []
+        },
+        {
+          "Site": "SillyTavern",
+          "Best for": "Total control, self-hosted",
+          "Free tier": "Free software",
+          "Entry paid price": "None, you pay your model provider or run locally",
+          "Adult content": "Depends on the model you connect",
+          "Needs API key": "Yes, or a local backend",
+          "Memory": "Depends on the model, plus World Info and summaries",
+          "Card import": "Yes, PNG, JSON and more",
+          "Source": "SillyTavern docs",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Chub AI",
+          "Best for": "Card library and lorebooks",
+          "Free tier": "Short hosted trial, then your own key",
+          "Entry paid price": "$5 Mercury (reported billed in 4-month blocks)",
+          "Adult content": "Mostly adult, reported",
+          "Needs API key": "After the trial, unless you subscribe",
+          "Memory": "8K on Mercury, up to 30K on one Mars model",
+          "Card import": "Yes, it is a card marketplace",
+          "Source": "Weavai review",
+          "row_source_urls": []
+        },
+        {
+          "Site": "SpicyChat",
+          "Best for": "Big adult library, high free volume",
+          "Free tier": "Yes, 2,000 messages a day, adverts",
+          "Entry paid price": "$5.95 Get A Taste",
+          "Adult content": "Allowed, age check for adult content in some regions",
+          "Needs API key": "No",
+          "Memory": "4K free and entry, 8K at $19.95, up to 32K at $29.95",
+          "Card import": "Not documented",
+          "Source": "RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "Site": "CrushOn AI",
+          "Best for": "Large memory on a budget",
+          "Free tier": "Yes, free models plus 100 credits a month",
+          "Entry paid price": "$5.99 Standard",
+          "Adult content": "Markets \"NSFW chatbot companions\"",
+          "Needs API key": "No",
+          "Memory": "8K free, 16K paid, 24K on top tiers",
+          "Card import": "Not documented",
+          "Source": "RoboRhythms, Gulf News",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Character.AI",
+          "Best for": "Polished, safe-for-work chat",
+          "Free tier": "Yes, with adverts",
+          "Entry paid price": "$9.99 c.ai+",
+          "Adult content": "Not allowed, filters on every tier",
+          "Needs API key": "No",
+          "Memory": "In-session memory plus pinned memories",
+          "Card import": "Not documented",
+          "Source": "eesel, Fortune",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Kindroid",
+          "Best for": "One deeply customised companion",
+          "Free tier": "50-message preview, then read-only",
+          "Entry paid price": "$15.99 in the App Store, lower on the web",
+          "Adult content": "18+, AI output not filtered, reported",
+          "Needs API key": "No",
+          "Memory": "Layered long-term memory",
+          "Card import": "Not documented",
+          "Source": "RoboRhythms, Weavai",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Perchance AI Character Chat",
+          "Best for": "Free, no account",
+          "Free tier": "Yes, unlimited, reported",
+          "Entry paid price": "None",
+          "Adult content": "Shared characters are moderated",
+          "Needs API key": "No",
+          "Memory": "Long-term memory off by default, one thread only",
+          "Card import": "Yes, Tavern PNG cards",
+          "Source": "RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "Site": "RolePlaya",
+          "Best for": "Long stories and worldbuilding with nothing to set up",
+          "Free tier": "Yes, 50 messages a day, no adverts, no card",
+          "Entry paid price": "$11.99 Bit of a Playa",
+          "Adult content": "18+ only with age checks, mature themes between adult characters, images never show nudity",
+          "Needs API key": "No",
+          "Memory": "40 recent messages free, 100 on Bit, whole conversation on Total, plus permanent memory",
+          "Card import": "Yes, PNG and JSON, V2 and V3",
+          "Source": "RolePlaya pricing and features pages",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/janitor-ai-alternative/",
+      "checked": "2026-12-09",
+      "table": "Price comparison",
+      "file": "data/comparisons/janitor_ai_alternative__price_comparison.csv",
+      "columns": [
+        "Site",
+        "Free",
+        "Entry plan",
+        "Higher plans",
+        "Other costs"
+      ],
+      "rows": [
+        {
+          "Site": "Janitor AI",
+          "Free": "Yes, unlimited chats",
+          "Entry plan": "Janitor+ $12.99",
+          "Higher plans": "$99 a year in the App Store",
+          "Other costs": "Your own model provider if you use a proxy, Router billed per token",
+          "row_source_urls": []
+        },
+        {
+          "Site": "SillyTavern",
+          "Free": "Free software",
+          "Entry plan": "None",
+          "Higher plans": "None",
+          "Other costs": "Model provider charges, or your own hardware",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Chub AI",
+          "Free": "Short trial",
+          "Entry plan": "Mercury $5",
+          "Higher plans": "Mars $20",
+          "Other costs": "Reported billing in 4-month blocks",
+          "row_source_urls": []
+        },
+        {
+          "Site": "SpicyChat",
+          "Free": "Yes, with adverts",
+          "Entry plan": "Get A Taste $5.95",
+          "Higher plans": "True Supporter $19.95, I'm All In $29.95",
+          "Other costs": "None reported",
+          "row_source_urls": []
+        },
+        {
+          "Site": "CrushOn AI",
+          "Free": "Yes, with credits",
+          "Entry plan": "Standard $5.99",
+          "Higher plans": "$14.99, $39.99, $89.99, $199.99",
+          "Other costs": "Pro model package $39.99 reported",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Character.AI",
+          "Free": "Yes, with adverts",
+          "Entry plan": "c.ai+ $9.99",
+          "Higher plans": "$94.99 a year",
+          "Other costs": "None reported",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Kindroid",
+          "Free": "50-message preview",
+          "Entry plan": "$15.99 in the App Store",
+          "Higher plans": "Ultra add-on $28.99, MAX add-on $68.99",
+          "Other costs": "Web price shown at checkout",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Perchance",
+          "Free": "Yes",
+          "Entry plan": "None",
+          "Higher plans": "None",
+          "Other costs": "None reported",
+          "row_source_urls": []
+        },
+        {
+          "Site": "RolePlaya",
+          "Free": "Yes, 50 messages a day, no adverts",
+          "Entry plan": "Bit of a Playa $11.99",
+          "Higher plans": "Total Playa $21.99, or $89.99 and $189.99 a year",
+          "Other costs": "Day passes from $2.49, optional Playa Points packs from $4.99",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)",
+      "published_at": "https://roleplaya.com/blog/spicychat-alternative/",
+      "checked": "2026-12-09",
+      "table": "SpicyChat alternatives compared",
+      "file": "data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv",
+      "columns": [
+        "Site",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Adult content",
+        "Explicit images",
+        "Memory",
+        "Source"
+      ],
+      "rows": [
+        {
+          "Site": "SpicyChat (baseline)",
+          "Best for": "Big free adult library",
+          "Free tier": "Up to 2,000 messages a day signed in (reported)",
+          "Entry paid price": "$5.95 a month",
+          "Adult content": "Yes, age check in some regions",
+          "Explicit images": "Yes, True Supporter and up",
+          "Memory": "4K free, 8K, up to 32K top tier",
+          "Source": "SpicyChat docs",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Janitor AI",
+          "Best for": "Card library and bring your own model",
+          "Free tier": "Unlimited chats, about 9K context",
+          "Entry paid price": "$12.99 a month (reported)",
+          "Adult content": "Yes, 18+ only, NSFW toggle on web",
+          "Explicit images": "No, uploaded images cannot show nudity",
+          "Memory": "About 9K free, 5x on janitor+",
+          "Source": "Janitor AI help centre",
+          "row_source_urls": []
+        },
+        {
+          "Site": "CrushOn AI",
+          "Best for": "Cheap entry plan, credit based",
+          "Free tier": "Free models plus 100 Pro credits a month (reported)",
+          "Entry paid price": "$5.99 a month (reported)",
+          "Adult content": "Yes, 18+ self-declared (reported)",
+          "Explicit images": "No image generator (reported)",
+          "Memory": "8K free, 16K paid (reported)",
+          "Source": "PositionIsEverything, DreamGen",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Chub AI",
+          "Best for": "Card and lorebook library",
+          "Free tier": "A few dozen messages once (reported)",
+          "Entry paid price": "$5 a month, billed in 4-month blocks (reported)",
+          "Adult content": "Yes, mainly 18+ content (reported)",
+          "Explicit images": "No real-time images (reported)",
+          "Memory": "8K on Mercury (reported)",
+          "Source": "WeavAI review",
+          "row_source_urls": []
+        },
+        {
+          "Site": "SillyTavern",
+          "Best for": "Total control, runs on your machine",
+          "Free tier": "Free software, you pay for the model",
+          "Entry paid price": "$0, model costs extra",
+          "Adult content": "Depends on the model you connect",
+          "Explicit images": "Not built in",
+          "Memory": "Set by your model and settings",
+          "Source": "SillyTavern docs",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Kindroid",
+          "Best for": "One deeply customised companion",
+          "Free tier": "One-time 50-message preview, then read-only",
+          "Entry paid price": "$15.99 a month in the App Store, less on web (reported)",
+          "Adult content": "Yes in private chats, 18+, age checks",
+          "Explicit images": "Selfies, filtered by store rules (reported)",
+          "Memory": "Several layers, long-term",
+          "Source": "RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Nomi",
+          "Best for": "Companion memory and continuity",
+          "Free tier": "Free to start, no card",
+          "Entry paid price": "$15.99 a month (reported)",
+          "Adult content": "Describes itself as unfiltered",
+          "Explicit images": "Selfies yes, explicit rules not published",
+          "Memory": "Long-term companion memory",
+          "Source": "Nomi, AutoGPT",
+          "row_source_urls": []
+        },
+        {
+          "Site": "Candy AI",
+          "Best for": "Images and video of a partner",
+          "Free tier": "5 messages in total (reported)",
+          "Entry paid price": "$13.99 a month, $9.99 first month (reported)",
+          "Adult content": "Yes, Premium only",
+          "Explicit images": "Yes, paid with tokens",
+          "Memory": "Weak, stories reset after 2 to 3 days (reported)",
+          "Source": "RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "Site": "RolePlaya",
+          "Best for": "Long stories, Worlds, no adverts",
+          "Free tier": "50 messages a day, no adverts, no card",
+          "Entry paid price": "$11.99 a month",
+          "Adult content": "18+ mature roleplay between adult characters, moderated",
+          "Explicit images": "No, images never contain nudity",
+          "Memory": "40 messages free, 100 on Bit of a Playa, whole story on Total Playa",
+          "Source": "RolePlaya pricing",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)",
+      "published_at": "https://roleplaya.com/blog/spicychat-alternative/",
+      "checked": "2026-12-09",
+      "table": "Price comparison with SpicyChat as the baseline",
+      "file": "data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv",
+      "columns": [
+        "Plan",
+        "Monthly",
+        "Annual",
+        "What it adds"
+      ],
+      "rows": [
+        {
+          "Plan": "SpicyChat Free",
+          "Monthly": "$0",
+          "Annual": "$0",
+          "What it adds": "4K context, 180-token replies, adverts, queue when busy (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat Get A Taste",
+          "Monthly": "$5.95",
+          "Annual": "$60",
+          "What it adds": "No adverts, same 4K context, up to 10 personas, Memory Manager",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat True Supporter",
+          "Monthly": "$19.95",
+          "Annual": "$199.95",
+          "What it adds": "8K context, 300-token replies, conversation images on select characters, Semantic Memory 2.0",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat I'm All In",
+          "Monthly": "$29.95",
+          "Annual": "$299.95",
+          "What it adds": "Up to 32K context on supported models, priority generation, images on all characters, text to speech",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Janitor AI janitor+",
+          "Monthly": "$12.99 (reported)",
+          "Annual": "$99 on some accounts (reported)",
+          "What it adds": "5x context, priority replies, Router access",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "CrushOn AI",
+          "Monthly": "$5.99 to about $200 (reported)",
+          "Annual": "Discounts up to 47% (reported)",
+          "What it adds": "Monthly credit bundles from 2,000 upward",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Chub AI",
+          "Monthly": "$5 to $20 (reported)",
+          "Annual": "Not published",
+          "What it adds": "Larger models and text to speech on Mars",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Kindroid",
+          "Monthly": "$15.99 in the App Store, less on web (reported)",
+          "Annual": "Not confirmed",
+          "What it adds": "Unlimited chat, calls, selfies allowance",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Nomi",
+          "Monthly": "$15.99 (reported)",
+          "Annual": "$99.99 (reported)",
+          "What it adds": "Unlimited messages, up to 10 Nomis, voice, images",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Candy AI",
+          "Monthly": "$13.99, $9.99 first month (reported)",
+          "Annual": "$47.88 (reported)",
+          "What it adds": "NSFW, 100 tokens a month for images and media",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Bit of a Playa",
+          "Monthly": "$11.99",
+          "Annual": "$89.99",
+          "What it adds": "Unlimited messages, 100-message memory, Worlds, Character Triggers, priority speed",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Total Playa",
+          "Monthly": "$21.99",
+          "Annual": "$189.99",
+          "What it adds": "Whole-story memory, Enhanced Permanent Memory on every character, 64 voices, scene backgrounds",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "CrushOn AI Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/crushon-ai-alternative/",
+      "checked": "2026-12-09",
+      "table": "CrushOn AI alternatives at a glance",
+      "file": "data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv",
+      "columns": [
+        "Option",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Adult content rules",
+        "Explicit images",
+        "Memory",
+        "Source"
+      ],
+      "rows": [
+        {
+          "Option": "SpicyChat",
+          "Best for": "Big adult library with images",
+          "Free tier": "Yes, with adverts and a queue at busy times",
+          "Entry paid price": "$5.95 (Get A Taste)",
+          "Adult content rules": "Allowed; age check in the UK, France, Italy, Australia and 26 US states",
+          "Explicit images": "Yes, on True Supporter and I'm All In",
+          "Memory": "4K tokens free, 8K True Supporter, up to 32K I'm All In",
+          "Source": "SpicyChat docs",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Janitor AI",
+          "Best for": "Free text chat, huge card library",
+          "Free tier": "Unlimited chats, about 9K tokens of context",
+          "Entry paid price": "$12.99 (Janitor+)",
+          "Adult content rules": "Limitless content allowed within zero tolerance rules; age check in Australia, Brazil and the UK",
+          "Explicit images": "No, not part of its plans",
+          "Memory": "About 9K free, five times that on Janitor+",
+          "Source": "Janitor help centre",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Chub AI",
+          "Best for": "Card hunters and lorebook users",
+          "Free tier": "One-time trial credits, a few dozen messages",
+          "Entry paid price": "$5 (Mercury), reported billed in 4-month cycles",
+          "Adult content rules": "Mostly 18+, with imperfect SFW filters (reported)",
+          "Explicit images": "Partly: Mars lists multimedia generation",
+          "Memory": "8K on Mercury (reported)",
+          "Source": "Chub, WeavAI",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Candy AI",
+          "Best for": "Picture and video first companion",
+          "Free tier": "About 5 messages in total (reported)",
+          "Entry paid price": "$13.99, or $3.99 a month billed yearly",
+          "Adult content rules": "NSFW is a Premium feature",
+          "Explicit images": "Reported yes, paid in tokens",
+          "Memory": "Strong visual consistency, weak story memory (reported)",
+          "Source": "RoboRhythms",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Kindroid",
+          "Best for": "One detailed companion with calls",
+          "Free tier": "One-time 50-message preview, then read-only",
+          "Entry paid price": "Shown at checkout; reported $13.99 on web",
+          "Adult content rules": "Adult content between adults explicitly allowed; age checks via payment or Yoti",
+          "Explicit images": "Not stated in its guidelines",
+          "Memory": "Long-term memory; Cascaded Memory for subscribers",
+          "Source": "Kindroid docs",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Nomi",
+          "Best for": "Emotional companion with strong recall",
+          "Free tier": "Free to start, limited daily messages and images",
+          "Entry paid price": "$15.99, or $99.99 a year",
+          "Adult content rules": "Describes chats as unfiltered",
+          "Explicit images": "No, nude photos not allowed",
+          "Memory": "Short, medium and long-term memory",
+          "Source": "Nomi, Nomipedia, HollywoodLife",
+          "row_source_urls": []
+        },
+        {
+          "Option": "SillyTavern",
+          "Best for": "Full control, local setups",
+          "Free tier": "Free, open-source software",
+          "Entry paid price": "$0, but you supply or pay for the model",
+          "Adult content rules": "Set by you and the model you connect",
+          "Explicit images": "Depends on the image engine you connect",
+          "Memory": "Depends on the model you connect",
+          "Source": "SillyTavern docs",
+          "row_source_urls": []
+        },
+        {
+          "Option": "RolePlaya",
+          "Best for": "Long story roleplay, no adverts",
+          "Free tier": "50 messages a day, no adverts, no card",
+          "Entry paid price": "$11.99 (Bit of a Playa)",
+          "Adult content rules": "18+ only with age checks, mature themes between adult characters, moderated",
+          "Explicit images": "No, images never contain nudity",
+          "Memory": "40 messages free, 100 on Bit, whole story on Total, plus long-term memory",
+          "Source": "RolePlaya pricing",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "CrushOn AI Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/crushon-ai-alternative/",
+      "checked": "2026-12-09",
+      "table": "Prices compared, with CrushOn as the baseline",
+      "file": "data/comparisons/crushon_ai_alternative__prices_compared_with_crushon_as_the_baseline.csv",
+      "columns": [
+        "Plan",
+        "Monthly",
+        "Yearly",
+        "What you get"
+      ],
+      "rows": [
+        {
+          "Plan": "CrushOn Free",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "About 50 messages a day, adverts, short temporary memory (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "CrushOn Standard",
+          "Monthly": "$5.99",
+          "Yearly": "About $4.19 a month",
+          "What you get": "2,000 messages a month (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "CrushOn Premium",
+          "Monthly": "$14.99",
+          "Yearly": "About $10.49 a month",
+          "What you get": "6,000 messages a month plus priority (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "CrushOn Deluxe",
+          "Monthly": "$49.90",
+          "Yearly": "About $34.93 a month",
+          "What you get": "Unlimited messages (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat Get A Taste",
+          "Monthly": "$5.95",
+          "Yearly": "$60.00",
+          "What you get": "No adverts or queue, same 4K memory as free",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat True Supporter",
+          "Monthly": "$19.95",
+          "Yearly": "$199.95",
+          "What you get": "8K memory, images, more models",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat I'm All In",
+          "Monthly": "$29.95",
+          "Yearly": "$299.95",
+          "What you get": "Up to 32K memory, images on any character",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Janitor+",
+          "Monthly": "$12.99",
+          "Yearly": "$99 for some accounts (reported)",
+          "What you get": "Five times the free context, priority, monthly top-model swipes",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Chub Mercury / Mars",
+          "Monthly": "$5 / $20",
+          "Yearly": "Not listed",
+          "What you get": "Mercury 8K, billed in 4-month cycles (reported); Mars unlimited largest models",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Candy AI Premium",
+          "Monthly": "$13.99",
+          "Yearly": "$47.88",
+          "What you get": "Unlimited text, 100 tokens a month",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Kindroid",
+          "Monthly": "About $13.99 (reported)",
+          "Yearly": "Shown at checkout",
+          "What you get": "Full access; Ultra and MAX cost extra",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Nomi",
+          "Monthly": "$15.99",
+          "Yearly": "$99.99",
+          "What you get": "Unlimited messages, voice calls, more companions",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SillyTavern",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "The software only; model costs are separate",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Bit of a Playa",
+          "Monthly": "$11.99",
+          "Yearly": "$89.99",
+          "What you get": "Unlimited messages, 100-message memory, Worlds",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Total Playa",
+          "Monthly": "$21.99",
+          "Yearly": "$189.99",
+          "What you get": "Unlimited messages, whole-story memory, voices, adult styles",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Talkie Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/talkie-alternative/",
+      "checked": "2026-12-09",
+      "table": "Talkie alternatives at a glance",
+      "file": "data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv",
+      "columns": [
+        "Option",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Voice"
+      ],
+      "rows": [
+        {
+          "Option": "Character.AI",
+          "Best for": "Safe-for-work chat with voice",
+          "Free tier": "Yes, with adverts and limits",
+          "Entry paid price": "c.ai lite $4.99 a month (App Store)",
+          "Voice": "Voice calls; unlimited on c.ai+",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Kindroid",
+          "Best for": "One detailed companion you can call",
+          "Free tier": "One-time preview of 50 messages",
+          "Entry paid price": "$15.99 a month (App Store)",
+          "Voice": "Voice messages, voice and video calls",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Nomi",
+          "Best for": "Memory and emotional continuity",
+          "Free tier": "Free to start, limits not published",
+          "Entry paid price": "Launch Plan $9.99 a month (App Store)",
+          "Voice": "Voice messages and hands-free calls",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Replika",
+          "Best for": "A long-running friend or partner",
+          "Free tier": "Friend status only (reported)",
+          "Entry paid price": "$7.99 a month (App Store)",
+          "Voice": "Voice calls with Pro (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Janitor AI",
+          "Best for": "Unlimited free chat, adult text allowed",
+          "Free tier": "Unlimited chats on standard models",
+          "Entry paid price": "Janitor+ $12.99 a month (App Store)",
+          "Voice": "Not published",
+          "row_source_urls": []
+        },
+        {
+          "Option": "SpicyChat",
+          "Best for": "Adult roleplay with images and group chats",
+          "Free tier": "Yes, with adverts and short memory",
+          "Entry paid price": "Get A Taste $5.95 a month",
+          "Voice": "Text to speech on I'm All In",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Perchance",
+          "Best for": "Free chat with no account",
+          "Free tier": "Free, unlimited messages (reported)",
+          "Entry paid price": "None",
+          "Voice": "Not published",
+          "row_source_urls": []
+        },
+        {
+          "Option": "RolePlaya",
+          "Best for": "Long adult stories with no adverts",
+          "Free tier": "50 messages a day, no adverts, no card",
+          "Entry paid price": "Bit of a Playa $11.99 a month, or a $2.49 day pass",
+          "Voice": "64 character voices and voice calls on Total Playa",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Talkie Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/talkie-alternative/",
+      "checked": "2026-12-09",
+      "table": "Prices compared, with Talkie as the baseline",
+      "file": "data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv",
+      "columns": [
+        "Plan",
+        "Monthly",
+        "Yearly",
+        "What you get"
+      ],
+      "rows": [
+        {
+          "Plan": "Talkie Free",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "Daily allowance not published; adverts",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Talkie+",
+          "Monthly": "$9.99",
+          "Yearly": "Not published",
+          "What you get": "No adverts (old iOS listing, reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Talkie+ Pro",
+          "Monthly": "$24.99",
+          "Yearly": "Not published",
+          "What you get": "Top tier (old iOS listing, reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Character.AI c.ai lite / c.ai+",
+          "Monthly": "$4.99 / $9.99",
+          "Yearly": "$94.99 (c.ai+)",
+          "What you get": "Fewer limits; enhanced memory and unlimited calls on c.ai+",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Kindroid",
+          "Monthly": "$15.99 (App Store)",
+          "Yearly": "$159.99",
+          "What you get": "Full companion features; web is cheaper (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Nomi Launch / Standard",
+          "Monthly": "$9.99 / $15.99",
+          "Yearly": "$59.99 / $99.99",
+          "What you get": "More messages and features (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Replika",
+          "Monthly": "$7.99 to $14.99",
+          "Yearly": "$49.99 or $69.99",
+          "What you get": "Pro relationship options (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Janitor+",
+          "Monthly": "$12.99",
+          "Yearly": "$99",
+          "What you get": "Five times the free context and priority (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat Get A Taste / I'm All In",
+          "Monthly": "$5.95 / $29.95",
+          "Yearly": "$60 / $299.95",
+          "What you get": "No adverts; up to 32K memory and text to speech on I'm All In",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Perchance",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "Free with no account (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Bit of a Playa",
+          "Monthly": "$11.99",
+          "Yearly": "$89.99",
+          "What you get": "No daily limit, 100-message recent memory, more storytelling styles",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Total Playa",
+          "Monthly": "$21.99",
+          "Yearly": "$189.99",
+          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Chai Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/chai-alternative/",
+      "checked": "2026-12-09",
+      "table": "Chai alternatives at a glance",
+      "file": "data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv",
+      "columns": [
+        "Option",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Adult text"
+      ],
+      "rows": [
+        {
+          "Option": "Janitor AI",
+          "Best for": "Unlimited free chat with a big card library",
+          "Free tier": "Unlimited chats on standard models",
+          "Entry paid price": "Janitor+ $12.99 a month (App Store)",
+          "Adult text": "Yes, on bots marked Limitless",
+          "row_source_urls": []
+        },
+        {
+          "Option": "SpicyChat",
+          "Best for": "Adult roleplay with images",
+          "Free tier": "Yes, with adverts and short memory",
+          "Entry paid price": "Get A Taste $5.95 a month",
+          "Adult text": "Yes, for verified adults where checks apply",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Character.AI",
+          "Best for": "Safe-for-work chat and a huge library",
+          "Free tier": "Yes, with adverts and limits",
+          "Entry paid price": "c.ai lite $4.99 a month (App Store)",
+          "Adult text": "No",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Kindroid",
+          "Best for": "One detailed companion with calls",
+          "Free tier": "One-time preview of 50 messages",
+          "Entry paid price": "$15.99 a month (App Store)",
+          "Adult text": "Yes, between adults",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Nomi",
+          "Best for": "Memory and emotional continuity",
+          "Free tier": "Free to start, limits not published",
+          "Entry paid price": "Launch Plan $9.99 a month (App Store)",
+          "Adult text": "Reported by reviewers",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Replika",
+          "Best for": "A long-running friend or partner",
+          "Free tier": "Friend status only (reported)",
+          "Entry paid price": "$7.99 a month (App Store)",
+          "Adult text": "Rules not published",
+          "row_source_urls": []
+        },
+        {
+          "Option": "SillyTavern",
+          "Best for": "Full control, run it yourself",
+          "Free tier": "Free software",
+          "Entry paid price": "None; you pay for the model service you connect",
+          "Adult text": "Set by the model you connect",
+          "row_source_urls": []
+        },
+        {
+          "Option": "RolePlaya",
+          "Best for": "Long adult stories with no adverts",
+          "Free tier": "50 messages a day, no adverts, no card",
+          "Entry paid price": "Bit of a Playa $11.99 a month, or a $2.49 day pass",
+          "Adult text": "Mature themes between adult characters, moderated",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Chai Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/chai-alternative/",
+      "checked": "2026-12-09",
+      "table": "Prices compared, with Chai as the baseline",
+      "file": "data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv",
+      "columns": [
+        "Plan",
+        "Monthly",
+        "Yearly",
+        "What you get"
+      ],
+      "rows": [
+        {
+          "Plan": "Chai Free",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "About 70 pieces a day plus pieces from adverts; paywalled in 22 countries (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Chai Premium",
+          "Monthly": "$13.99",
+          "Yearly": "$134.99",
+          "What you get": "Unlimited messages (reported, US App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Chai Ultra",
+          "Monthly": "$29.99",
+          "Yearly": "Not published",
+          "What you get": "Unlimited messages (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Janitor+",
+          "Monthly": "$12.99",
+          "Yearly": "$99",
+          "What you get": "Five times the free context and priority (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat Get A Taste",
+          "Monthly": "$5.95",
+          "Yearly": "$60.00",
+          "What you get": "No adverts or queue, same 4K memory as free",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat I'm All In",
+          "Monthly": "$29.95",
+          "Yearly": "$299.95",
+          "What you get": "Up to 32K memory, images on any character",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Character.AI c.ai+",
+          "Monthly": "$9.99",
+          "Yearly": "$94.99",
+          "What you get": "Enhanced memory, unlimited voice calls",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Kindroid",
+          "Monthly": "$15.99 (App Store)",
+          "Yearly": "$159.99",
+          "What you get": "Full companion features; web is cheaper (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Nomi Launch / Standard",
+          "Monthly": "$9.99 / $15.99",
+          "Yearly": "$59.99 / $99.99",
+          "What you get": "More messages and features (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Replika",
+          "Monthly": "$7.99 to $14.99",
+          "Yearly": "$49.99 or $69.99",
+          "What you get": "Pro relationship options (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SillyTavern",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "You pay the model service you connect",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Bit of a Playa",
+          "Monthly": "$11.99",
+          "Yearly": "$89.99",
+          "What you get": "No daily limit, 100-message recent memory, more storytelling styles",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Total Playa",
+          "Monthly": "$21.99",
+          "Yearly": "$189.99",
+          "What you get": "Whole-conversation memory, long-term memory on every character, 64 voices",
+          "row_source_urls": []
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "title": "AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)",
+      "url": "https://roleplaya.com/blog/ai-roleplay-long-term-memory/",
+      "checked": "2026-12-09",
+      "sources": []
+    },
+    {
+      "title": "Character AI Alternatives: 8 Apps Compared for 2026",
+      "url": "https://roleplaya.com/character-ai-alternative/",
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "title": "Character.AI, An update on Character.ai",
+          "url": "https://blog.character.ai/an-update-on-character-ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "The News, Character.ai sells app and ongoing business for $24.7M cash in bankruptcy auction",
+          "url": "https://www.thenews.com.pk/latest/1426151-characterai-sells-app-and-ongoing-business-for-247m-cash-in-bankruptcy-auction",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "PPC Land, 40 states ask court to push Character.ai's sale hearing back a week",
+          "url": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "TechCrunch, Character.AI is killing the chatbot experience for minors",
+          "url": "https://techcrunch.com/2025/10/29/character-ai-is-killing-the-chatbot-experience-for-minors/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "PiunikaWeb, Character AI mid-chat ads expanding",
+          "url": "https://piunikaweb.com/2026/02/26/character-ai-ads-mid-chat-wider-rollout/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What you lose on Character AI without Plus",
+          "url": "https://www.roborhythms.com/character-ai-without-plus/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What c.ai Lite gives you for $4.99",
+          "url": "https://www.roborhythms.com/character-ai-lite/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "CompanionHunt, PolyBuzz removed from Play Store",
+          "url": "https://companionhunt.com/news/polybuzz-google-play/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, PolyBuzz compliance policy and why it still blurs chats",
+          "url": "https://www.roborhythms.com/polybuzz-compliance-policy/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What happened to Chai",
+          "url": "https://www.roborhythms.com/what-happened-to-chai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Chai AI subscription paywall",
+          "url": "https://www.roborhythms.com/chai-ai-subscription-paywall-2026/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, Subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, Age verification for Australia, Brazil and the UK",
+          "url": "https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, JanitorAI app FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-janitorai-app-xam5o9/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, Content guidelines: minor characters and personas",
+          "url": "https://help.janitorai.com/en/article/content-guidelines-minor-characters-and-personas-179g21l",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Janitor AI vs SpicyChat on price, memory and age checks",
+          "url": "https://www.roborhythms.com/spicychat-vs-janitor-ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, September 2026 pricing update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, Premium features",
+          "url": "https://docs.spicychat.ai/product-guides/premium-features.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, Age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Does SpicyChat have an app",
+          "url": "https://www.roborhythms.com/does-spicychat-have-an-app/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid, Home page",
+          "url": "https://kindroid.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "WeavAI, Kindroid 2026 review: memory, price and free tier changes",
+          "url": "https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomi, Home page",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Nomi: AI Companion with a Soul",
+          "url": "https://apps.apple.com/us/app/id6450270929",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomipedia, What platforms does Nomi support",
+          "url": "https://wiki.nomi.ai/What_platforms_does_Nomi_support%3F",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "HollywoodLife, How much does an AI girlfriend cost in 2026",
+          "url": "https://hollywoodlife.com/2026/09/24/how-much-ai-girlfriend-cost-2026/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SillyTavern Docs, Introduction",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RolePlaya, Pricing",
+          "url": "https://roleplaya.com/pricing/",
+          "checked": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)",
+      "url": "https://roleplaya.com/blog/janitor-ai-alternative/",
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "title": "Janitor AI help centre, FAQ: Subscriptions",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI, Introducing janitor+",
+          "url": "https://janitorai.com/news/announcements/29",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, janitor+ Router",
+          "url": "https://help.janitorai.com/en/article/janitor-router-1dyrzul/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, Age Verification for Australia, Brazil and the UK",
+          "url": "https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, The absolute beginner's guide to using a proxy with Janitor",
+          "url": "https://help.janitorai.com/en/article/the-absolute-beginners-guide-to-using-a-proxy-with-janitor-part-one-19to7y9/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Janitor AI listing",
+          "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "UsagePricing, Janitor AI launches janitor+",
+          "url": "https://www.usagepricing.com/blueprint/activity/janitor-ai-2026-06-24-janitor-plus-subscription-launch",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What happened to Janitor AI and why the site moved to jani.com",
+          "url": "https://www.roborhythms.com/?p=36767",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Janitor AI age verification rollout",
+          "url": "https://www.roborhythms.com/janitor-ai-age-verification-rollout/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Janitor AI vs SpicyChat on price, memory and age checks",
+          "url": "https://www.roborhythms.com/spicychat-vs-janitor-ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SillyTavern documentation, home",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, SillyTavern character cards and the sites that import cleanly",
+          "url": "https://www.roborhythms.com/sillytavern-character-cards/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Weavai, Chub AI 2026 review: pricing, credits and guide",
+          "url": "https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What SpicyChat free tier limits cost you and when to pay",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, CrushOn AI alternatives compared",
+          "url": "https://www.roborhythms.com/crushon-ai-alternatives/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Gulf News corporate news, Crushon AI introduces custom NSFW chat feature",
+          "url": "https://gulfnews.com/business/corporate-news/crushon-ai-introduces-custom-nsfw-chat-feature-1.500169235",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "eesel AI, Character AI pricing in 2026",
+          "url": "https://www.eesel.ai/en/blog/character-ai-pricing",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Fortune, Character.AI bans teens from talking to its chatbots",
+          "url": "https://fortune.com/2025/10/29/character-ai-ban-children-teens-chatbots-regulatory-pressure-age-verification-online-harms",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Candy AI vs Kindroid on cost, memory and the end of free chat",
+          "url": "https://www.roborhythms.com/candy-ai-vs-kindroid/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Weavai, Kindroid 2026 review: memory, price and free tier changes",
+          "url": "https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Perchance AI Character Chat and why your bot keeps forgetting",
+          "url": "https://www.roborhythms.com/perchance-ai-character-chat/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RolePlaya, Pricing",
+          "url": "https://roleplaya.com/pricing/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RolePlaya, Features",
+          "url": "https://roleplaya.com/features/",
+          "checked": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)",
+      "url": "https://roleplaya.com/blog/spicychat-alternative/",
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "title": "SpicyChat, September 2026 Pricing Update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Tokens and Context",
+          "url": "https://docs.spicychat.ai/advanced/tokens-and-context.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Premium Features",
+          "url": "https://docs.spicychat.ai/product-guides/premium-features.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Conversation Images",
+          "url": "https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Memory Manager",
+          "url": "https://docs.spicychat.ai/product-guides/premium-features/memory-manager.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Group Chat",
+          "url": "https://docs.spicychat.ai/product-guides/group-chat.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Age Verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Mobile Apps",
+          "url": "https://docs.spicychat.ai/advanced/mobile-apps.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat, Importing Characters",
+          "url": "https://docs.spicychat.ai/advanced/importing-characters.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What SpicyChat Free Tier Limits Cost You and When to Pay",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help Centre, FAQ: Subscriptions",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help Centre, janitor+ Router",
+          "url": "https://help.janitorai.com/en/article/janitor-router-1dyrzul/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help Centre, Content Guidelines",
+          "url": "https://help.janitorai.com/en/category/content-guidelines-1cr1t3p/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help Centre, Image Guidelines",
+          "url": "https://help.janitorai.com/en/article/image-guidelines-9uhrz6/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help Centre, How do I enable NSFW content in the app",
+          "url": "https://help.janitorai.com/en/article/how-do-i-enable-nsfw-content-in-the-app-12uvbn8/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Is Janitor+ Worth It or Should You Just Use a Proxy Instead",
+          "url": "https://www.roborhythms.com/janitor-plus-worth-it/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "PositionIsEverything, CrushOn AI",
+          "url": "https://www.positioniseverything.net/tools/crushon-ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "DreamGen, CrushOn AI review",
+          "url": "https://dreamgen.com/blog/articles/crushon-ai-review",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "WeavAI, Chub AI 2026 Review: Pricing, Credits and Guide",
+          "url": "https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SillyTavern Documentation, Welcome",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Candy AI vs Kindroid on Cost, Memory and the End of Free Chat",
+          "url": "https://www.roborhythms.com/candy-ai-vs-kindroid/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Is Kindroid NSFW Now That Suggestive Kins Are Hidden by Default",
+          "url": "https://www.roborhythms.com/is-kindroid-nsfw/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomi, homepage",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "AutoGPT, Nomi AI Pricing",
+          "url": "https://autogpt.net/nomi-ai-pricing/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Candy AI Pricing Review",
+          "url": "https://www.roborhythms.com/candy-ai-pricing/",
+          "checked": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "CrushOn AI Alternatives: 8 Options Compared (2026)",
+      "url": "https://roleplaya.com/blog/crushon-ai-alternative/",
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "title": "RoboRhythms, CrushOn AI Free Tier Changed in April 2026",
+          "url": "https://www.roborhythms.com/crushon-ai-free-tier-change-2026/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Jenova, CrushOn AI Review: Features, Pricing, Safety",
+          "url": "https://www.jenova.ai/en/resources/crushon-ai-review",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Mozilla Foundation, Privacy Not Included: CrushOn.AI",
+          "url": "https://www.mozillafoundation.org/en/privacynotincluded/crushon-ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, September 2026 Pricing Update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, Tokens and Context",
+          "url": "https://docs.spicychat.ai/advanced/tokens-and-context.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, Conversation Images",
+          "url": "https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat Docs, Age Verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What SpicyChat Free Tier Limits Cost You",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, FAQ: Subscriptions",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Is Janitor+ Worth It",
+          "url": "https://www.roborhythms.com/janitor-plus-worth-it/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, Age Verification for Australia, Brazil and the UK",
+          "url": "https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI Help, Limited and Limitless",
+          "url": "https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Chub AI, Chub Subscription (Mars)",
+          "url": "https://chub.ai/mars",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "WeavAI, Chub AI 2026 Review: Pricing, Credits and Guide",
+          "url": "https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Candy AI Review",
+          "url": "https://www.roborhythms.com/candy-ai-review/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid Docs, Plans and Pricing",
+          "url": "https://kindroid.ai/v2/docs/subscriptions/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid Docs, Age Verification",
+          "url": "https://kindroid.ai/v2/docs/age-verification/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid Docs, Moderation Guidelines",
+          "url": "https://kindroid.ai/v2/docs/moderation-guidelines/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "WeavAI, Kindroid 2026 Review: Memory, Price and Free Tier Changes",
+          "url": "https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomi, home page",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomipedia, Can we request or receive nude or NSFW photos?",
+          "url": "https://wiki.nomi.ai/Can_we_request/receive_nude_or_NSFW_photos%3F",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "HollywoodLife, How Much Does an AI Girlfriend Cost in 2026?",
+          "url": "https://hollywoodlife.com/2026/09/24/how-much-ai-girlfriend-cost-2026/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SillyTavern Docs, What is SillyTavern",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "Talkie Alternatives: 8 Options Compared (2026)",
+      "url": "https://roleplaya.com/blog/talkie-alternative/",
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "title": "Bureau of Investigative Journalism, Talkie and the App Store",
+          "url": "https://www.thebureauinvestigates.com/stories/2026-11-27/talkie-chatbot-apple-app-store-bureau-investigation",
+          "checked": ""
+        },
+        {
+          "title": "Tech Times, Apple removes Talkie from the App Store",
+          "url": "https://www.techtimes.com/articles/331557/20261126/apple-removes-chinese-ai-app-talkie-app-store-over-child-safety-concerns.htm",
+          "checked": ""
+        },
+        {
+          "title": "RoboRhythms, Does Talkie allow NSFW",
+          "url": "https://www.roborhythms.com/does-talkie-allow-nsfw/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Google Play, SUBSUP developer page (Talkie)",
+          "url": "https://play.google.com/store/apps/developer?id=SUBSUP",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Character AI listing",
+          "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "eesel, Character AI pricing",
+          "url": "https://www.eesel.ai/blog/character-ai-pricing",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "All About Cookies, Character.AI age verification",
+          "url": "https://allaboutcookies.org/character-ai-age-verification",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "AI Companion Pick, Character AI Rooms guide",
+          "url": "https://aicompanionpick.com/character-ai-rooms-feature-full-guide",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid, home page",
+          "url": "https://kindroid.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid docs, subscriptions",
+          "url": "https://kindroid.ai/v2/docs/subscriptions/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid docs, moderation guidelines",
+          "url": "https://kindroid.ai/v2/docs/moderation-guidelines/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Kindroid listing",
+          "url": "https://apps.apple.com/us/app/kindroid/id6451038161",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomi, home page",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Nomi listing",
+          "url": "https://apps.apple.com/us/app/id6450270929",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomipedia, nude or NSFW photos",
+          "url": "https://wiki.nomi.ai/Can_we_request/receive_nude_or_NSFW_photos%3F",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Replika listing",
+          "url": "https://apps.apple.com/us/app/replika-virtual-ai-friend/id1158555867",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "AI Companion Pick, Replika relationship modes",
+          "url": "https://aicompanionpick.com/replika-relationship-mode-features-explained",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, Limited and Limitless",
+          "url": "https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Janitor: Interactive Stories listing",
+          "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat docs, September 2026 pricing update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat docs, age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, SpicyChat free user limits",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Perchance AI character chat",
+          "url": "https://www.roborhythms.com/perchance-ai-character-chat/",
+          "checked": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "Chai Alternatives: 8 Options Compared (2026)",
+      "url": "https://roleplaya.com/blog/chai-alternative/",
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "title": "Chai, Safety Center",
+          "url": "https://www.chai-research.com/safety",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Chai subscription paywall",
+          "url": "https://www.roborhythms.com/chai-ai-subscription-paywall-2026/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, What happened to Chai",
+          "url": "https://www.roborhythms.com/what-happened-to-chai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, Chai Ultra vs Premium",
+          "url": "https://www.roborhythms.com/chai-ultra-vs-premium/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, age verification for Australia, Brazil and the UK",
+          "url": "https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Janitor AI help centre, Limited and Limitless",
+          "url": "https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Janitor: Interactive Stories listing",
+          "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat docs, September 2026 pricing update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat docs, age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SpicyChat docs, group chat",
+          "url": "https://docs.spicychat.ai/product-guides/group-chat.md",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "RoboRhythms, SpicyChat free user limits",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Character AI listing",
+          "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "eesel, Character AI pricing",
+          "url": "https://www.eesel.ai/blog/character-ai-pricing",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "All About Cookies, Character.AI age verification",
+          "url": "https://allaboutcookies.org/character-ai-age-verification",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid docs, subscriptions",
+          "url": "https://kindroid.ai/v2/docs/subscriptions/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid docs, moderation guidelines",
+          "url": "https://kindroid.ai/v2/docs/moderation-guidelines/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Kindroid listing",
+          "url": "https://apps.apple.com/us/app/kindroid/id6451038161",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomi, home page",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Nomi listing",
+          "url": "https://apps.apple.com/us/app/id6450270929",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomipedia, nude or NSFW photos",
+          "url": "https://wiki.nomi.ai/Can_we_request/receive_nude_or_NSFW_photos%3F",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "Apple App Store, Replika listing",
+          "url": "https://apps.apple.com/us/app/replika-virtual-ai-friend/id1158555867",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "AI Companion Pick, Replika relationship modes",
+          "url": "https://aicompanionpick.com/replika-relationship-mode-features-explained",
+          "checked": "2026-12-09"
+        },
+        {
+          "title": "SillyTavern documentation",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-09"
+        }
+      ]
+    }
+  ]
+}
