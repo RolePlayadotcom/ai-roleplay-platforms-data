@@ -1,0 +1,65 @@
+# Kindroid: prices, content rules, platforms and memory
+
+Published facts about Kindroid, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+
+## Prices
+
+| Fact | Kindroid |
+|---|---|
+| Free tier | No ongoing free plan; one-time preview of 50 messages and 5 selfies |
+| Cheapest paid plan | $15.99 a month in the App Store; web is cheaper, about $13.99 (reported) |
+| Top plan | MAX add-on $68.99 a month on top of the subscription and the $28.99 Ultra add-on (App Store) |
+| Annual option | $159.99 a year, or $42.99 for 3 months (App Store) |
+
+## Content rules and age checks
+
+| Fact | Kindroid |
+|---|---|
+| Adult text allowed | Yes, between adults, with three named red lines |
+| Explicit images | Policy does not say; media is scanned |
+| Age check, method and regions | Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID; worldwide |
+
+## Where it runs
+
+| Fact | Kindroid |
+|---|---|
+| Web | Yes |
+| iOS App Store | Listed, rated 18+ |
+| Google Play | Listed |
+| Other install | None |
+
+## Memory and features
+
+| Fact | Kindroid |
+|---|---|
+| Context and memory | Backstory, key memories and long-term recall; Cascaded Memory for subscribers |
+| Group chats | Yes, plus Rooms in beta |
+| Voice | Voice messages, voice calls and video calls |
+| Character card import | Not published |
+
+## Comparison tables that include Kindroid
+
+- [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [SpicyChat alternatives compared](../data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
+- [Price comparison with SpicyChat as the baseline](../data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
+- [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
+- [Prices compared, with CrushOn as the baseline](../data/comparisons/crushon_ai_alternative__prices_compared_with_crushon_as_the_baseline.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
+- [Talkie alternatives at a glance](../data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
+- [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
+- [Chai alternatives at a glance](../data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+
+## Sources
+
+- [Kindroid, home page](https://kindroid.ai/), checked 9 December 2026
+- [Kindroid docs, subscriptions](https://kindroid.ai/v2/docs/subscriptions/), checked 9 December 2026
+- [Kindroid docs, age verification](https://kindroid.ai/v2/docs/age-verification/), checked 9 December 2026
+- [Kindroid docs, moderation guidelines](https://kindroid.ai/v2/docs/moderation-guidelines/), checked 9 December 2026
+- [Apple App Store, Kindroid listing](https://apps.apple.com/us/app/kindroid/id6451038161), checked 9 December 2026
+- [WeavAI, Kindroid 2026 review](https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/), checked 9 December 2026
+
+Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

@@ -1,0 +1,63 @@
+# Nomi: prices, content rules, platforms and memory
+
+Published facts about Nomi, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+
+## Prices
+
+| Fact | Nomi |
+|---|---|
+| Free tier | Free to start, no card; limits not published by Nomi |
+| Cheapest paid plan | Launch Plan $9.99 a month (App Store) |
+| Top plan | Standard Plan $15.99 a month (App Store) |
+| Annual option | Launch $59.99 or Standard $99.99 a year (App Store) |
+
+## Content rules and age checks
+
+| Fact | Nomi |
+|---|---|
+| Adult text allowed | Its homepage calls Nomi unfiltered; explicit chat reported by reviewers |
+| Explicit images | No; nude photos are not allowed |
+| Age check, method and regions | Date of birth at sign-up; 18+ in its terms and on the App Store |
+
+## Where it runs
+
+| Fact | Nomi |
+|---|---|
+| Web | Yes |
+| iOS App Store | Listed, rated 18+ |
+| Google Play | Listed |
+| Other install | Home screen web app |
+
+## Memory and features
+
+| Fact | Nomi |
+|---|---|
+| Context and memory | Short, medium and long-term memory |
+| Group chats | Yes |
+| Voice | Voice messages and hands-free calls |
+| Character card import | Not published |
+
+## Comparison tables that include Nomi
+
+- [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [SpicyChat alternatives compared](../data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
+- [Price comparison with SpicyChat as the baseline](../data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
+- [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
+- [Prices compared, with CrushOn as the baseline](../data/comparisons/crushon_ai_alternative__prices_compared_with_crushon_as_the_baseline.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
+- [Talkie alternatives at a glance](../data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
+- [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
+- [Chai alternatives at a glance](../data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+
+## Sources
+
+- [Nomi, home page](https://nomi.ai/), checked 9 December 2026
+- [Apple App Store, Nomi listing](https://apps.apple.com/us/app/id6450270929), checked 9 December 2026
+- [Nomipedia, what platforms does Nomi support](https://wiki.nomi.ai/What_platforms_does_Nomi_support%3F), checked 9 December 2026
+- [Nomipedia, nude or NSFW photos](https://wiki.nomi.ai/Can_we_request/receive_nude_or_NSFW_photos%3F), checked 9 December 2026
+- [Nomi, terms of service](https://nomi.ai/terms-of-service/), checked 9 December 2026
+- [DreamGen, Nomi AI review](https://dreamgen.com/blog/articles/nomi-ai-review), checked 9 December 2026
+
+Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

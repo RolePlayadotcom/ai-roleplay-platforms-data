@@ -6,6 +6,12 @@ Dated, sourced facts about 15 AI roleplay and character chat products, in CSV an
 
 Products covered: Character.AI, Janitor AI, SpicyChat, CrushOn AI, Chub AI, Chai, PolyBuzz, Talkie, Kindroid, Nomi, Replika, Candy AI, SillyTavern, Perchance, RolePlaya.
 
+## Start here
+
+- **[Answers by question](ANSWERS.md)**: which products have a free tier, allow adult text, check age, run in a browser, have group chats, voice, memory or card import. One table per question, every product in the same order, nothing ranked.
+- **[Product profiles](platforms/)**: one page per product with every fact and its sources, for example [Character.AI](platforms/character-ai.md), [Janitor AI](platforms/janitor-ai.md), [Kindroid](platforms/kindroid.md), [SillyTavern](platforms/sillytavern.md) and [RolePlaya](platforms/roleplaya.md).
+- **Raw data**: the CSV and JSON files listed below.
+
 ## Who made this
 
 The [RolePlaya](https://roleplaya.com/) team. RolePlaya is one of the products in the tables, listed in the same format and the same order as every other row, with its weaker points left in (for example, it is not on the app stores and group chats hold 2 or 3 characters). If you think a row about any product is wrong, including ours, open an issue with a link and we will check it and correct the data.
@@ -14,6 +20,9 @@ The [RolePlaya](https://roleplaya.com/) team. RolePlaya is one of the products i
 
 | File | What it holds |
 |---|---|
+| `ANSWERS.md` | The facts arranged by question, as readable tables |
+| `platforms/*.md` | One profile per product: every fact, the comparison tables it appears in, and its sources |
+| `datapackage.json`, `CITATION.cff` | Machine-readable description of the files and how to cite the data |
 | `data/platforms.csv` | One row per product: prices, content rules and age checks, platforms, memory and features, the source URLs for that row and the date checked |
 | `data/platforms.json` | The same facts grouped by topic, with each product's sources as title, URL and checked date |
 | `data/comparisons.json` | 13 comparison tables from the alternatives and memory guides, each with its page and checked date |

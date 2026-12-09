@@ -1,0 +1,51 @@
+# PolyBuzz: prices, content rules, platforms and memory
+
+Published facts about PolyBuzz, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+
+## Prices
+
+| Fact | PolyBuzz |
+|---|---|
+| Free tier | Yes, free to start |
+| Cheapest paid plan | Poly Standard $9.90 a month (old iOS listing, reported) |
+| Top plan | Poly Ultimate $29.90 a month (old iOS listing, reported) |
+| Annual option | Not published |
+
+## Content rules and age checks
+
+| Fact | PolyBuzz |
+|---|---|
+| Adult text allowed | No; its terms ban pornography and sexual acts for all users (reported) |
+| Explicit images | No, same ban |
+| Age check, method and regions | Date of birth for everyone; UK users check through Ondato or Yoti (reported) |
+
+## Where it runs
+
+| Fact | PolyBuzz |
+|---|---|
+| Web | Yes |
+| iOS App Store | Left on 15 October 2026 |
+| Google Play | Gone since 5 December 2026 (reported) |
+| Other install | Older installed Android copies still worked on 5 December (reported) |
+
+## Memory and features
+
+| Fact | PolyBuzz |
+|---|---|
+| Context and memory | Not published |
+| Group chats | Not published |
+| Voice | Not published |
+| Character card import | Not published |
+
+## Comparison tables that include PolyBuzz
+
+- [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+
+## Sources
+
+- [CompanionHunt, PolyBuzz leaves Google Play](https://companionhunt.com/news/polybuzz-google-play/), checked 9 December 2026
+- [RoboRhythms, PolyBuzz compliance policy](https://www.roborhythms.com/polybuzz-compliance-policy/), checked 9 December 2026
+
+Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

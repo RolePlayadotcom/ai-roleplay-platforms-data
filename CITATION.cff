@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "AI roleplay platforms: comparison data"
+authors:
+  - name: "RolePlaya"
+    website: "https://roleplaya.com/"
+repository-code: "https://github.com/RolePlayadotcom/ai-roleplay-platforms-data"
+url: "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
+license: CC-BY-4.0
+version: "2026-12-09"
+date-released: "2026-12-09"
+keywords:
+  - ai roleplay
+  - character chat
+  - ai companions
+  - pricing comparison
+

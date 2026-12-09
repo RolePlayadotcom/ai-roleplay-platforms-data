@@ -1,0 +1,137 @@
+{
+  "name": "ai-roleplay-platforms-data",
+  "title": "AI roleplay platforms: comparison data",
+  "description": "Dated, sourced facts about 15 AI roleplay and character chat products: prices, free tiers, content rules, age checks, platforms, memory, group chats, voice and character card import.",
+  "homepage": "https://github.com/RolePlayadotcom/ai-roleplay-platforms-data",
+  "version": "2026-12-09",
+  "created": "2026-12-09",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "RolePlaya",
+      "path": "https://roleplaya.com/",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "ai roleplay",
+    "character chat",
+    "ai companions",
+    "pricing",
+    "comparison",
+    "long-term memory"
+  ],
+  "resources": [
+    {
+      "name": "platforms",
+      "path": "data/platforms.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per product: prices, content rules and age checks, platforms, memory and features, sources and checked date."
+    },
+    {
+      "name": "sources",
+      "path": "data/sources.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every source behind the data with the page that cites it and the date checked."
+    },
+    {
+      "name": "ai-roleplay-long-term-memory-what-each-site-publishes-about-memory",
+      "path": "data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What each site publishes about memory (AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "character-ai-alternative-character-ai-alternatives-at-a-glance",
+      "path": "data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Character AI alternatives at a glance (Character AI Alternatives: 8 Apps Compared for 2026), checked 2026-12-09."
+    },
+    {
+      "name": "character-ai-alternative-price-comparison",
+      "path": "data/comparisons/character_ai_alternative__price_comparison.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Price comparison (Character AI Alternatives: 8 Apps Compared for 2026), checked 2026-12-09."
+    },
+    {
+      "name": "janitor-ai-alternative-the-8-janitor-ai-alternatives-at-a-glance",
+      "path": "data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 8 Janitor AI alternatives at a glance (Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "janitor-ai-alternative-price-comparison",
+      "path": "data/comparisons/janitor_ai_alternative__price_comparison.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Price comparison (Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "spicychat-alternative-spicychat-alternatives-compared",
+      "path": "data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "SpicyChat alternatives compared (SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "spicychat-alternative-price-comparison-with-spicychat-as-the-baseline",
+      "path": "data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Price comparison with SpicyChat as the baseline (SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "crushon-ai-alternative-crushon-ai-alternatives-at-a-glance",
+      "path": "data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "CrushOn AI alternatives at a glance (CrushOn AI Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "crushon-ai-alternative-prices-compared-with-crushon-as-the-baseline",
+      "path": "data/comparisons/crushon_ai_alternative__prices_compared_with_crushon_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with CrushOn as the baseline (CrushOn AI Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "talkie-alternative-talkie-alternatives-at-a-glance",
+      "path": "data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Talkie alternatives at a glance (Talkie Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "talkie-alternative-prices-compared-with-talkie-as-the-baseline",
+      "path": "data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with Talkie as the baseline (Talkie Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "chai-alternative-chai-alternatives-at-a-glance",
+      "path": "data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Chai alternatives at a glance (Chai Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "chai-alternative-prices-compared-with-chai-as-the-baseline",
+      "path": "data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with Chai as the baseline (Chai Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    }
+  ]
+}
