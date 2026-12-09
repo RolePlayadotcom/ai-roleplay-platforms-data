@@ -44,7 +44,7 @@ Written by the RolePlaya team about its own product, from its public [pricing](h
 | Fact | RolePlaya |
 |---|---|
 | What it is | An AI roleplay site for adults (18 and over), built for long, story-driven roleplay with characters that remember you |
-| Address | [roleplaya.com](https://roleplaya.com/), runs in any browser and installs to the home screen; no app store app |
+| Address | [roleplaya.com](https://roleplaya.com/), runs in any browser and installs to the home screen; not on the App Store or Google Play |
 | Open since | July 2025 |
 | Members | More than 55,000 registered accounts as of December 2026 |
 | Free plan | 50 messages a day, no card needed, no time limit, no adverts |
@@ -62,13 +62,13 @@ Written by the RolePlaya team about its own product, from its public [pricing](h
 | Your own persona | Playas: the member's own characters with a name, look and backstory |
 | Companion | Dream Partner: a private companion with a daily diary and milestones |
 | Images and video | Image generation in chat on every plan (2 to 4 free generations a day), short animated clips with Playa Points |
-| Voice | 64 character voices and in-story voice calls on Total Playa |
+| Voice | 64 character voices on Total Playa. In-story voice calls on every plan, paid with Playa Points: 75 a minute on Free, 50 on Bit of a Playa, 35 on Total Playa |
 | Import | Character cards as PNG or JSON (V2 and V3), and chats from other sites |
 | Languages | Characters reply in the member's browser language, more than 35 languages |
 
 ### Where RolePlaya is weaker
 
-- It is not on the App Store or Google Play. It runs in the browser only.
+- It is not on the App Store or Google Play. It runs in the browser, with a home screen install or an Android download from the site.
 - Group scenes hold 2 or 3 characters. Several other products allow more.
 - The free plan is capped at 50 messages a day. Janitor AI has no daily message cap on its standard models.
 - Long-term memory across chats costs Playa Points per character unless you are on the top plan.
