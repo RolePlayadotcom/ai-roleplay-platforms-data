@@ -19,6 +19,7 @@ The [RolePlaya](https://roleplaya.com/) team. RolePlaya is one of the products i
 | `data/comparisons.json` | 13 comparison tables from the alternatives and memory guides, each with its page and checked date |
 | `data/comparisons/*.csv` | The same tables, one CSV each |
 | `data/sources.csv` | Every source behind the data (91 distinct URLs), with the page that cites it and the date it was checked |
+| `app-store-checks/app_store_listings.csv` | Weekly check of whether AI chat apps removed from Apple's App Store are listed in five countries, with the script that runs it. See [app-store-checks](app-store-checks/) |
 
 Column names in `platforms.csv` are `topic__field`, for example `prices__cheapest_paid_plan` or `memory_features__group_chats`.
 
