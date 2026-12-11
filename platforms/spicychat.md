@@ -52,6 +52,8 @@ Published facts about SpicyChat, last checked 9 December 2026. Part of the [AI r
 - [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [Chai alternatives at a glance](../data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
+- [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 
 ## Sources
 

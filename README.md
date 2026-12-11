@@ -2,7 +2,7 @@
 
 Dated, sourced facts about 15 AI roleplay and character chat products, in CSV and JSON. Prices, free tiers, content rules, age checks, where each product runs, memory, group chats, voice and character card import.
 
-**Last checked: 9 December 2026.** The data is regenerated every week from the comparison pages on roleplaya.com and committed only when something changed, so the commit history doubles as a change log for prices and rules in this market.
+**Last checked: 10 December 2026.** The data is regenerated every week from the comparison pages on roleplaya.com and committed only when something changed, so the commit history doubles as a change log for prices and rules in this market.
 
 Products covered: Character.AI, Janitor AI, SpicyChat, CrushOn AI, Chub AI, Chai, PolyBuzz, Talkie, Kindroid, Nomi, Replika, Candy AI, SillyTavern, Perchance, RolePlaya.
 
@@ -25,7 +25,7 @@ The [RolePlaya](https://roleplaya.com/) team. RolePlaya is one of the products i
 | `datapackage.json`, `CITATION.cff` | Machine-readable description of the files and how to cite the data |
 | `data/platforms.csv` | One row per product: prices, content rules and age checks, platforms, memory and features, the source URLs for that row and the date checked |
 | `data/platforms.json` | The same facts grouped by topic, with each product's sources as title, URL and checked date |
-| `data/comparisons.json` | 13 comparison tables from the alternatives and memory guides, each with its page and checked date |
+| `data/comparisons.json` | 15 comparison tables from the alternatives and memory guides, each with its page and checked date |
 | `data/comparisons/*.csv` | The same tables, one CSV each |
 | `data/sources.csv` | Every source behind the data (91 distinct URLs), with the page that cites it and the date it was checked |
 | `app-store-checks/app_store_listings.csv` | Weekly check of whether AI chat apps removed from Apple's App Store are listed in five countries, with the script that runs it. See [app-store-checks](app-store-checks/) |
@@ -50,6 +50,7 @@ Column names in `platforms.csv` are `topic__field`, for example `prices__cheapes
 - [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/), last checked 9 December 2026
 - [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/), last checked 9 December 2026
 - [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/), last checked 9 December 2026
+- [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/), last checked 10 December 2026
 
 ## Licence
 

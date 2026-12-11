@@ -44,6 +44,8 @@ Published facts about Perchance, last checked 9 December 2026. Part of the [AI r
 - [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
 - [Talkie alternatives at a glance](../data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
+- [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
+- [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 
 ## Sources
 

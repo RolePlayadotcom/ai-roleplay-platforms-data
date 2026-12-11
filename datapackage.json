@@ -132,6 +132,20 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Prices compared, with Chai as the baseline (Chai Alternatives: 8 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "polybuzz-alternative-polybuzz-alternatives-at-a-glance",
+      "path": "data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "PolyBuzz alternatives at a glance (PolyBuzz Alternatives: 8 Options Compared (2026)), checked 2026-12-10."
+    },
+    {
+      "name": "polybuzz-alternative-prices-compared-with-polybuzz-as-the-baseline",
+      "path": "data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with PolyBuzz as the baseline (PolyBuzz Alternatives: 8 Options Compared (2026)), checked 2026-12-10."
     }
   ]
 }

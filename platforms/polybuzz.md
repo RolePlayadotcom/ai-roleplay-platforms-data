@@ -42,6 +42,7 @@ Published facts about PolyBuzz, last checked 9 December 2026. Part of the [AI ro
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
 - [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
 - [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 
 ## Sources
 

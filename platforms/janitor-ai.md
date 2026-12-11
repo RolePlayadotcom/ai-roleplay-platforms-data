@@ -49,6 +49,7 @@ Published facts about Janitor AI, last checked 9 December 2026. Part of the [AI 
 - [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
 - [Talkie alternatives at a glance](../data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [Chai alternatives at a glance](../data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 
 ## Sources
 

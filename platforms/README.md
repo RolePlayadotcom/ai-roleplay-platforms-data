@@ -18,4 +18,4 @@ One page per product with every fact in the data and the sources behind it. Last
 | [Candy AI](candy-ai.md) | 5 messages in total, one character and one image (reported) | Premium $13.99 a month, $9.99 for the first month (reported) | Yes, on Premium (reported) |
 | [SillyTavern](sillytavern.md) | Free, open-source software | None; you pay for the model service or your own hardware | No rules of its own; set by the model you connect |
 | [Perchance](perchance.md) | Free with no account; unlimited messages and images (reported) | None | Not published; shared characters pass a moderation check |
-| [RolePlaya](roleplaya.md) | 50 messages a day, no adverts, no card | Bit of a Playa $11.99 a month, or a 24-hour pass for $2.49 | Mature themes between adult characters, fewer filters, moderated; nothing involving minors |
+| [RolePlaya](roleplaya.md) | 50 messages a day, no adverts, no card | Bit of a Playa $11.99 a month, or a 24-hour pass for $2.49 | Mature themes for adults, between adult characters, moderated; nothing involving minors |

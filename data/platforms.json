@@ -698,9 +698,9 @@
         "annual_option": "$89.99 or $189.99 a year"
       },
       "content_rules": {
-        "adult_text_allowed": "Mature themes between adult characters, fewer filters, moderated; nothing involving minors",
-        "explicit_images": "No; images never contain nudity",
-        "age_check_method_and_regions": "Adults only, with age checks; members who say they are under 18 have free accounts disabled"
+        "adult_text_allowed": "Mature themes for adults, between adult characters, moderated; nothing involving minors",
+        "explicit_images": "No; images never contain explicit nudity",
+        "age_check_method_and_regions": "Adults only (18+); members in the UK and Australia, and anyone whose age is in doubt, pass an independent age check (a credit card counts, no ID upload); members who say they are under 18 have free accounts disabled"
       },
       "platforms": {
         "web": "Yes",

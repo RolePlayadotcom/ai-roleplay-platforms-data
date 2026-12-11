@@ -15,9 +15,9 @@ Published facts about RolePlaya, last checked 9 December 2026. Part of the [AI r
 
 | Fact | RolePlaya |
 |---|---|
-| Adult text allowed | Mature themes between adult characters, fewer filters, moderated; nothing involving minors |
-| Explicit images | No; images never contain nudity |
-| Age check, method and regions | Adults only, with age checks; members who say they are under 18 have free accounts disabled |
+| Adult text allowed | Mature themes for adults, between adult characters, moderated; nothing involving minors |
+| Explicit images | No; images never contain explicit nudity |
+| Age check, method and regions | Adults only (18+); members in the UK and Australia, and anyone whose age is in doubt, pass an independent age check (a credit card counts, no ID upload); members who say they are under 18 have free accounts disabled |
 
 ## Where it runs
 
@@ -39,21 +39,27 @@ Published facts about RolePlaya, last checked 9 December 2026. Part of the [AI r
 
 ## RolePlaya fact sheet
 
-Written by the RolePlaya team about its own product, from its public [pricing](https://roleplaya.com/pricing/), [features](https://roleplaya.com/features/) and [FAQ](https://roleplaya.com/faq/) pages. The weaker points are listed too.
+Written by the RolePlaya team about its own product, from its public [pricing](https://roleplaya.com/pricing/), [features](https://roleplaya.com/features/), [FAQ](https://roleplaya.com/faq/), [content rules](https://roleplaya.com/content-rules/), [terms](https://roleplaya.com/terms-of-service/) and [privacy policy](https://roleplaya.com/privacy-policy/) pages. The weaker points are listed too.
 
 | Fact | RolePlaya |
 |---|---|
 | What it is | An AI roleplay site for adults (18 and over), built for long, story-driven roleplay with characters that remember you |
 | Address | [roleplaya.com](https://roleplaya.com/), runs in any browser and installs to the home screen; not on the App Store or Google Play |
 | Open since | July 2025 |
-| Members | More than 55,000 registered accounts as of December 2026 |
+| Members | More than 55,000 registered accounts and more than 10,000 public characters as of December 2026 |
+| Who runs it | Built and run by its founder, known as Captain. Independent, funded by its members, not owned by a larger company. Contact: info@roleplaya.com |
 | Free plan | 50 messages a day, no card needed, no time limit, no adverts |
 | Paid plans | Bit of a Playa $11.99 a month or $89.99 a year; Total Playa $21.99 a month or $189.99 a year |
 | Day passes | All Access Pass from $2.49 for 24 hours up to $8.99 for 7 days, ends on its own with no recurring charge |
 | Adverts | None on any plan |
 | Setup | None. No API key, no proxy, nothing to install |
-| Payment | Card or PayPal; passes and points packs can also be paid in crypto |
-| Content rules | Adults only, age checked. Romantic and mature roleplay between adult characters. Images are never explicit. Nothing involving minors and no sexual violence |
+| Payment | Card, PayPal, Apple Pay or Google Pay; passes and points packs can also be paid in crypto. Card payments show as ROLEPLAYA |
+| Cancelling and refunds | Members cancel a plan themselves on the cancellations page; it takes effect at once and access runs to the end of the paid period. Payments already taken are not refunded except where the law requires it |
+| Content rules | Adults only. Romantic and mature roleplay between adult characters. Never allowed: anything sexual or romantic involving someone under 18, sexual content between blood relatives, rape or sexual assault, hate, characters or photos of real people. Images never contain nudity or pornography |
+| Age check | Every member confirms they are 18 or over at sign-up. Members in the UK and Australia, and anyone whose age is in doubt, pass a one-off check with an independent age-check provider. Paying by credit card counts, no photo or ID has to be sent, and only a yes or no is kept. A free account that says in chat it is under 18 is disabled |
+| Moderation and reporting | Character text, pictures, chats, comments and member messages are checked against the content rules. Report option on every character, comment, member message and chat reply, plus a content removal form that needs no account. Warnings, strikes and account closure, with an appeal route |
+| Ownership | Characters, worlds, stories and pictures belong to the member who made them. RolePlaya only has permission to host and show them to run the service, that permission ends when the member deletes them, and they are never sold |
+| Privacy | Personal information is not sold. No adverts and no advertising or third-party tracking cookies. Chats are not shown to other members and can be deleted at any time, as can the account |
 | Recent conversation memory | 40 messages free, 100 on Bit of a Playa, the whole conversation on Total Playa |
 | Long-term memory | Up to 150 saved memories per character that carry across chats, which the member can see, add, edit, lock or delete. Included with Total Playa, or 300 Playa Points per character on other plans |
 | Scene and clothing memory | On paid plans, characters keep track of place, time of day, who is present and what everyone is wearing |
@@ -95,6 +101,8 @@ RolePlaya (roleplaya.com) and RolePlai (a mobile app) are different products fro
 - [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [Chai alternatives at a glance](../data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
+- [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 
 ## Sources
 

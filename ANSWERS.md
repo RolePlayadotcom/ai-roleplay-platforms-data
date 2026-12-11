@@ -118,7 +118,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Candy AI](platforms/candy-ai.md) | Yes, on Premium (reported) |
 | [SillyTavern](platforms/sillytavern.md) | No rules of its own; set by the model you connect |
 | [Perchance](platforms/perchance.md) | Not published; shared characters pass a moderation check |
-| [RolePlaya](platforms/roleplaya.md) | Mature themes between adult characters, fewer filters, moderated; nothing involving minors |
+| [RolePlaya](platforms/roleplaya.md) | Mature themes for adults, between adult characters, moderated; nothing involving minors |
 
 ## Which AI roleplay sites generate explicit images?
 
@@ -138,7 +138,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Candy AI](platforms/candy-ai.md) | Yes, paid with tokens (reported) |
 | [SillyTavern](platforms/sillytavern.md) | Depends on the image engine you connect |
 | [Perchance](platforms/perchance.md) | Not published |
-| [RolePlaya](platforms/roleplaya.md) | No; images never contain nudity |
+| [RolePlaya](platforms/roleplaya.md) | No; images never contain explicit nudity |
 
 ## Which AI roleplay sites check your age, and how?
 
@@ -158,7 +158,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Candy AI](platforms/candy-ai.md) | 18+ checkbox (reported) |
 | [SillyTavern](platforms/sillytavern.md) | None; it is software you run yourself |
 | [Perchance](platforms/perchance.md) | Not published |
-| [RolePlaya](platforms/roleplaya.md) | Adults only, with age checks; members who say they are under 18 have free accounts disabled |
+| [RolePlaya](platforms/roleplaya.md) | Adults only (18+); members in the UK and Australia, and anyone whose age is in doubt, pass an independent age check (a credit card counts, no ID upload); members who say they are under 18 have free accounts disabled |
 
 ## Which AI roleplay sites work in a web browser?
 
@@ -335,3 +335,5 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 - [Prices compared, with Talkie as the baseline](data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/), checked 9 December 2026
 - [Chai alternatives at a glance](data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/), checked 9 December 2026
 - [Prices compared, with Chai as the baseline](data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/), checked 9 December 2026
+- [PolyBuzz alternatives at a glance](data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/), checked 10 December 2026
+- [Prices compared, with PolyBuzz as the baseline](data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/), checked 10 December 2026

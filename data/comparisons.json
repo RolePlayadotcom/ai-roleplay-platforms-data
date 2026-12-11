@@ -187,7 +187,7 @@
           "Best for": "Adults who want long, mature roleplay with memory and no adverts in a browser",
           "Free tier": "Yes, 50 messages a day, no adverts, no card",
           "Entry paid price": "$11.99 a month, or a $2.49 day pass",
-          "Adult content rules": "18+ only with age checks, mature themes between adult characters, images never contain nudity",
+          "Adult content rules": "18+ only, mature themes between adult characters, images never contain explicit nudity",
           "Memory": "40 recent messages free, 100 on Bit of a Playa, unlimited on Total Playa, plus up to 150 permanent memories per character",
           "Platforms": "Web, install to home screen, Android APK",
           "Source": "RolePlaya pricing",
@@ -445,7 +445,7 @@
           "Best for": "Long stories and worldbuilding with nothing to set up",
           "Free tier": "Yes, 50 messages a day, no adverts, no card",
           "Entry paid price": "$11.99 Bit of a Playa",
-          "Adult content": "18+ only with age checks, mature themes between adult characters, images never show nudity",
+          "Adult content": "18+ only, mature themes between adult characters, images never show nudity",
           "Needs API key": "No",
           "Memory": "40 recent messages free, 100 on Bit, whole conversation on Total, plus permanent memory",
           "Card import": "Yes, PNG and JSON, V2 and V3",
@@ -653,7 +653,7 @@
           "Free tier": "50 messages a day, no adverts, no card",
           "Entry paid price": "$11.99 a month",
           "Adult content": "18+ mature roleplay between adult characters, moderated",
-          "Explicit images": "No, images never contain nudity",
+          "Explicit images": "No, images never contain explicit nudity",
           "Memory": "40 messages free, 100 on Bit of a Playa, whole story on Total Playa",
           "Source": "RolePlaya pricing",
           "row_source_urls": []
@@ -858,8 +858,8 @@
           "Best for": "Long story roleplay, no adverts",
           "Free tier": "50 messages a day, no adverts, no card",
           "Entry paid price": "$11.99 (Bit of a Playa)",
-          "Adult content rules": "18+ only with age checks, mature themes between adult characters, moderated",
-          "Explicit images": "No, images never contain nudity",
+          "Adult content rules": "18+ only, mature themes between adult characters, moderated",
+          "Explicit images": "No, images never contain explicit nudity",
           "Memory": "40 messages free, 100 on Bit, whole story on Total, plus long-term memory",
           "Source": "RolePlaya pricing",
           "row_source_urls": []
@@ -981,7 +981,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Unlimited messages, whole-story memory, voices, adult styles",
+          "What you get": "Unlimited messages, whole-story memory, voices, 4 more storytelling styles",
           "row_source_urls": []
         }
       ]
@@ -1347,6 +1347,178 @@
           "Monthly": "$21.99",
           "Yearly": "$189.99",
           "What you get": "Whole-conversation memory, long-term memory on every character, 64 voices",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "PolyBuzz Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/polybuzz-alternative/",
+      "checked": "2026-12-10",
+      "table": "PolyBuzz alternatives at a glance",
+      "file": "data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv",
+      "columns": [
+        "Option",
+        "Best for",
+        "Free tier",
+        "Entry paid price",
+        "Adult text"
+      ],
+      "rows": [
+        {
+          "Option": "Character.AI",
+          "Best for": "A huge safe-for-work library",
+          "Free tier": "Yes, with adverts and limits",
+          "Entry paid price": "c.ai lite $4.99 a month (App Store)",
+          "Adult text": "No",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Janitor AI",
+          "Best for": "Unlimited free chat",
+          "Free tier": "Unlimited chats on standard models",
+          "Entry paid price": "Janitor+ $12.99 a month (App Store)",
+          "Adult text": "Yes, on bots marked Limitless",
+          "row_source_urls": []
+        },
+        {
+          "Option": "SpicyChat",
+          "Best for": "Adult roleplay with images",
+          "Free tier": "Yes, with adverts and short memory",
+          "Entry paid price": "Get A Taste $5.95 a month",
+          "Adult text": "Yes, for verified adults where checks apply",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Kindroid",
+          "Best for": "One detailed companion with calls",
+          "Free tier": "One-time preview of 50 messages",
+          "Entry paid price": "$15.99 a month (App Store)",
+          "Adult text": "Yes, between adults",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Nomi",
+          "Best for": "Memory and emotional continuity",
+          "Free tier": "Free to start, limits not published",
+          "Entry paid price": "Launch Plan $9.99 a month (App Store)",
+          "Adult text": "Reported by reviewers",
+          "row_source_urls": []
+        },
+        {
+          "Option": "Perchance",
+          "Best for": "Free chat with no account",
+          "Free tier": "Free, unlimited messages (reported)",
+          "Entry paid price": "None",
+          "Adult text": "Not published",
+          "row_source_urls": []
+        },
+        {
+          "Option": "SillyTavern",
+          "Best for": "Full control on your own device",
+          "Free tier": "Free software",
+          "Entry paid price": "None; you pay the model service you connect",
+          "Adult text": "Set by the model you connect",
+          "row_source_urls": []
+        },
+        {
+          "Option": "RolePlaya",
+          "Best for": "Long adult stories with no adverts",
+          "Free tier": "50 messages a day, no adverts, no card",
+          "Entry paid price": "Bit of a Playa $11.99 a month, or a $2.49 day pass",
+          "Adult text": "Mature themes between adult characters, moderated",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "PolyBuzz Alternatives: 8 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/polybuzz-alternative/",
+      "checked": "2026-12-10",
+      "table": "Prices compared, with PolyBuzz as the baseline",
+      "file": "data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv",
+      "columns": [
+        "Plan",
+        "Monthly",
+        "Yearly",
+        "What you get"
+      ],
+      "rows": [
+        {
+          "Plan": "PolyBuzz Free",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "Adverts about every five messages (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "PolyBuzz Poly Standard",
+          "Monthly": "$9.90",
+          "Yearly": "Not published",
+          "What you get": "Fewer adverts and more features (old iOS listing, reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "PolyBuzz Poly Ultimate",
+          "Monthly": "$29.90",
+          "Yearly": "Not published",
+          "What you get": "Top tier (old iOS listing, reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Character.AI c.ai lite / c.ai+",
+          "Monthly": "$4.99 / $9.99",
+          "Yearly": "$94.99 (c.ai+)",
+          "What you get": "Fewer limits; enhanced memory and unlimited calls on c.ai+",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Janitor+",
+          "Monthly": "$12.99",
+          "Yearly": "$99",
+          "What you get": "Five times the free context and priority (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "SpicyChat Get A Taste / I'm All In",
+          "Monthly": "$5.95 / $29.95",
+          "Yearly": "$60 / $299.95",
+          "What you get": "No adverts; up to 32K memory and images on I'm All In",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Kindroid",
+          "Monthly": "$15.99 (App Store)",
+          "Yearly": "$159.99",
+          "What you get": "Full companion features; web is cheaper (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Nomi Launch / Standard",
+          "Monthly": "$9.99 / $15.99",
+          "Yearly": "$59.99 / $99.99",
+          "What you get": "More messages and features (App Store)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Perchance and SillyTavern",
+          "Monthly": "$0",
+          "Yearly": "$0",
+          "What you get": "Free (SillyTavern needs a model service you pay for)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Bit of a Playa",
+          "Monthly": "$11.99",
+          "Yearly": "$89.99",
+          "What you get": "No daily limit, 100-message recent memory, more storytelling styles",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "RolePlaya Total Playa",
+          "Monthly": "$21.99",
+          "Yearly": "$189.99",
+          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
           "row_source_urls": []
         }
       ]
@@ -2133,6 +2305,103 @@
           "title": "SillyTavern documentation",
           "url": "https://docs.sillytavern.app/",
           "checked": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "title": "PolyBuzz Alternatives: 8 Options Compared (2026)",
+      "url": "https://roleplaya.com/polybuzz-alternative/",
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "title": "CompanionHunt, PolyBuzz leaves Google Play",
+          "url": "https://companionhunt.com/news/polybuzz-google-play/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "RoboRhythms, PolyBuzz compliance policy",
+          "url": "https://www.roborhythms.com/polybuzz-compliance-policy/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Apple App Store, Character AI listing",
+          "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "eesel, Character AI pricing",
+          "url": "https://www.eesel.ai/blog/character-ai-pricing",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "All About Cookies, Character.AI age verification",
+          "url": "https://allaboutcookies.org/character-ai-age-verification",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Janitor AI help centre, Limited and Limitless",
+          "url": "https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Apple App Store, Janitor: Interactive Stories listing",
+          "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "SpicyChat docs, September 2026 pricing update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "SpicyChat docs, age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "RoboRhythms, SpicyChat free user limits",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Kindroid docs, subscriptions",
+          "url": "https://kindroid.ai/v2/docs/subscriptions/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Kindroid docs, moderation guidelines",
+          "url": "https://kindroid.ai/v2/docs/moderation-guidelines/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Apple App Store, Kindroid listing",
+          "url": "https://apps.apple.com/us/app/kindroid/id6451038161",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Nomi, home page",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "Apple App Store, Nomi listing",
+          "url": "https://apps.apple.com/us/app/id6450270929",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "RoboRhythms, Perchance AI character chat",
+          "url": "https://www.roborhythms.com/perchance-ai-character-chat/",
+          "checked": "2026-12-10"
+        },
+        {
+          "title": "SillyTavern documentation",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-10"
         }
       ]
     }
