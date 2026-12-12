@@ -6,7 +6,7 @@ Published facts about Chai, last checked 9 December 2026. Part of the [AI rolepl
 
 | Fact | Chai |
 |---|---|
-| Free tier | 70 pieces a day from a check-in plus rewarded adverts; paywalled for free users in 22 countries (reported) |
+| Free tier | 20 pieces every 8 hours or 70 a day from a check-in, depending on the account, plus rewarded adverts; paywalled for free users in 22 countries (reported) |
 | Cheapest paid plan | Premium $13.99 a month (US App Store, reported) |
 | Top plan | Ultra $29.99 a month (reported) |
 | Annual option | Premium $134.99 a year (reported) |

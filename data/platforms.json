@@ -24,7 +24,7 @@
         "other_install": "None"
       },
       "memory_features": {
-        "context_and_memory": "Basic in-session memory free, up to 5 pinned messages per chat; enhanced memory on c.ai+",
+        "context_and_memory": "Basic in-session memory free, up to 15 pinned messages per chat; enhanced memory on c.ai+",
         "group_chats": "Yes, rooms with several characters (reported cap of 10)",
         "voice": "Yes, voice calls; unlimited on c.ai+",
         "character_card_import": "Not published"
@@ -197,15 +197,15 @@
     {
       "name": "CrushOn AI",
       "prices": {
-        "free_tier": "50 messages a day with adverts since April 2026 (reported)",
-        "cheapest_paid_plan": "Standard $5.99 a month, 2,000 messages (reported)",
-        "top_plan": "Deluxe $49.90 a month, unlimited messages (reported)",
-        "annual_option": "About 30% off on every paid tier (reported)"
+        "free_tier": "Unlimited chat on basic models plus 100 credits a month for better ones, with adverts (reported)",
+        "cheapest_paid_plan": "Standard $5.99 a month, 2,000 credits (reported)",
+        "top_plan": "Imperial $199.99 a month, 125,000 credits (reported)",
+        "annual_option": "Up to 47% off (reported)"
       },
       "content_rules": {
         "adult_text_allowed": "Yes (reported)",
         "explicit_images": "Not confirmed",
-        "age_check_method_and_regions": "Self-declared at sign-up (reported)"
+        "age_check_method_and_regions": "Self-declared at sign-up; a selfie, ID or card check before adult content in some countries (reported)"
       },
       "platforms": {
         "web": "Yes",
@@ -242,8 +242,8 @@
     {
       "name": "Chub AI",
       "prices": {
-        "free_tier": "One-time trial of a few dozen messages (reported)",
-        "cheapest_paid_plan": "Mercury $5 a month was the reported entry plan until mid 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026",
+        "free_tier": "20 messages a day on a lighter model (reported)",
+        "cheapest_paid_plan": "Mercury $5 a month was the reported entry plan until 28 June 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026",
         "top_plan": "Mars $20 a month (reported)",
         "annual_option": "Not published"
       },
@@ -259,7 +259,7 @@
         "other_install": "Android APK (reported)"
       },
       "memory_features": {
-        "context_and_memory": "8K on Mercury, 30K on one Mars model (reported); lorebooks",
+        "context_and_memory": "Up to 60K on its top model; lorebooks",
         "group_chats": "Yes (reported)",
         "voice": "Text to speech on Mars (reported)",
         "character_card_import": "It is a card marketplace: upload, share and fork cards"
@@ -277,7 +277,7 @@
     {
       "name": "Chai",
       "prices": {
-        "free_tier": "70 pieces a day from a check-in plus rewarded adverts; paywalled for free users in 22 countries (reported)",
+        "free_tier": "20 pieces every 8 hours or 70 a day from a check-in, depending on the account, plus rewarded adverts; paywalled for free users in 22 countries (reported)",
         "cheapest_paid_plan": "Premium $13.99 a month (US App Store, reported)",
         "top_plan": "Ultra $29.99 a month (reported)",
         "annual_option": "Premium $134.99 a year (reported)"
@@ -425,7 +425,7 @@
       },
       "memory_features": {
         "context_and_memory": "Backstory, key memories and long-term recall; Cascaded Memory for subscribers",
-        "group_chats": "Yes, plus Rooms in beta",
+        "group_chats": "Yes, plus Rooms",
         "voice": "Voice messages, voice calls and video calls",
         "character_card_import": "Not published"
       },
@@ -527,13 +527,13 @@
     {
       "name": "Replika",
       "prices": {
-        "free_tier": "Yes; only the Friend relationship status is free (reported)",
+        "free_tier": "To start only: around 100 messages (its own site)",
         "cheapest_paid_plan": "$7.99 a month (App Store, plan name not shown)",
         "top_plan": "$14.99 a month; a $89.99 Platinum purchase is also listed (App Store)",
         "annual_option": "$49.99 and $69.99 a year (App Store)"
       },
       "content_rules": {
-        "adult_text_allowed": "Romantic Partner status needs Pro (reported); explicit rules not published",
+        "adult_text_allowed": "Explicit rules not published",
         "explicit_images": "Not published",
         "age_check_method_and_regions": "Rated 18+ on the US App Store; method not published"
       },
@@ -546,7 +546,7 @@
       "memory_features": {
         "context_and_memory": "Remembers people, routines and goals (its own description)",
         "group_chats": "Not published",
-        "voice": "Voice calls; Pro needed (reported)",
+        "voice": "Voice and video calls (its own site)",
         "character_card_import": "Not published"
       },
       "sources": [
@@ -675,7 +675,7 @@
       },
       "memory_features": {
         "context_and_memory": "Long-term memory off by default and kept to one thread; about 6,000 tokens in total (reported)",
-        "group_chats": "Only in community versions (reported)",
+        "group_chats": "Yes, by adding more characters to a chat",
         "voice": "Not published",
         "character_card_import": "Tavern PNG cards (reported)"
       },
@@ -699,7 +699,7 @@
       },
       "content_rules": {
         "adult_text_allowed": "Mature themes for adults, between adult characters, moderated; nothing involving minors",
-        "explicit_images": "No; images never contain explicit nudity",
+        "explicit_images": "No; images never contain nudity",
         "age_check_method_and_regions": "Adults only (18+); members in the UK and Australia, and anyone whose age is in doubt, pass an independent age check (a credit card counts, no ID upload); members who say they are under 18 have free accounts disabled"
       },
       "platforms": {

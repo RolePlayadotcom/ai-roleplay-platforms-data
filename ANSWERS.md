@@ -27,14 +27,14 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | Yes, with adverts, daily swipe limits and a slow queue at peak times |
 | [Janitor AI](platforms/janitor-ai.md) | Yes, unlimited chats on standard models, about 9K tokens of context |
 | [SpicyChat](platforms/spicychat.md) | Yes, with adverts and 4K context; 2,000 messages a day when signed in (reported) |
-| [CrushOn AI](platforms/crushon-ai.md) | 50 messages a day with adverts since April 2026 (reported) |
-| [Chub AI](platforms/chub-ai.md) | One-time trial of a few dozen messages (reported) |
-| [Chai](platforms/chai.md) | 70 pieces a day from a check-in plus rewarded adverts; paywalled for free users in 22 countries (reported) |
+| [CrushOn AI](platforms/crushon-ai.md) | Unlimited chat on basic models plus 100 credits a month for better ones, with adverts (reported) |
+| [Chub AI](platforms/chub-ai.md) | 20 messages a day on a lighter model (reported) |
+| [Chai](platforms/chai.md) | 20 pieces every 8 hours or 70 a day from a check-in, depending on the account, plus rewarded adverts; paywalled for free users in 22 countries (reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Yes, free to start |
 | [Talkie](platforms/talkie.md) | Not published |
 | [Kindroid](platforms/kindroid.md) | No ongoing free plan; one-time preview of 50 messages and 5 selfies |
 | [Nomi](platforms/nomi.md) | Free to start, no card; limits not published by Nomi |
-| [Replika](platforms/replika.md) | Yes; only the Friend relationship status is free (reported) |
+| [Replika](platforms/replika.md) | To start only: around 100 messages (its own site) |
 | [Candy AI](platforms/candy-ai.md) | 5 messages in total, one character and one image (reported) |
 | [SillyTavern](platforms/sillytavern.md) | Free, open-source software |
 | [Perchance](platforms/perchance.md) | Free with no account; unlimited messages and images (reported) |
@@ -47,8 +47,8 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | c.ai lite $4.99 a month (App Store) |
 | [Janitor AI](platforms/janitor-ai.md) | Janitor+ $12.99 a month (App Store; the listing also shows an $8.99 monthly and a $9.99 weekly entry without explanation) |
 | [SpicyChat](platforms/spicychat.md) | Get A Taste $5.95 a month |
-| [CrushOn AI](platforms/crushon-ai.md) | Standard $5.99 a month, 2,000 messages (reported) |
-| [Chub AI](platforms/chub-ai.md) | Mercury $5 a month was the reported entry plan until mid 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026 |
+| [CrushOn AI](platforms/crushon-ai.md) | Standard $5.99 a month, 2,000 credits (reported) |
+| [Chub AI](platforms/chub-ai.md) | Mercury $5 a month was the reported entry plan until 28 June 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026 |
 | [Chai](platforms/chai.md) | Premium $13.99 a month (US App Store, reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Poly Standard $9.90 a month (old iOS listing, reported) |
 | [Talkie](platforms/talkie.md) | $9.99 a month (old iOS listing, reported) |
@@ -67,7 +67,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | c.ai+ $9.99 a month |
 | [Janitor AI](platforms/janitor-ai.md) | Janitor+ is the only plan |
 | [SpicyChat](platforms/spicychat.md) | I'm All In $29.95 a month |
-| [CrushOn AI](platforms/crushon-ai.md) | Deluxe $49.90 a month, unlimited messages (reported) |
+| [CrushOn AI](platforms/crushon-ai.md) | Imperial $199.99 a month, 125,000 credits (reported) |
 | [Chub AI](platforms/chub-ai.md) | Mars $20 a month (reported) |
 | [Chai](platforms/chai.md) | Ultra $29.99 a month (reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Poly Ultimate $29.90 a month (old iOS listing, reported) |
@@ -87,7 +87,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | c.ai+ $94.99 a year |
 | [Janitor AI](platforms/janitor-ai.md) | $99 a year (App Store) |
 | [SpicyChat](platforms/spicychat.md) | $60, $199.95 or $299.95 a year |
-| [CrushOn AI](platforms/crushon-ai.md) | About 30% off on every paid tier (reported) |
+| [CrushOn AI](platforms/crushon-ai.md) | Up to 47% off (reported) |
 | [Chub AI](platforms/chub-ai.md) | Not published |
 | [Chai](platforms/chai.md) | Premium $134.99 a year (reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Not published |
@@ -114,7 +114,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Talkie](platforms/talkie.md) | No; its terms ban pornographic content |
 | [Kindroid](platforms/kindroid.md) | Yes, between adults, with three named red lines |
 | [Nomi](platforms/nomi.md) | Its homepage calls Nomi unfiltered; explicit chat reported by reviewers |
-| [Replika](platforms/replika.md) | Romantic Partner status needs Pro (reported); explicit rules not published |
+| [Replika](platforms/replika.md) | Explicit rules not published |
 | [Candy AI](platforms/candy-ai.md) | Yes, on Premium (reported) |
 | [SillyTavern](platforms/sillytavern.md) | No rules of its own; set by the model you connect |
 | [Perchance](platforms/perchance.md) | Not published; shared characters pass a moderation check |
@@ -138,7 +138,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Candy AI](platforms/candy-ai.md) | Yes, paid with tokens (reported) |
 | [SillyTavern](platforms/sillytavern.md) | Depends on the image engine you connect |
 | [Perchance](platforms/perchance.md) | Not published |
-| [RolePlaya](platforms/roleplaya.md) | No; images never contain explicit nudity |
+| [RolePlaya](platforms/roleplaya.md) | No; images never contain nudity |
 
 ## Which AI roleplay sites check your age, and how?
 
@@ -147,7 +147,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | Age assurance on every account from automatic signals; flagged accounts verify with a Persona selfie, then a government ID if needed; worldwide |
 | [Janitor AI](platforms/janitor-ai.md) | One-time check in Australia, Brazil and the UK: face estimate from a video selfie, ID scan, or AgeKey |
 | [SpicyChat](platforms/spicychat.md) | Video selfie with ID fallback in the UK, France, Italy, Australia and 26 US states; unlocks NSFW content |
-| [CrushOn AI](platforms/crushon-ai.md) | Self-declared at sign-up (reported) |
+| [CrushOn AI](platforms/crushon-ai.md) | Self-declared at sign-up; a selfie, ID or card check before adult content in some countries (reported) |
 | [Chub AI](platforms/chub-ai.md) | Not published |
 | [Chai](platforms/chai.md) | Persona selfie age estimate or government ID; adults only |
 | [PolyBuzz](platforms/polybuzz.md) | Date of birth for everyone; UK users check through Ondato or Yoti (reported) |
@@ -244,11 +244,11 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 
 | Product | Context and memory |
 |---|---|
-| [Character.AI](platforms/character-ai.md) | Basic in-session memory free, up to 5 pinned messages per chat; enhanced memory on c.ai+ |
+| [Character.AI](platforms/character-ai.md) | Basic in-session memory free, up to 15 pinned messages per chat; enhanced memory on c.ai+ |
 | [Janitor AI](platforms/janitor-ai.md) | About 9K tokens free, five times that on Janitor+ |
 | [SpicyChat](platforms/spicychat.md) | 4K tokens on free and Get A Taste, 8K on True Supporter, up to 32K on I'm All In; Memory Manager on paid plans |
 | [CrushOn AI](platforms/crushon-ai.md) | 8K free, 16K paid (reported) |
-| [Chub AI](platforms/chub-ai.md) | 8K on Mercury, 30K on one Mars model (reported); lorebooks |
+| [Chub AI](platforms/chub-ai.md) | Up to 60K on its top model; lorebooks |
 | [Chai](platforms/chai.md) | Not published; extra memory can cost pieces (reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Not published |
 | [Talkie](platforms/talkie.md) | Not published |
@@ -272,12 +272,12 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Chai](platforms/chai.md) | Not published |
 | [PolyBuzz](platforms/polybuzz.md) | Not published |
 | [Talkie](platforms/talkie.md) | Not published |
-| [Kindroid](platforms/kindroid.md) | Yes, plus Rooms in beta |
+| [Kindroid](platforms/kindroid.md) | Yes, plus Rooms |
 | [Nomi](platforms/nomi.md) | Yes |
 | [Replika](platforms/replika.md) | Not published |
 | [Candy AI](platforms/candy-ai.md) | Not published |
 | [SillyTavern](platforms/sillytavern.md) | Yes, multi-bot rooms |
-| [Perchance](platforms/perchance.md) | Only in community versions (reported) |
+| [Perchance](platforms/perchance.md) | Yes, by adding more characters to a chat |
 | [RolePlaya](platforms/roleplaya.md) | Yes, 2 or 3 characters, open to every member |
 
 ## Which AI roleplay sites have character voices or voice calls?
@@ -294,7 +294,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Talkie](platforms/talkie.md) | Voice chat (reported) |
 | [Kindroid](platforms/kindroid.md) | Voice messages, voice calls and video calls |
 | [Nomi](platforms/nomi.md) | Voice messages and hands-free calls |
-| [Replika](platforms/replika.md) | Voice calls; Pro needed (reported) |
+| [Replika](platforms/replika.md) | Voice and video calls (its own site) |
 | [Candy AI](platforms/candy-ai.md) | Voice calls in beta, paid in tokens (reported) |
 | [SillyTavern](platforms/sillytavern.md) | Text to speech through an extension |
 | [Perchance](platforms/perchance.md) | Not published |
@@ -337,3 +337,41 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 - [Prices compared, with Chai as the baseline](data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/), checked 9 December 2026
 - [PolyBuzz alternatives at a glance](data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/), checked 10 December 2026
 - [Prices compared, with PolyBuzz as the baseline](data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/), checked 10 December 2026
+- [Chub AI alternatives at a glance](data/comparisons/chub_ai_alternative__chub_ai_alternatives_at_a_glance.csv), from [Chub AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chub-ai-alternative/), checked 12 December 2026
+- [Kindroid alternatives at a glance](data/comparisons/kindroid_alternative__kindroid_alternatives_at_a_glance.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/), checked 10 December 2026
+- [Prices compared, with Kindroid as the baseline](data/comparisons/kindroid_alternative__prices_compared_with_kindroid_as_the_baseline.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/), checked 10 December 2026
+- [Nomi alternatives at a glance](data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/), checked 11 December 2026
+- [Prices compared, with Nomi as the baseline](data/comparisons/nomi_alternative__prices_compared_with_nomi_as_the_baseline.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/), checked 11 December 2026
+- [Replika alternatives at a glance](data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/), checked 11 December 2026
+- [Prices compared, with Replika as the baseline](data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/), checked 11 December 2026
+- [SillyTavern alternatives at a glance](data/comparisons/sillytavern_alternative__sillytavern_alternatives_at_a_glance.csv), from [SillyTavern Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/sillytavern-alternative/), checked 12 December 2026
+- [Prices side by side](data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/), checked 9 December 2026
+- [Images, voice, memory and apps](data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/), checked 9 December 2026
+- [Where DreamGen stands in December 2026](data/comparisons/dreamgen_alternative__where_dreamgen_stands_in_december_2026.csv), from [DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)](https://roleplaya.com/blog/dreamgen-alternative/), checked 9 December 2026
+- [Prices side by side](data/comparisons/dreamgen_alternative__prices_side_by_side.csv), from [DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)](https://roleplaya.com/blog/dreamgen-alternative/), checked 9 December 2026
+- [The options at a glance](data/comparisons/novelai_alternative__the_options_at_a_glance.csv), from [NovelAI Alternatives for Storytelling and Roleplay (2026)](https://roleplaya.com/blog/novelai-alternative/), checked 9 December 2026
+- [What NovelAI gives you today](data/comparisons/novelai_alternative__what_novelai_gives_you_today.csv), from [NovelAI Alternatives for Storytelling and Roleplay (2026)](https://roleplaya.com/blog/novelai-alternative/), checked 9 December 2026
+- [Moescape vs Yodayo: one service, two front doors](data/comparisons/moescape_alternative__moescape_vs_yodayo_one_service_two_front_doors.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/), checked 9 December 2026
+- [What Moescape costs](data/comparisons/moescape_alternative__what_moescape_costs.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/), checked 9 December 2026
+- [Prices side by side](data/comparisons/moescape_alternative__prices_side_by_side.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/), checked 9 December 2026
+- [Saucepan AI at a glance](data/comparisons/saucepan_ai_alternative__saucepan_ai_at_a_glance.csv), from [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/), checked 9 December 2026
+- [Saucepan AI vs Janitor AI](data/comparisons/saucepan_ai_alternative__saucepan_ai_vs_janitor_ai.csv), from [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/), checked 9 December 2026
+- [Prices and limits side by side](data/comparisons/saucepan_ai_alternative__prices_and_limits_side_by_side.csv), from [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/), checked 9 December 2026
+- [Is FictionLab free?](data/comparisons/fictionlab_alternative__is_fictionlab_free.csv), from [FictionLab Alternatives: 7 Options Compared, Plus What Changed in 2026](https://roleplaya.com/blog/fictionlab-alternative/), checked 9 December 2026
+- [Seven alternatives side by side](data/comparisons/fictionlab_alternative__seven_alternatives_side_by_side.csv), from [FictionLab Alternatives: 7 Options Compared, Plus What Changed in 2026](https://roleplaya.com/blog/fictionlab-alternative/), checked 9 December 2026
+- [Xoul AI's status, in dates](data/comparisons/xoul_ai_alternative__xoul_ai_s_status_in_dates.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/), checked 9 December 2026
+- [What Xoul costs since the relaunch](data/comparisons/xoul_ai_alternative__what_xoul_costs_since_the_relaunch.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/), checked 9 December 2026
+- [Seven alternatives and what they cost](data/comparisons/xoul_ai_alternative__seven_alternatives_and_what_they_cost.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/), checked 9 December 2026
+- [Pros and cons against Xoul](data/comparisons/xoul_ai_alternative__pros_and_cons_against_xoul.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/), checked 9 December 2026
+- [What Figgs did, and what comes closest now](data/comparisons/figgs_ai_alternative__what_figgs_did_and_what_comes_closest_now.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/), checked 9 December 2026
+- [What the eight options cost](data/comparisons/figgs_ai_alternative__what_the_eight_options_cost.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/), checked 9 December 2026
+- [Where Venice AI stands in December 2026](data/comparisons/venice_ai_alternative__where_venice_ai_stands_in_december_2026.csv), from [Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)](https://roleplaya.com/blog/venice-ai-alternative/), checked 12 December 2026
+- [Venice AI and seven alternatives side by side](data/comparisons/venice_ai_alternative__venice_ai_and_seven_alternatives_side_by_side.csv), from [Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)](https://roleplaya.com/blog/venice-ai-alternative/), checked 12 December 2026
+- [What HammerAI is and where it stands today](data/comparisons/hammer_ai_alternative__what_hammerai_is_and_where_it_stands_today.csv), from [HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)](https://roleplaya.com/blog/hammer-ai-alternative/), checked 12 December 2026
+- [HammerAI and six alternatives side by side](data/comparisons/hammer_ai_alternative__hammerai_and_six_alternatives_side_by_side.csv), from [HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)](https://roleplaya.com/blog/hammer-ai-alternative/), checked 12 December 2026
+- [What Saylo is, and where it stands on 12 December 2026](data/comparisons/saylo_alternative__what_saylo_is_and_where_it_stands_on_12_december_2026.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/), checked 12 December 2026
+- [Saylo and six alternatives side by side](data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/), checked 12 December 2026
+- [Where Bala AI stands on 12 December 2026](data/comparisons/bala_ai_alternative__where_bala_ai_stands_on_12_december_2026.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/), checked 12 December 2026
+- [Bala AI and six other options side by side](data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/), checked 12 December 2026
+- [Where Sakura AI stands on 12 December 2026](data/comparisons/sakura_ai_alternative__where_sakura_ai_stands_on_12_december_2026.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/), checked 12 December 2026
+- [Sakura AI and six alternatives side by side](data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/), checked 12 December 2026

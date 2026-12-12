@@ -6,7 +6,7 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 
 | Fact | Replika |
 |---|---|
-| Free tier | Yes; only the Friend relationship status is free (reported) |
+| Free tier | To start only: around 100 messages (its own site) |
 | Cheapest paid plan | $7.99 a month (App Store, plan name not shown) |
 | Top plan | $14.99 a month; a $89.99 Platinum purchase is also listed (App Store) |
 | Annual option | $49.99 and $69.99 a year (App Store) |
@@ -15,7 +15,7 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 
 | Fact | Replika |
 |---|---|
-| Adult text allowed | Romantic Partner status needs Pro (reported); explicit rules not published |
+| Adult text allowed | Explicit rules not published |
 | Explicit images | Not published |
 | Age check, method and regions | Rated 18+ on the US App Store; method not published |
 
@@ -34,7 +34,7 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 |---|---|
 | Context and memory | Remembers people, routines and goals (its own description) |
 | Group chats | Not published |
-| Voice | Voice calls; Pro needed (reported) |
+| Voice | Voice and video calls (its own site) |
 | Character card import | Not published |
 
 ## Comparison tables that include Replika
@@ -44,6 +44,13 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 - [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [Chai alternatives at a glance](../data/comparisons/chai_alternative__chai_alternatives_at_a_glance.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [Kindroid alternatives at a glance](../data/comparisons/kindroid_alternative__kindroid_alternatives_at_a_glance.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Prices compared, with Kindroid as the baseline](../data/comparisons/kindroid_alternative__prices_compared_with_kindroid_as_the_baseline.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Nomi alternatives at a glance](../data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Prices compared, with Nomi as the baseline](../data/comparisons/nomi_alternative__prices_compared_with_nomi_as_the_baseline.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Prices compared, with Replika as the baseline](../data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices side by side](../data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
 
 ## Sources
 

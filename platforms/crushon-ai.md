@@ -6,10 +6,10 @@ Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI 
 
 | Fact | CrushOn AI |
 |---|---|
-| Free tier | 50 messages a day with adverts since April 2026 (reported) |
-| Cheapest paid plan | Standard $5.99 a month, 2,000 messages (reported) |
-| Top plan | Deluxe $49.90 a month, unlimited messages (reported) |
-| Annual option | About 30% off on every paid tier (reported) |
+| Free tier | Unlimited chat on basic models plus 100 credits a month for better ones, with adverts (reported) |
+| Cheapest paid plan | Standard $5.99 a month, 2,000 credits (reported) |
+| Top plan | Imperial $199.99 a month, 125,000 credits (reported) |
+| Annual option | Up to 47% off (reported) |
 
 ## Content rules and age checks
 
@@ -17,7 +17,7 @@ Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI 
 |---|---|
 | Adult text allowed | Yes (reported) |
 | Explicit images | Not confirmed |
-| Age check, method and regions | Self-declared at sign-up (reported) |
+| Age check, method and regions | Self-declared at sign-up; a selfie, ID or card check before adult content in some countries (reported) |
 
 ## Where it runs
 
@@ -44,6 +44,11 @@ Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI 
 - [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
 - [SpicyChat alternatives compared](../data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [Price comparison with SpicyChat as the baseline](../data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
+- [Prices side by side](../data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Prices side by side](../data/comparisons/moescape_alternative__prices_side_by_side.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/)
+- [Prices and limits side by side](../data/comparisons/saucepan_ai_alternative__prices_and_limits_side_by_side.csv), from [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/)
+- [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
 
 ## Sources
 

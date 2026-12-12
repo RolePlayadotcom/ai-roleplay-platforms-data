@@ -146,6 +146,272 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Prices compared, with PolyBuzz as the baseline (PolyBuzz Alternatives: 8 Options Compared (2026)), checked 2026-12-10."
+    },
+    {
+      "name": "chub-ai-alternative-chub-ai-alternatives-at-a-glance",
+      "path": "data/comparisons/chub_ai_alternative__chub_ai_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Chub AI alternatives at a glance (Chub AI Alternatives: 8 Options Compared (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "kindroid-alternative-kindroid-alternatives-at-a-glance",
+      "path": "data/comparisons/kindroid_alternative__kindroid_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Kindroid alternatives at a glance (Kindroid Alternatives: 8 Options Compared (2026)), checked 2026-12-10."
+    },
+    {
+      "name": "kindroid-alternative-prices-compared-with-kindroid-as-the-baseline",
+      "path": "data/comparisons/kindroid_alternative__prices_compared_with_kindroid_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with Kindroid as the baseline (Kindroid Alternatives: 8 Options Compared (2026)), checked 2026-12-10."
+    },
+    {
+      "name": "nomi-alternative-nomi-alternatives-at-a-glance",
+      "path": "data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Nomi alternatives at a glance (Nomi Alternatives: 8 Options Compared (2026)), checked 2026-12-11."
+    },
+    {
+      "name": "nomi-alternative-prices-compared-with-nomi-as-the-baseline",
+      "path": "data/comparisons/nomi_alternative__prices_compared_with_nomi_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with Nomi as the baseline (Nomi Alternatives: 8 Options Compared (2026)), checked 2026-12-11."
+    },
+    {
+      "name": "replika-alternative-replika-alternatives-at-a-glance",
+      "path": "data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Replika alternatives at a glance (Replika Alternatives: 8 Options Compared (2026)), checked 2026-12-11."
+    },
+    {
+      "name": "replika-alternative-prices-compared-with-replika-as-the-baseline",
+      "path": "data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices compared, with Replika as the baseline (Replika Alternatives: 8 Options Compared (2026)), checked 2026-12-11."
+    },
+    {
+      "name": "sillytavern-alternative-sillytavern-alternatives-at-a-glance",
+      "path": "data/comparisons/sillytavern_alternative__sillytavern_alternatives_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "SillyTavern alternatives at a glance (SillyTavern Alternatives: 8 Options Compared (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "candy-ai-alternative-prices-side-by-side",
+      "path": "data/comparisons/candy_ai_alternative__prices_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices side by side (Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "candy-ai-alternative-images-voice-memory-and-apps",
+      "path": "data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Images, voice, memory and apps (Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "dreamgen-alternative-where-dreamgen-stands-in-december-2026",
+      "path": "data/comparisons/dreamgen_alternative__where_dreamgen_stands_in_december_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where DreamGen stands in December 2026 (DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "dreamgen-alternative-prices-side-by-side",
+      "path": "data/comparisons/dreamgen_alternative__prices_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices side by side (DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "novelai-alternative-the-options-at-a-glance",
+      "path": "data/comparisons/novelai_alternative__the_options_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The options at a glance (NovelAI Alternatives for Storytelling and Roleplay (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "novelai-alternative-what-novelai-gives-you-today",
+      "path": "data/comparisons/novelai_alternative__what_novelai_gives_you_today.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What NovelAI gives you today (NovelAI Alternatives for Storytelling and Roleplay (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "moescape-alternative-moescape-vs-yodayo-one-service-two-front-doors",
+      "path": "data/comparisons/moescape_alternative__moescape_vs_yodayo_one_service_two_front_doors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Moescape vs Yodayo: one service, two front doors (Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "moescape-alternative-what-moescape-costs",
+      "path": "data/comparisons/moescape_alternative__what_moescape_costs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What Moescape costs (Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "moescape-alternative-prices-side-by-side",
+      "path": "data/comparisons/moescape_alternative__prices_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices side by side (Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "saucepan-ai-alternative-saucepan-ai-at-a-glance",
+      "path": "data/comparisons/saucepan_ai_alternative__saucepan_ai_at_a_glance.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Saucepan AI at a glance (Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI), checked 2026-12-09."
+    },
+    {
+      "name": "saucepan-ai-alternative-saucepan-ai-vs-janitor-ai",
+      "path": "data/comparisons/saucepan_ai_alternative__saucepan_ai_vs_janitor_ai.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Saucepan AI vs Janitor AI (Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI), checked 2026-12-09."
+    },
+    {
+      "name": "saucepan-ai-alternative-prices-and-limits-side-by-side",
+      "path": "data/comparisons/saucepan_ai_alternative__prices_and_limits_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prices and limits side by side (Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI), checked 2026-12-09."
+    },
+    {
+      "name": "fictionlab-alternative-is-fictionlab-free",
+      "path": "data/comparisons/fictionlab_alternative__is_fictionlab_free.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Is FictionLab free? (FictionLab Alternatives: 7 Options Compared, Plus What Changed in 2026), checked 2026-12-09."
+    },
+    {
+      "name": "fictionlab-alternative-seven-alternatives-side-by-side",
+      "path": "data/comparisons/fictionlab_alternative__seven_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Seven alternatives side by side (FictionLab Alternatives: 7 Options Compared, Plus What Changed in 2026), checked 2026-12-09."
+    },
+    {
+      "name": "xoul-ai-alternative-xoul-ai-s-status-in-dates",
+      "path": "data/comparisons/xoul_ai_alternative__xoul_ai_s_status_in_dates.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Xoul AI's status, in dates (Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "xoul-ai-alternative-what-xoul-costs-since-the-relaunch",
+      "path": "data/comparisons/xoul_ai_alternative__what_xoul_costs_since_the_relaunch.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What Xoul costs since the relaunch (Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "xoul-ai-alternative-seven-alternatives-and-what-they-cost",
+      "path": "data/comparisons/xoul_ai_alternative__seven_alternatives_and_what_they_cost.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Seven alternatives and what they cost (Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "xoul-ai-alternative-pros-and-cons-against-xoul",
+      "path": "data/comparisons/xoul_ai_alternative__pros_and_cons_against_xoul.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Pros and cons against Xoul (Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)), checked 2026-12-09."
+    },
+    {
+      "name": "figgs-ai-alternative-what-figgs-did-and-what-comes-closest-now",
+      "path": "data/comparisons/figgs_ai_alternative__what_figgs_did_and_what_comes_closest_now.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What Figgs did, and what comes closest now (Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead), checked 2026-12-09."
+    },
+    {
+      "name": "figgs-ai-alternative-what-the-eight-options-cost",
+      "path": "data/comparisons/figgs_ai_alternative__what_the_eight_options_cost.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What the eight options cost (Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead), checked 2026-12-09."
+    },
+    {
+      "name": "venice-ai-alternative-where-venice-ai-stands-in-december-2026",
+      "path": "data/comparisons/venice_ai_alternative__where_venice_ai_stands_in_december_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where Venice AI stands in December 2026 (Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "venice-ai-alternative-venice-ai-and-seven-alternatives-side-by-side",
+      "path": "data/comparisons/venice_ai_alternative__venice_ai_and_seven_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Venice AI and seven alternatives side by side (Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "hammer-ai-alternative-what-hammerai-is-and-where-it-stands-today",
+      "path": "data/comparisons/hammer_ai_alternative__what_hammerai_is_and_where_it_stands_today.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What HammerAI is and where it stands today (HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "hammer-ai-alternative-hammerai-and-six-alternatives-side-by-side",
+      "path": "data/comparisons/hammer_ai_alternative__hammerai_and_six_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "HammerAI and six alternatives side by side (HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "saylo-alternative-what-saylo-is-and-where-it-stands-on-12-december-2026",
+      "path": "data/comparisons/saylo_alternative__what_saylo_is_and_where_it_stands_on_12_december_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What Saylo is, and where it stands on 12 December 2026 (Saylo Alternatives: 6 Apps Like Saylo Compared (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "saylo-alternative-saylo-and-six-alternatives-side-by-side",
+      "path": "data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Saylo and six alternatives side by side (Saylo Alternatives: 6 Apps Like Saylo Compared (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "bala-ai-alternative-where-bala-ai-stands-on-12-december-2026",
+      "path": "data/comparisons/bala_ai_alternative__where_bala_ai_stands_on_12_december_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where Bala AI stands on 12 December 2026 (Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "bala-ai-alternative-bala-ai-and-six-other-options-side-by-side",
+      "path": "data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Bala AI and six other options side by side (Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "sakura-ai-alternative-where-sakura-ai-stands-on-12-december-2026",
+      "path": "data/comparisons/sakura_ai_alternative__where_sakura_ai_stands_on_12_december_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where Sakura AI stands on 12 December 2026 (Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "sakura-ai-alternative-sakura-ai-and-six-alternatives-side-by-side",
+      "path": "data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Sakura AI and six alternatives side by side (Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)), checked 2026-12-12."
     }
   ]
 }

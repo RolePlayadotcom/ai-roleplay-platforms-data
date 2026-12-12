@@ -33,7 +33,7 @@ Published facts about Kindroid, last checked 9 December 2026. Part of the [AI ro
 | Fact | Kindroid |
 |---|---|
 | Context and memory | Backstory, key memories and long-term recall; Cascaded Memory for subscribers |
-| Group chats | Yes, plus Rooms in beta |
+| Group chats | Yes, plus Rooms |
 | Voice | Voice messages, voice calls and video calls |
 | Character card import | Not published |
 
@@ -54,6 +54,17 @@ Published facts about Kindroid, last checked 9 December 2026. Part of the [AI ro
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
 - [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 - [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
+- [Prices compared, with Kindroid as the baseline](../data/comparisons/kindroid_alternative__prices_compared_with_kindroid_as_the_baseline.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Nomi alternatives at a glance](../data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Prices compared, with Nomi as the baseline](../data/comparisons/nomi_alternative__prices_compared_with_nomi_as_the_baseline.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Replika alternatives at a glance](../data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices compared, with Replika as the baseline](../data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices side by side](../data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Prices side by side](../data/comparisons/dreamgen_alternative__prices_side_by_side.csv), from [DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)](https://roleplaya.com/blog/dreamgen-alternative/)
+- [Saylo and six alternatives side by side](../data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/)
+- [Bala AI and six other options side by side](../data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/)
+- [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
 
 ## Sources
 

@@ -1,0 +1,5 @@
+Tier,Price a month,Text,Context,Image currency (Anlas) a month,row_source_urls,page_sources_note,checked,published_at
+Free trial,$0,"50 generations, given once",Not published,30 trial images,,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/blog/novelai-alternative/
+Tablet,$10,Unlimited,"8,192 tokens (reported)","1,000",,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/blog/novelai-alternative/
+Scroll,$15,Unlimited,"12,288 tokens (reported)","1,000",,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/blog/novelai-alternative/
+Opus,$25,"Unlimited, plus the full set of text models","Up to 28,672 tokens","10,000",,see data/sources.csv for this page,2026-12-09,https://roleplaya.com/blog/novelai-alternative/

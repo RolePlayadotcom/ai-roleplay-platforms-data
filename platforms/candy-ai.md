@@ -44,6 +44,16 @@ Published facts about Candy AI, last checked 9 December 2026. Part of the [AI ro
 - [Price comparison with SpicyChat as the baseline](../data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
 - [Prices compared, with CrushOn as the baseline](../data/comparisons/crushon_ai_alternative__prices_compared_with_crushon_as_the_baseline.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
+- [Chub AI alternatives at a glance](../data/comparisons/chub_ai_alternative__chub_ai_alternatives_at_a_glance.csv), from [Chub AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chub-ai-alternative/)
+- [Kindroid alternatives at a glance](../data/comparisons/kindroid_alternative__kindroid_alternatives_at_a_glance.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Prices compared, with Kindroid as the baseline](../data/comparisons/kindroid_alternative__prices_compared_with_kindroid_as_the_baseline.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Nomi alternatives at a glance](../data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Prices compared, with Nomi as the baseline](../data/comparisons/nomi_alternative__prices_compared_with_nomi_as_the_baseline.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Replika alternatives at a glance](../data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices compared, with Replika as the baseline](../data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices side by side](../data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [Prices side by side](../data/comparisons/moescape_alternative__prices_side_by_side.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/)
 
 ## Sources
 

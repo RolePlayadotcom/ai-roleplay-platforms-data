@@ -51,6 +51,20 @@ Published facts about SillyTavern, last checked 9 December 2026. Part of the [AI
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
 - [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 - [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
+- [Chub AI alternatives at a glance](../data/comparisons/chub_ai_alternative__chub_ai_alternatives_at_a_glance.csv), from [Chub AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chub-ai-alternative/)
+- [Kindroid alternatives at a glance](../data/comparisons/kindroid_alternative__kindroid_alternatives_at_a_glance.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Nomi alternatives at a glance](../data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Replika alternatives at a glance](../data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices side by side](../data/comparisons/dreamgen_alternative__prices_side_by_side.csv), from [DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)](https://roleplaya.com/blog/dreamgen-alternative/)
+- [The options at a glance](../data/comparisons/novelai_alternative__the_options_at_a_glance.csv), from [NovelAI Alternatives for Storytelling and Roleplay (2026)](https://roleplaya.com/blog/novelai-alternative/)
+- [Prices and limits side by side](../data/comparisons/saucepan_ai_alternative__prices_and_limits_side_by_side.csv), from [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/)
+- [Seven alternatives side by side](../data/comparisons/fictionlab_alternative__seven_alternatives_side_by_side.csv), from [FictionLab Alternatives: 7 Options Compared, Plus What Changed in 2026](https://roleplaya.com/blog/fictionlab-alternative/)
+- [Seven alternatives and what they cost](../data/comparisons/xoul_ai_alternative__seven_alternatives_and_what_they_cost.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/)
+- [Pros and cons against Xoul](../data/comparisons/xoul_ai_alternative__pros_and_cons_against_xoul.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/)
+- [What Figgs did, and what comes closest now](../data/comparisons/figgs_ai_alternative__what_figgs_did_and_what_comes_closest_now.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/)
+- [What the eight options cost](../data/comparisons/figgs_ai_alternative__what_the_eight_options_cost.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/)
+- [Venice AI and seven alternatives side by side](../data/comparisons/venice_ai_alternative__venice_ai_and_seven_alternatives_side_by_side.csv), from [Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)](https://roleplaya.com/blog/venice-ai-alternative/)
+- [HammerAI and six alternatives side by side](../data/comparisons/hammer_ai_alternative__hammerai_and_six_alternatives_side_by_side.csv), from [HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)](https://roleplaya.com/blog/hammer-ai-alternative/)
 
 ## Sources
 

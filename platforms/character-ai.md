@@ -32,7 +32,7 @@ Published facts about Character.AI, last checked 9 December 2026. Part of the [A
 
 | Fact | Character.AI |
 |---|---|
-| Context and memory | Basic in-session memory free, up to 5 pinned messages per chat; enhanced memory on c.ai+ |
+| Context and memory | Basic in-session memory free, up to 15 pinned messages per chat; enhanced memory on c.ai+ |
 | Group chats | Yes, rooms with several characters (reported cap of 10) |
 | Voice | Yes, voice calls; unlimited on c.ai+ |
 | Character card import | Not published |
@@ -49,6 +49,22 @@ Published facts about Character.AI, last checked 9 December 2026. Part of the [A
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
 - [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
 - [Prices compared, with PolyBuzz as the baseline](../data/comparisons/polybuzz_alternative__prices_compared_with_polybuzz_as_the_baseline.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)
+- [Chub AI alternatives at a glance](../data/comparisons/chub_ai_alternative__chub_ai_alternatives_at_a_glance.csv), from [Chub AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chub-ai-alternative/)
+- [Kindroid alternatives at a glance](../data/comparisons/kindroid_alternative__kindroid_alternatives_at_a_glance.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Prices compared, with Kindroid as the baseline](../data/comparisons/kindroid_alternative__prices_compared_with_kindroid_as_the_baseline.csv), from [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/)
+- [Nomi alternatives at a glance](../data/comparisons/nomi_alternative__nomi_alternatives_at_a_glance.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Prices compared, with Nomi as the baseline](../data/comparisons/nomi_alternative__prices_compared_with_nomi_as_the_baseline.csv), from [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/)
+- [Replika alternatives at a glance](../data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [Prices compared, with Replika as the baseline](../data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
+- [SillyTavern alternatives at a glance](../data/comparisons/sillytavern_alternative__sillytavern_alternatives_at_a_glance.csv), from [SillyTavern Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/sillytavern-alternative/)
+- [Prices side by side](../data/comparisons/moescape_alternative__prices_side_by_side.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/)
+- [Seven alternatives and what they cost](../data/comparisons/xoul_ai_alternative__seven_alternatives_and_what_they_cost.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/)
+- [Pros and cons against Xoul](../data/comparisons/xoul_ai_alternative__pros_and_cons_against_xoul.csv), from [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/)
+- [What Figgs did, and what comes closest now](../data/comparisons/figgs_ai_alternative__what_figgs_did_and_what_comes_closest_now.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/)
+- [What the eight options cost](../data/comparisons/figgs_ai_alternative__what_the_eight_options_cost.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/)
+- [Saylo and six alternatives side by side](../data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/)
+- [Bala AI and six other options side by side](../data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/)
+- [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
 
 ## Sources
 

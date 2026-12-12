@@ -2,7 +2,7 @@
 
 Dated, sourced facts about 15 AI roleplay and character chat products, in CSV and JSON. Prices, free tiers, content rules, age checks, where each product runs, memory, group chats, voice and character card import.
 
-**Last checked: 10 December 2026.** The data is regenerated every week from the comparison pages on roleplaya.com and committed only when something changed, so the commit history doubles as a change log for prices and rules in this market.
+**Last checked: 12 December 2026.** The data is regenerated every week from the comparison pages on roleplaya.com and committed only when something changed, so the commit history doubles as a change log for prices and rules in this market.
 
 Products covered: Character.AI, Janitor AI, SpicyChat, CrushOn AI, Chub AI, Chai, PolyBuzz, Talkie, Kindroid, Nomi, Replika, Candy AI, SillyTavern, Perchance, RolePlaya.
 
@@ -25,9 +25,9 @@ The [RolePlaya](https://roleplaya.com/) team. RolePlaya is one of the products i
 | `datapackage.json`, `CITATION.cff` | Machine-readable description of the files and how to cite the data |
 | `data/platforms.csv` | One row per product: prices, content rules and age checks, platforms, memory and features, the source URLs for that row and the date checked |
 | `data/platforms.json` | The same facts grouped by topic, with each product's sources as title, URL and checked date |
-| `data/comparisons.json` | 15 comparison tables from the alternatives and memory guides, each with its page and checked date |
+| `data/comparisons.json` | 53 comparison tables from the alternatives and memory guides, each with its page and checked date |
 | `data/comparisons/*.csv` | The same tables, one CSV each |
-| `data/sources.csv` | Every source behind the data (91 distinct URLs), with the page that cites it and the date it was checked |
+| `data/sources.csv` | Every source behind the data (264 distinct URLs), with the page that cites it and the date it was checked |
 | `app-store-checks/app_store_listings.csv` and `.json` | Daily check of whether AI chat apps removed from Apple's App Store are listed there in five countries and on Google Play, with the time of the check, a log of changes and the script that runs it. See [app-store-checks](app-store-checks/) |
 | `studies/` | Counts from RolePlaya's own totals. First one: [what 20,000 adults asked for when they started AI roleplay](studies/2026-12-what-new-members-ask-for/) |
 
@@ -52,6 +52,24 @@ Column names in `platforms.csv` are `topic__field`, for example `prices__cheapes
 - [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/), last checked 9 December 2026
 - [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/), last checked 9 December 2026
 - [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/), last checked 10 December 2026
+- [Chub AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chub-ai-alternative/), last checked 12 December 2026
+- [Kindroid Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/kindroid-alternative/), last checked 10 December 2026
+- [Nomi Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/nomi-alternative/), last checked 11 December 2026
+- [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/), last checked 11 December 2026
+- [SillyTavern Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/sillytavern-alternative/), last checked 12 December 2026
+- [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/), last checked 9 December 2026
+- [DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)](https://roleplaya.com/blog/dreamgen-alternative/), last checked 9 December 2026
+- [NovelAI Alternatives for Storytelling and Roleplay (2026)](https://roleplaya.com/blog/novelai-alternative/), last checked 9 December 2026
+- [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/), last checked 9 December 2026
+- [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/), last checked 9 December 2026
+- [FictionLab Alternatives: 7 Options Compared, Plus What Changed in 2026](https://roleplaya.com/blog/fictionlab-alternative/), last checked 9 December 2026
+- [Xoul AI Alternatives: Where Xoul Stands Now and 7 Options Compared (2026)](https://roleplaya.com/blog/xoul-ai-alternative/), last checked 9 December 2026
+- [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/), last checked 9 December 2026
+- [Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)](https://roleplaya.com/blog/venice-ai-alternative/), last checked 12 December 2026
+- [HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)](https://roleplaya.com/blog/hammer-ai-alternative/), last checked 12 December 2026
+- [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/), last checked 12 December 2026
+- [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/), last checked 12 December 2026
+- [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/), last checked 12 December 2026
 
 ## Licence
 
