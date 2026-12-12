@@ -1,0 +1,134 @@
+{
+ "as_of": "2026-12-12T12:28:28Z",
+ "countries": [
+  "us",
+  "gb",
+  "ca",
+  "au",
+  "de"
+ ],
+ "source": "https://roleplaya.com/blog/ai-chat-apps-removed-from-app-store/",
+ "licence": "CC BY 4.0",
+ "apps": [
+  {
+   "app": "PolyBuzz",
+   "app_store_id": "6449190344",
+   "left": "15 October 2026",
+   "ios": {
+    "us": "not listed",
+    "gb": "not listed",
+    "ca": "not listed",
+    "au": "not listed",
+    "de": "not listed"
+   },
+   "google_play_id": "ai.socialapps.speakmaster",
+   "play": "not listed",
+   "control": false
+  },
+  {
+   "app": "Tipsy Chat",
+   "app_store_id": "6572296119",
+   "left": "about 21 October 2026",
+   "ios": {
+    "us": "not listed",
+    "gb": "not listed",
+    "ca": "not listed",
+    "au": "not listed",
+    "de": "not listed"
+   },
+   "google_play_id": "com.tipsyturbo.app",
+   "play": "listed",
+   "control": false
+  },
+  {
+   "app": "Chai",
+   "app_store_id": "1544750895",
+   "left": "22 October 2026",
+   "ios": {
+    "us": "not listed",
+    "gb": "not listed",
+    "ca": "not listed",
+    "au": "not listed",
+    "de": "not listed"
+   },
+   "google_play_id": "com.Beauchamp.Messenger.external",
+   "play": "listed",
+   "control": false
+  },
+  {
+   "app": "Zeta",
+   "app_store_id": "1619030760",
+   "left": "7 November 2026",
+   "ios": {
+    "us": "listed",
+    "gb": "listed",
+    "ca": "listed",
+    "au": "listed",
+    "de": "listed"
+   },
+   "google_play_id": "com.scatterlab.messenger",
+   "play": "listed",
+   "control": false
+  },
+  {
+   "app": "Talkie (first listing)",
+   "app_store_id": "6450140383",
+   "left": "December 2024",
+   "ios": {
+    "us": "not listed",
+    "gb": "not listed",
+    "ca": "not listed",
+    "au": "not listed",
+    "de": "not listed"
+   },
+   "google_play_id": "",
+   "play": "",
+   "control": false
+  },
+  {
+   "app": "Talkie Lab (second listing)",
+   "app_store_id": "6740918852",
+   "left": "18 November 2026",
+   "ios": {
+    "us": "not listed",
+    "gb": "not listed",
+    "ca": "not listed",
+    "au": "not listed",
+    "de": "not listed"
+   },
+   "google_play_id": "com.weaver.app.prod",
+   "play": "listed",
+   "control": false
+  },
+  {
+   "app": "Character.AI (control, still listed)",
+   "app_store_id": "1671705818",
+   "left": "",
+   "ios": {
+    "us": "listed",
+    "gb": "listed",
+    "ca": "listed",
+    "au": "listed",
+    "de": "listed"
+   },
+   "google_play_id": "ai.character.app",
+   "play": "listed",
+   "control": true
+  },
+  {
+   "app": "Janitor AI (control, still listed)",
+   "app_store_id": "6692609366",
+   "left": "",
+   "ios": {
+    "us": "listed",
+    "gb": "listed",
+    "ca": "listed",
+    "au": "listed",
+    "de": "listed"
+   },
+   "google_play_id": "com.janitor.ai",
+   "play": "listed",
+   "control": true
+  }
+ ]
+}
