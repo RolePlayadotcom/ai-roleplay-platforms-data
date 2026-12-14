@@ -40,8 +40,8 @@ Published facts about Nomi, last checked 9 December 2026. Part of the [AI rolepl
 ## Comparison tables that include Nomi
 
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
-- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
-- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
 - [SpicyChat alternatives compared](../data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [Price comparison with SpicyChat as the baseline](../data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
@@ -61,6 +61,7 @@ Published facts about Nomi, last checked 9 December 2026. Part of the [AI rolepl
 - [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
 - [Saylo and six alternatives side by side](../data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/)
 - [Bala AI and six other options side by side](../data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/)
+- [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
 
 ## Sources
 

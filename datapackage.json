@@ -54,28 +54,28 @@
       "path": "data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Character AI alternatives at a glance (Character AI Alternatives: 8 Apps Compared for 2026), checked 2026-12-09."
+      "description": "Character AI alternatives at a glance (Best Character AI Alternatives: 8 Apps Compared (December 2026)), checked 2026-12-09."
     },
     {
       "name": "character-ai-alternative-price-comparison",
       "path": "data/comparisons/character_ai_alternative__price_comparison.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Price comparison (Character AI Alternatives: 8 Apps Compared for 2026), checked 2026-12-09."
+      "description": "Price comparison (Best Character AI Alternatives: 8 Apps Compared (December 2026)), checked 2026-12-09."
     },
     {
       "name": "janitor-ai-alternative-the-8-janitor-ai-alternatives-at-a-glance",
       "path": "data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "The 8 Janitor AI alternatives at a glance (Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)), checked 2026-12-09."
+      "description": "The 8 Janitor AI alternatives at a glance (Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)), checked 2026-12-09."
     },
     {
       "name": "janitor-ai-alternative-price-comparison",
       "path": "data/comparisons/janitor_ai_alternative__price_comparison.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Price comparison (Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)), checked 2026-12-09."
+      "description": "Price comparison (Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)), checked 2026-12-09."
     },
     {
       "name": "spicychat-alternative-spicychat-alternatives-compared",
@@ -202,6 +202,34 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "SillyTavern alternatives at a glance (SillyTavern Alternatives: 8 Options Compared (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "joyland-alternative-where-joyland-ai-stands-today",
+      "path": "data/comparisons/joyland_alternative__where_joyland_ai_stands_today.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where Joyland AI stands today (Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)), checked 2026-12-13."
+    },
+    {
+      "name": "joyland-alternative-joyland-and-seven-alternatives-side-by-side",
+      "path": "data/comparisons/joyland_alternative__joyland_and_seven_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Joyland and seven alternatives side by side (Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)), checked 2026-12-13."
+    },
+    {
+      "name": "emochi-alternative-where-emochi-stands-on-13-december-2026",
+      "path": "data/comparisons/emochi_alternative__where_emochi_stands_on_13_december_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where Emochi stands on 13 December 2026 (Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)), checked 2026-12-13."
+    },
+    {
+      "name": "emochi-alternative-eight-options-side-by-side",
+      "path": "data/comparisons/emochi_alternative__eight_options_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Eight options side by side (Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)), checked 2026-12-13."
     },
     {
       "name": "candy-ai-alternative-prices-side-by-side",
@@ -412,6 +440,34 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Sakura AI and six alternatives side by side (Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)), checked 2026-12-12."
+    },
+    {
+      "name": "backyard-ai-alternative-what-happened-to-backyard-ai",
+      "path": "data/comparisons/backyard_ai_alternative__what_happened_to_backyard_ai.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What happened to Backyard AI (Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)), checked 2026-12-14."
+    },
+    {
+      "name": "backyard-ai-alternative-backyard-ai-and-seven-alternatives-side-by-side",
+      "path": "data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Backyard AI and seven alternatives side by side (Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)), checked 2026-12-14."
+    },
+    {
+      "name": "hi-ai-alternative-which-hi-ai-people-mean-and-where-it-stands-today",
+      "path": "data/comparisons/hi_ai_alternative__which_hi_ai_people_mean_and_where_it_stands_today.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Which Hi AI people mean, and where it stands today (Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)), checked 2026-12-14."
+    },
+    {
+      "name": "hi-ai-alternative-hi-ai-and-seven-alternatives-side-by-side",
+      "path": "data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Hi AI and seven alternatives side by side (Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)), checked 2026-12-14."
     }
   ]
 }

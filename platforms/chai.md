@@ -40,9 +40,11 @@ Published facts about Chai, last checked 9 December 2026. Part of the [AI rolepl
 ## Comparison tables that include Chai
 
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
-- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
-- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
 - [Prices compared, with Chai as the baseline](../data/comparisons/chai_alternative__prices_compared_with_chai_as_the_baseline.csv), from [Chai Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/chai-alternative/)
+- [Joyland and seven alternatives side by side](../data/comparisons/joyland_alternative__joyland_and_seven_alternatives_side_by_side.csv), from [Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)](https://roleplaya.com/blog/joyland-alternative/)
+- [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
 
 ## Sources
 

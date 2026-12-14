@@ -40,10 +40,10 @@ Published facts about SillyTavern, last checked 9 December 2026. Part of the [AI
 ## Comparison tables that include SillyTavern
 
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
-- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
-- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
-- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
-- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
+- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
 - [SpicyChat alternatives compared](../data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
 - [Prices compared, with CrushOn as the baseline](../data/comparisons/crushon_ai_alternative__prices_compared_with_crushon_as_the_baseline.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
@@ -65,6 +65,7 @@ Published facts about SillyTavern, last checked 9 December 2026. Part of the [AI
 - [What the eight options cost](../data/comparisons/figgs_ai_alternative__what_the_eight_options_cost.csv), from [Figgs AI Alternatives: What Happened to Figgs and 8 Places to Go Instead](https://roleplaya.com/blog/figgs-ai-alternative/)
 - [Venice AI and seven alternatives side by side](../data/comparisons/venice_ai_alternative__venice_ai_and_seven_alternatives_side_by_side.csv), from [Venice AI Alternatives: 7 Options Compared for Private Chat and Character Roleplay (2026)](https://roleplaya.com/blog/venice-ai-alternative/)
 - [HammerAI and six alternatives side by side](../data/comparisons/hammer_ai_alternative__hammerai_and_six_alternatives_side_by_side.csv), from [HammerAI Alternatives: 7 Options Compared on Price, Local Models and Memory (2026)](https://roleplaya.com/blog/hammer-ai-alternative/)
+- [Backyard AI and seven alternatives side by side](../data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv), from [Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)](https://roleplaya.com/blog/backyard-ai-alternative/)
 
 ## Sources
 

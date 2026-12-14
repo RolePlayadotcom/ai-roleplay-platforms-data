@@ -89,10 +89,10 @@ RolePlaya (roleplaya.com) and RolePlai (a mobile app) are different products fro
 ## Comparison tables that include RolePlaya
 
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
-- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
-- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Character AI Alternatives: 8 Apps Compared for 2026](https://roleplaya.com/character-ai-alternative/)
-- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
-- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [Character AI alternatives at a glance](../data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
+- [Price comparison](../data/comparisons/character_ai_alternative__price_comparison.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/)
+- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
 - [SpicyChat alternatives compared](../data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [Price comparison with SpicyChat as the baseline](../data/comparisons/spicychat_alternative__price_comparison_with_spicychat_as_the_baseline.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/)
 - [CrushOn AI alternatives at a glance](../data/comparisons/crushon_ai_alternative__crushon_ai_alternatives_at_a_glance.csv), from [CrushOn AI Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/crushon-ai-alternative/)
@@ -111,6 +111,8 @@ RolePlaya (roleplaya.com) and RolePlai (a mobile app) are different products fro
 - [Replika alternatives at a glance](../data/comparisons/replika_alternative__replika_alternatives_at_a_glance.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
 - [Prices compared, with Replika as the baseline](../data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
 - [SillyTavern alternatives at a glance](../data/comparisons/sillytavern_alternative__sillytavern_alternatives_at_a_glance.csv), from [SillyTavern Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/sillytavern-alternative/)
+- [Joyland and seven alternatives side by side](../data/comparisons/joyland_alternative__joyland_and_seven_alternatives_side_by_side.csv), from [Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)](https://roleplaya.com/blog/joyland-alternative/)
+- [Eight options side by side](../data/comparisons/emochi_alternative__eight_options_side_by_side.csv), from [Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)](https://roleplaya.com/blog/emochi-alternative/)
 - [Prices side by side](../data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
 - [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
 - [Prices side by side](../data/comparisons/dreamgen_alternative__prices_side_by_side.csv), from [DreamGen Alternatives: 7 Story Roleplay Options Compared (2026)](https://roleplaya.com/blog/dreamgen-alternative/)
@@ -127,6 +129,8 @@ RolePlaya (roleplaya.com) and RolePlai (a mobile app) are different products fro
 - [Saylo and six alternatives side by side](../data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/)
 - [Bala AI and six other options side by side](../data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/)
 - [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
+- [Backyard AI and seven alternatives side by side](../data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv), from [Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)](https://roleplaya.com/blog/backyard-ai-alternative/)
+- [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
 
 ## Sources
 

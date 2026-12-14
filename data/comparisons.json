@@ -122,7 +122,7 @@
       ]
     },
     {
-      "page": "Character AI Alternatives: 8 Apps Compared for 2026",
+      "page": "Best Character AI Alternatives: 8 Apps Compared (December 2026)",
       "published_at": "https://roleplaya.com/character-ai-alternative/",
       "checked": "2026-12-09",
       "table": "Character AI alternatives at a glance",
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "page": "Character AI Alternatives: 8 Apps Compared for 2026",
+      "page": "Best Character AI Alternatives: 8 Apps Compared (December 2026)",
       "published_at": "https://roleplaya.com/character-ai-alternative/",
       "checked": "2026-12-09",
       "table": "Price comparison",
@@ -327,7 +327,7 @@
       ]
     },
     {
-      "page": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)",
+      "page": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)",
       "published_at": "https://roleplaya.com/blog/janitor-ai-alternative/",
       "checked": "2026-12-09",
       "table": "The 8 Janitor AI alternatives at a glance",
@@ -455,7 +455,7 @@
       ]
     },
     {
-      "page": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)",
+      "page": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)",
       "published_at": "https://roleplaya.com/blog/janitor-ai-alternative/",
       "checked": "2026-12-09",
       "table": "Price comparison",
@@ -2195,6 +2195,315 @@
           "Setup": "Sign up in the browser",
           "What you pay": "50 free messages a day; $11.99 or $21.99 a month",
           "Imports SillyTavern cards": "Yes, PNG and JSON, V2 and V3",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)",
+      "published_at": "https://roleplaya.com/blog/joyland-alternative/",
+      "checked": "2026-12-13",
+      "table": "Where Joyland AI stands today",
+      "file": "data/comparisons/joyland_alternative__where_joyland_ai_stands_today.csv",
+      "columns": [
+        "What we checked",
+        "Joyland on 13 December 2026"
+      ],
+      "rows": [
+        {
+          "What we checked": "Free plan",
+          "Joyland on 13 December 2026": "10 free credits a day with adverts, limited trials of its free chat model, up to 3 personas. Joyland does not say how many messages that buys; one review reports about 30 to 50 a day.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Standard plan",
+          "Joyland on 13 December 2026": "Listed on Joyland's help page at $19.99 a month, $9.99 \"for early birds\", or $107.99 a year. 5,000 credits a month, unlimited text, no adverts, short-term memory.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Premium plan",
+          "Joyland on 13 December 2026": "Listed at $39.99 a month, $19.99 for early birds, or $191.99 a year. Unlimited credits and images, long-term memory.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "App Store prices",
+          "Joyland on 13 December 2026": "\"standard $9.99\" and \"premium $19.99\" in the US listing.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Images",
+          "Joyland on 13 December 2026": "30 credits per image, or 500 credits once to unlock one companion's images for good. Free for Premium members.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Memory",
+          "Joyland on 13 December 2026": "Free: the current conversation only. Standard: short-term memory across sessions. Premium: long-term memory \"across weeks or months\". Paid plans can pin messages and write custom memories. Reviewers report characters drifting after about 15 to 20 messages, Premium included.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Content rules",
+          "Joyland on 13 December 2026": "Joyland's FAQ says pornographic content \"is available with select bots that fulfill all legal requirements\". Bot cards may not show explicit sexual material, and minors, characters of unstated age and \"aged-up\" characters are banned.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Age rules",
+          "Joyland on 13 December 2026": "The terms bar under-13s (under-16s in the EU) from registering. The App Store rates the app 18+ and Google Play rates it Mature 17+. No age check method is published.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "App Store",
+          "Joyland on 13 December 2026": "Listed as \"Joyland AI: Anime roleplays\", 2.8 stars from 112 ratings, 18+, version 2.0.0 released 20 August 2026.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Google Play",
+          "Joyland on 13 December 2026": "Listed as \"Joyland:Chat with AI Character\", 2.5 stars from about 1,360 reviews, 100,000+ downloads, Mature 17+, updated 26 May 2026.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Export",
+          "Joyland on 13 December 2026": "The web app shows an Export Chat option for paid members, in Excel, Markdown or HTML. Joyland's help pages do not describe it or its limits. We found no way to export a character.",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)",
+      "published_at": "https://roleplaya.com/blog/joyland-alternative/",
+      "checked": "2026-12-13",
+      "table": "Joyland and seven alternatives side by side",
+      "file": "data/comparisons/joyland_alternative__joyland_and_seven_alternatives_side_by_side.csv",
+      "columns": [
+        "Product",
+        "Free use",
+        "Cheapest paid plan",
+        "Adult content",
+        "Memory",
+        "Apps"
+      ],
+      "rows": [
+        {
+          "Product": "Joyland AI",
+          "Free use": "10 credits a day, with adverts",
+          "Cheapest paid plan": "Standard $9.99 a month (App Store); $19.99 or $9.99 early bird on the web",
+          "Adult content": "With select bots; explicit bot cards banned; filter reported as inconsistent",
+          "Memory": "Current chat only on free; long-term on Premium",
+          "Apps": "Web, App Store, Google Play",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Character.AI",
+          "Free use": "Yes, with mid-chat adverts (reported)",
+          "Cheapest paid plan": "c.ai lite $4.99, c.ai+ $9.99 a month (App Store)",
+          "Adult content": "No; a filter applies on every plan",
+          "Memory": "Session memory and up to 5 pinned messages free (reported); more on c.ai+",
+          "Apps": "Web, App Store, Google Play",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Free use": "Unlimited chats on standard models",
+          "Cheapest paid plan": "Janitor+ $12.99 a month or $99 a year (App Store)",
+          "Adult content": "Yes, for adults, on bots marked Limitless",
+          "Memory": "About 9K tokens free, 5 times that on Janitor+",
+          "Apps": "Web, App Store, Google Play",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SpicyChat",
+          "Free use": "Yes, with adverts; 2,000 messages a day signed in (reported)",
+          "Cheapest paid plan": "Get A Taste $5.95 a month",
+          "Adult content": "Yes, on bots marked for adults; video selfie check in some regions",
+          "Memory": "4K tokens free, up to 32K on the top plan, plus a Memory Manager",
+          "Apps": "Web, Android APK; no iOS app",
+          "row_source_urls": []
+        },
+        {
+          "Product": "CrushOn AI",
+          "Free use": "50 messages a day with adverts (reported)",
+          "Cheapest paid plan": "Standard $5.99 for 2,000 messages a month (reported)",
+          "Adult content": "Yes, adult focused (reported)",
+          "Memory": "Inconsistent in testing (reported)",
+          "Apps": "Web, Android download; no verified App Store app (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Chai",
+          "Free use": "Pieces per message from a daily check-in and adverts (reported)",
+          "Cheapest paid plan": "Premium $13.99 a month (reported)",
+          "Adult content": "No; its models refuse sexually explicit content",
+          "Memory": "Not published",
+          "Apps": "Web, Android; off the App Store since 22 October 2026 (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Chub AI",
+          "Free use": "A one-time trial of a few dozen messages (reported)",
+          "Cheapest paid plan": "Mars $20 a month (reported)",
+          "Adult content": "Mostly adult content (reported)",
+          "Memory": "Lorebooks; context depends on the model",
+          "Apps": "Web, Android APK; iOS app removed (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Free use": "50 messages a day, no adverts, no card",
+          "Cheapest paid plan": "Bit of a Playa $11.99 a month, or a 24 hour pass for $2.49",
+          "Adult content": "Mature themes between adult characters on an adults-only, moderated site; images never contain nudity",
+          "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character",
+          "Apps": "Browser, home screen install or Android APK; not on the app stores",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)",
+      "published_at": "https://roleplaya.com/blog/emochi-alternative/",
+      "checked": "2026-12-13",
+      "table": "Where Emochi stands on 13 December 2026",
+      "file": "data/comparisons/emochi_alternative__where_emochi_stands_on_13_december_2026.csv",
+      "columns": [
+        "What",
+        "Emochi today"
+      ],
+      "rows": [
+        {
+          "What": "Free plan",
+          "Emochi today": "Unlimited text on two basic chat models, adverts roughly every 7 to 10 messages, and 5 voice messages, 2 images and 5 smart replies a day (reported)",
+          "row_source_urls": []
+        },
+        {
+          "What": "Paid plans",
+          "Emochi today": "Lite, Plus, Ultra and MAX. Plus $9.99 and Ultra $16.99 a month are the widely quoted web prices, but Emochi has posted a \"Subscription Prices Adjusted\" notice, so check your own checkout (reported). Google Play lists in-app items from $0.99 to $1,999.99",
+          "row_source_urls": []
+        },
+        {
+          "What": "Mochi credits",
+          "Emochi today": "A separate currency charged per reply on the stronger models, 3 Mochi on one and 10 on another. Ultra includes 2,000 Mochi a month (reported)",
+          "row_source_urls": []
+        },
+        {
+          "What": "Content rules",
+          "Emochi today": "The terms, effective 10 March 2026, ban sexually explicit content and pornography and let Emochi filter, modify or rewrite what you submit. No setting turns this off (reported)",
+          "row_source_urls": []
+        },
+        {
+          "What": "Age rules",
+          "Emochi today": "The terms bar under 16s; the privacy policy says the service is not directed at under 18s. Google Play rates it Mature 17+ for sexual themes and strong language",
+          "row_source_urls": []
+        },
+        {
+          "What": "Memory",
+          "Emochi today": "About 8K of context free, roughly 20 messages before details fade, 18.8K on Plus and 26K on Ultra; a bot memory field of up to 2,000 characters on higher plans (reported)",
+          "row_source_urls": []
+        },
+        {
+          "What": "Android",
+          "Emochi today": "Listed on Google Play as \"Emochi: Chat With Character\"",
+          "row_source_urls": []
+        },
+        {
+          "What": "iPhone",
+          "Emochi today": "Original app gone since January 2026 (reported). \"EMOCHI World: AI Story Chat\", released 25 March 2026 by a different publisher, MESORA PTE. LTD., is listed and rated 18+, 4.6 stars from about 26,600 ratings. Reviewers report old Emochi accounts do not carry over",
+          "row_source_urls": []
+        },
+        {
+          "What": "Export",
+          "Emochi today": "The terms say the service lets you download your own submissions. We found no export button or character card format described in any review or help page",
+          "row_source_urls": []
+        },
+        {
+          "What": "Privacy",
+          "Emochi today": "The privacy policy says chats and uploaded images are stored on its servers and anonymised, aggregated data may be used to train its models. It says it does not sell personal data",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)",
+      "published_at": "https://roleplaya.com/blog/emochi-alternative/",
+      "checked": "2026-12-13",
+      "table": "Eight options side by side",
+      "file": "data/comparisons/emochi_alternative__eight_options_side_by_side.csv",
+      "columns": [
+        "Product",
+        "Price",
+        "Free use",
+        "Content rules",
+        "Memory",
+        "Apps"
+      ],
+      "rows": [
+        {
+          "Product": "Emochi",
+          "Price": "Plus $9.99, Ultra $16.99 a month on the web (reported); EMOCHI World lists Plus $12.99, Pro $16.99 or $19.99",
+          "Free use": "Unlimited text on two basic models with adverts; small daily image and voice allowance (reported)",
+          "Content rules": "Sexually explicit content banned; automated filtering",
+          "Memory": "About 8K free, up to 26K on Ultra (reported)",
+          "Apps": "Google Play; original iPhone app gone, EMOCHI World from another publisher",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Character.AI",
+          "Price": "c.ai+ $9.99 a month or $94.99 a year; Lite $4.99 (App Store)",
+          "Free use": "Yes, with mid-chat adverts; swipes cost Charms (reported)",
+          "Content rules": "Pornography banned on every plan",
+          "Memory": "Size not published",
+          "Apps": "Web, App Store (18+), Google Play (Teen)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Price": "Janitor+ $12.99 a month or $99 a year (App Store)",
+          "Free use": "Unlimited chats on standard models",
+          "Content rules": "Adult chat on bots marked Limitless; zero tolerance on minors; adult content off by default in the app",
+          "Memory": "About 9K tokens free, five times that on Janitor+",
+          "Apps": "Web, App Store (18+), Google Play (Mature 17+)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SpicyChat",
+          "Price": "$5.95, $19.95 or $29.95 a month",
+          "Free use": "Yes, with adverts and a queue; 2,000 messages a day when signed in (reported)",
+          "Content rules": "Adult content for adults; video selfie age check in 26 US states and some countries",
+          "Memory": "4K free, 8K or up to 32K on higher plans (reported)",
+          "Apps": "Web, Android APK from its site; no App Store or Google Play app",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Talkie",
+          "Price": "$9.99 and Talkie+ Pro $24.99 a month on its old iPhone listing (reported)",
+          "Free use": "Free to start; limits not published",
+          "Content rules": "Terms ban pornographic content; minimum age 16 (reported)",
+          "Memory": "Not published",
+          "Apps": "Google Play (Teen); removed from the App Store in November 2026",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Zeta",
+          "Price": "zeta Pass $14.99 a month, 1-day pass $2.79; Pieces packs from $1.99 (App Store)",
+          "Free use": "Free with adverts (App Store listing)",
+          "Content rules": "Not published; rated 18+ on the App Store",
+          "Memory": "Not published",
+          "Apps": "App Store (18+); Google Play not confirmed",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Kindroid",
+          "Price": "$15.99 a month or $159.99 a year (App Store)",
+          "Free use": "No ongoing free plan since 1 October 2026; one-time preview of 50 interactions (reported)",
+          "Content rules": "18+ product; explicit material not allowed in shared content (reported)",
+          "Memory": "Backstory, key memories, long-term memory; Cascaded Memory for subscribers (reported)",
+          "Apps": "Web, App Store (18+), Google Play (Mature 17+)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Price": "Bit of a Playa $11.99, Total Playa $21.99 a month; $89.99 or $189.99 a year; 24 hour pass $2.49",
+          "Free use": "50 messages a day, no adverts, no card",
+          "Content rules": "Adults only, age checked, mature themes between adult characters, moderated; images never contain nudity; nothing involving minors",
+          "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 saved memories per character",
+          "Apps": "Web, home screen install, Android APK; not on the app stores",
           "row_source_urls": []
         }
       ]
@@ -4326,6 +4635,310 @@
           "row_source_urls": []
         }
       ]
+    },
+    {
+      "page": "Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)",
+      "published_at": "https://roleplaya.com/blog/backyard-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "What happened to Backyard AI",
+      "file": "data/comparisons/backyard_ai_alternative__what_happened_to_backyard_ai.csv",
+      "columns": [
+        "Question",
+        "Backyard AI, checked 14 December 2026"
+      ],
+      "rows": [
+        {
+          "Question": "Status",
+          "Backyard AI, checked 14 December 2026": "Shut down. New accounts and cloud features closed; the self-service download window has closed (its own site)",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Price",
+          "Backyard AI, checked 14 December 2026": "Nothing to buy. New paid plans were unavailable by October 2026 (reported); refunds for unused time handled by email (its own site)",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Free use",
+          "Backyard AI, checked 14 December 2026": "None now. In October 2026 its FAQ still offered 300 free messages a week (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Content rules",
+          "Backyard AI, checked 14 December 2026": "Adults only under its terms. Every character had to be over 18, explicit characters had to be marked mature, and rape, non-consent and hate speech were banned (its guidelines). Its FAQ said it did not filter text replies (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Age check",
+          "Backyard AI, checked 14 December 2026": "Self-declared 18 or over in its terms; no verification method published",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Memory",
+          "Backyard AI, checked 14 December 2026": "Lorebooks and author's notes, with recall set by the model you chose (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Desktop app",
+          "Backyard AI, checked 14 December 2026": "Marked deprecated before the shutdown (reported); its download page now shows the shutdown notice",
+          "row_source_urls": []
+        },
+        {
+          "Question": "App Store",
+          "Backyard AI, checked 14 December 2026": "The listing returns \"not found\" and Apple's search lookup finds no Backyard character chat app",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Google Play",
+          "Backyard AI, checked 14 December 2026": "No Backyard character chat app found in a Google Play search",
+          "row_source_urls": []
+        },
+        {
+          "Question": "Export",
+          "Backyard AI, checked 14 December 2026": "A one-off archive of JSONL data plus .byaf files for single-character chats (reported). Group \"party\" chats may exist only in the JSONL (reported)",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)",
+      "published_at": "https://roleplaya.com/blog/backyard-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "Backyard AI and seven alternatives side by side",
+      "file": "data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv",
+      "columns": [
+        "Product",
+        "Price",
+        "Free use",
+        "Content rules",
+        "Memory",
+        "Where it runs"
+      ],
+      "rows": [
+        {
+          "Product": "Backyard AI",
+          "Price": "Shut down",
+          "Free use": "None; new accounts closed",
+          "Content rules": "Adults only; adult characters only; non-consent banned",
+          "Memory": "Lorebooks and author's notes (reported)",
+          "Where it runs": "Gone from the App Store; not found on Google Play; desktop app deprecated",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SillyTavern",
+          "Price": "Free, open source; you pay for a model service or use your own hardware",
+          "Free use": "Everything, with a model you supply",
+          "Content rules": "None of its own; set by the model you connect",
+          "Memory": "Set by the model, plus World Info lorebooks",
+          "Where it runs": "Windows, Mac, Linux, Docker, Android through Termux",
+          "row_source_urls": []
+        },
+        {
+          "Product": "KoboldCpp",
+          "Price": "Free, open source",
+          "Free use": "Unlimited on your own computer",
+          "Content rules": "None of its own; set by the model you load",
+          "Memory": "Set by the model and your memory settings; memory, world info and author's notes",
+          "Where it runs": "One file for Windows, Mac and Linux",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Front Porch AI",
+          "Price": "Free, open source",
+          "Free use": "Unlimited on local models",
+          "Content rules": "Not published; its community hub is 18+ and opt-in",
+          "Memory": "Set by the model; tracks bond, mood and needs over time",
+          "Where it runs": "Windows, Mac and Linux desktop",
+          "row_source_urls": []
+        },
+        {
+          "Product": "HammerAI",
+          "Price": "Cloud plans $8.99, $17.99 or $34.99 a month in its iPhone app; credit packs from $1.99",
+          "Free use": "Unlimited chat on local models in the desktop app",
+          "Content rules": "Adult content allowed, per its own download page",
+          "Memory": "Set by the model and plan; plan limits not published on its own pages",
+          "Where it runs": "Windows, Apple Silicon Mac, Linux, App Store (18+) and Google Play (Mature 17+)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RisuAI",
+          "Price": "Free, open source; you supply a model service",
+          "Free use": "Everything, with a model you supply",
+          "Content rules": "None of its own; set by the model you connect",
+          "Memory": "Lorebooks plus built-in long-term memory compression",
+          "Where it runs": "Website, desktop downloads, Docker",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Price": "Janitor+ $12.99 a month or $99 a year (App Store)",
+          "Free use": "Unlimited chats on standard models",
+          "Content rules": "Adult text on bots tagged Limitless; zero-tolerance content removed whatever its tag",
+          "Memory": "About 9K tokens free, five times that on Janitor+",
+          "Where it runs": "Browser, App Store (18+) and Google Play (Mature 17+)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Price": "$11.99 or $21.99 a month; day passes from $2.49",
+          "Free use": "50 messages a day, no adverts, no card",
+          "Content rules": "Adults only, age checked, moderated; mature themes between adult characters; images never contain nudity; nothing involving minors",
+          "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character",
+          "Where it runs": "Browser, home screen install or Android app from roleplaya.app; not on the app stores",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/hi-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "Which Hi AI people mean, and where it stands today",
+      "file": "data/comparisons/hi_ai_alternative__which_hi_ai_people_mean_and_where_it_stands_today.csv",
+      "columns": [
+        "What we checked",
+        "What we found"
+      ],
+      "rows": [
+        {
+          "What we checked": "Original iPhone app",
+          "What we found": "The App Store page returns \"not found\", and Apple's app lookup finds no listing in the 10 countries we tried, including the US. The last archived copy, from 15 March 2026, showed it rated 16+ and last updated on 10 September 2025.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Original Android app",
+          "What we found": "The Google Play page returns \"not found\". Archive copies show it listed in December 2024, rated Mature 17+, and gone by February 2025.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Website",
+          "What we found": "gohiai.com now forwards to a domain parking page. Archive copies show the library working until early May 2026. The site that hosted its terms no longer loads.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Price when listed",
+          "What we found": "VIP at $6.99 a month, $17.99 a quarter or $59.99 a year.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Free use",
+          "What we found": "Not published. Reviewers say the old app let them chat free without limits (reported by users).",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Content rules",
+          "What we found": "Its terms required users to be 18 or over and banned user content containing pornography or nudity.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Memory",
+          "What we found": "Not published. One 2024 App Store reviewer said characters forgot details within 20 to 30 minutes.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "Export",
+          "What we found": "None we could find. Its terms made backing up your content your job.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "\"Hi.AI\" on the App Store today",
+          "What we found": "A different listing from Telefirst Telecom Services LLP, released 6 May 2026. \"Unlimited Full Access\" costs $4.99 a week; 2.6 stars from 245 ratings.",
+          "row_source_urls": []
+        },
+        {
+          "What we checked": "\"Hi AI\" on Google Play today",
+          "What we found": "A listing from a third developer, with adverts, rated Everyone, 100,000+ downloads, 1.5 stars, last updated 3 March 2026.",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)",
+      "published_at": "https://roleplaya.com/blog/hi-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "Hi AI and seven alternatives side by side",
+      "file": "data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv",
+      "columns": [
+        "Product",
+        "Price",
+        "Free use",
+        "Content rules",
+        "Memory",
+        "Apps"
+      ],
+      "rows": [
+        {
+          "Product": "Hi.AI (original)",
+          "Price": "VIP $6.99 a month or $59.99 a year when last listed",
+          "Free use": "Not published; free chat reported by users",
+          "Content rules": "18+ in its terms; no pornography or nudity",
+          "Memory": "Not published; short memory reported by users",
+          "Apps": "Gone from the App Store and Google Play; website parked",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Character.AI",
+          "Price": "c.ai+ $9.99 a month or $94.99 a year; Lite $4.99 (App Store)",
+          "Free use": "Yes, with adverts",
+          "Content rules": "Filtered on every plan; no adult mode (reported)",
+          "Memory": "Story Memory for all; Facts and more pins on c.ai+ (reported)",
+          "Apps": "App Store 18+; Google Play rated Teen",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Price": "Janitor+ $12.99 a month or $99 a year (App Store)",
+          "Free use": "Unlimited chats on standard models",
+          "Content rules": "Adult text for adults on bots marked for it",
+          "Memory": "About 9K tokens free, five times that on Janitor+",
+          "Apps": "App Store 18+; Google Play Mature 17+",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Chai",
+          "Price": "Premium $13.99 a month, Ultra $29.99 (reported)",
+          "Free use": "70 messages per 2.5 to 3 hours, with adverts (reported)",
+          "Content rules": "18+ with a selfie or ID check; built to refuse sexually explicit content",
+          "Memory": "Context lost after 20 to 40 messages (reported)",
+          "Apps": "Google Play Mature 17+; not on the US App Store",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Talkie",
+          "Price": "Not published",
+          "Free use": "Yes, with adverts",
+          "Content rules": "Not published; Google Play rates it Teen",
+          "Memory": "Not published",
+          "Apps": "Google Play only; removed from the App Store in November 2026",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SpicyChat",
+          "Price": "$5.95, $19.95 or $29.95 a month",
+          "Free use": "Yes, 4K token memory",
+          "Content rules": "Adult content for adults, with age checks in some regions",
+          "Memory": "4K free, up to 32K on the top plan",
+          "Apps": "Browser and Android APK; no iOS app",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Nomi",
+          "Price": "$9.99 or $15.99 a month; $59.99 or $99.99 a year (App Store)",
+          "Free use": "Free to start, no card; limits not published",
+          "Content rules": "Few content limits by its own description; 18+ on the App Store",
+          "Memory": "Short, medium and long-term memory",
+          "Apps": "App Store 18+; Google Play Mature 17+",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Price": "Bit of a Playa $11.99 a month, Total Playa $21.99; $89.99 or $189.99 a year; passes from $2.49",
+          "Free use": "50 messages a day, no adverts, no card",
+          "Content rules": "Adults only, age checked; mature themes between adult characters, moderated; images never contain nudity",
+          "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 saved memories per character",
+          "Apps": "Browser, home screen install or Android download from its own site; not on the app stores",
+          "row_source_urls": []
+        }
+      ]
     }
   ],
   "pages": [
@@ -4336,7 +4949,7 @@
       "sources": []
     },
     {
-      "title": "Character AI Alternatives: 8 Apps Compared for 2026",
+      "title": "Best Character AI Alternatives: 8 Apps Compared (December 2026)",
       "url": "https://roleplaya.com/character-ai-alternative/",
       "checked": "2026-12-09",
       "sources": [
@@ -4483,7 +5096,7 @@
       ]
     },
     {
-      "title": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)",
+      "title": "Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)",
       "url": "https://roleplaya.com/blog/janitor-ai-alternative/",
       "checked": "2026-12-09",
       "sources": [
@@ -5600,6 +6213,275 @@
       ]
     },
     {
+      "title": "Joyland AI Alternatives: 8 Options Compared on Memory, Filters and Price (2026)",
+      "url": "https://roleplaya.com/blog/joyland-alternative/",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "title": "Joyland, membership plan page",
+          "url": "https://help.joyland.ai/blog/pro.html",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, memory page",
+          "url": "https://help.joyland.ai/blog/memory.html",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, memory function page",
+          "url": "https://help.joyland.ai/blog/memory_function.html",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, image generation page",
+          "url": "https://help.joyland.ai/blog/image.html",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, create bot and community content page",
+          "url": "https://help.joyland.ai/blog/create.html",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, FAQ",
+          "url": "https://www.joyland.ai/document/faq",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, terms of service",
+          "url": "https://www.joyland.ai/document/tos",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Joyland, web app plan and export screens",
+          "url": "https://www.joyland.ai/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, Joyland AI: Anime roleplays listing",
+          "url": "https://apps.apple.com/us/app/joyland-ai-anime-roleplays/id6476473048",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Google Play, Joyland:Chat with AI Character listing",
+          "url": "https://play.google.com/store/apps/details?id=com.joyland.ai",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, Joyland AI review by Noah Albert",
+          "url": "https://www.roborhythms.com/joyland-ai-review/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "PocketAnimus, Joyland AI pricing, memory and filter guide by Ash Kepler",
+          "url": "https://pocketanimus.com/guides/joyland-ai/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Sparkles, Joyland AI review 2026",
+          "url": "https://www.sparkles-app.com/blog/joyland-ai-review",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, Character AI listing",
+          "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "eesel, Character AI pricing",
+          "url": "https://www.eesel.ai/blog/character-ai-pricing",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, Janitor: Interactive Stories listing",
+          "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "SpicyChat docs, September 2026 pricing update FAQ",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "SpicyChat docs, premium features",
+          "url": "https://docs.spicychat.ai/product-guides/premium-features.md",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "SpicyChat docs, age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, SpicyChat free user limits by Noah Albert",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, CrushOn AI free tier change by Noah Albert",
+          "url": "https://www.roborhythms.com/crushon-ai-free-tier-change-2026/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "DreamGen, CrushOn AI review",
+          "url": "https://dreamgen.com/blog/articles/crushon-ai-review",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Chai, safety centre",
+          "url": "https://www.chai-research.com/safety",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, what happened to Chai, by Nathan Cole",
+          "url": "https://www.roborhythms.com/what-happened-to-chai/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, Chai paywall by Noah Albert",
+          "url": "https://www.roborhythms.com/chai-ai-subscription-paywall-2026/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "WeavAI, Chub AI 2026 review",
+          "url": "https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/",
+          "checked": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)",
+      "url": "https://roleplaya.com/blog/emochi-alternative/",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "title": "Emochi, terms of service",
+          "url": "https://terms.emochi.com/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Emochi, privacy policy",
+          "url": "https://privacy.emochi.com/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Google Play, Emochi: Chat With Character listing",
+          "url": "https://play.google.com/store/apps/details?id=com.flow.mobile&hl=en_US&gl=US",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, EMOCHI World: AI Story Chat listing",
+          "url": "https://apps.apple.com/us/app/emochi-world-ai-story-chat/id6758488675",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, is Emochi free, by Lilian Makena",
+          "url": "https://www.roborhythms.com/is-emochi-ai-free/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, Emochi review by Nathan Cole",
+          "url": "https://www.roborhythms.com/emochi-review/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "AI Insights News, Emochi AI review by Zyra Lane",
+          "url": "https://aiinsightsnews.net/emochi-ai-review/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, Character AI listing",
+          "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "eesel, Character AI pricing in 2026, by Rama Adi",
+          "url": "https://www.eesel.ai/blog/character-ai-pricing",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Android Authority, does Character AI allow NSFW content, by Roger Fingas",
+          "url": "https://www.androidauthority.com/does-character-ai-allow-nsfw-content-3392393/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, Janitor: Interactive Stories listing",
+          "url": "https://apps.apple.com/us/app/janitor-interactive-stories/id6692609366",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Janitor AI help centre, Limited and Limitless",
+          "url": "https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Janitor AI help centre, adult content in the app",
+          "url": "https://help.janitorai.com/en/article/how-do-i-enable-nsfw-content-in-the-app-12uvbn8/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "SpicyChat docs, September 2026 pricing update",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "SpicyChat docs, mobile apps",
+          "url": "https://docs.spicychat.ai/advanced/mobile-apps.md",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "SpicyChat docs, age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification.md",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, SpicyChat free user limits",
+          "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "WinBuzzer, Apple pulls Talkie from the App Store, by Markus Kasanmascheff",
+          "url": "https://winbuzzer.com/2026/11/27/apple-pulls-minimax-talkie-app-from-app-store-after-reporters-flag-abusive-chats-with-children-xcxwbn/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "RoboRhythms, does Talkie allow NSFW, by Lilian Makena",
+          "url": "https://www.roborhythms.com/does-talkie-allow-nsfw/",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Google Play, Talkie: Creative AI Community listing",
+          "url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, zeta AI Story Chat listing",
+          "url": "https://apps.apple.com/us/app/zeta-ai-story-chat/id1619030760",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "Apple App Store, Kindroid listing",
+          "url": "https://apps.apple.com/us/app/kindroid-your-personal-ai/id6451038161",
+          "checked": "2026-12-13"
+        },
+        {
+          "title": "WeavAI, Kindroid 2026 review: memory, price and free tier changes",
+          "url": "https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/",
+          "checked": "2026-12-13"
+        }
+      ]
+    },
+    {
       "title": "Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)",
       "url": "https://roleplaya.com/blog/candy-ai-alternative/",
       "checked": "2026-12-09",
@@ -6662,6 +7544,240 @@
           "title": "Apple App Store, Kindroid listing",
           "url": "https://apps.apple.com/us/app/kindroid/id6451038161",
           "checked": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)",
+      "url": "https://roleplaya.com/blog/backyard-ai-alternative/",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "title": "Backyard AI, shutdown notice on its home page",
+          "url": "https://backyard.ai/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Backyard AI, community guidelines",
+          "url": "https://backyard.ai/community-guidelines",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Backyard AI, terms of use",
+          "url": "https://backyard.ai/terms",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, former Backyard AI listing (page not found)",
+          "url": "https://apps.apple.com/us/app/backyard-ai/id6498968886",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Backyard AI, Backyard Archive Format specification on GitHub",
+          "url": "https://github.com/ahoylabs/byaf",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Arcanum RPGs, Backyard AI in 2026, by Rukka",
+          "url": "https://arcanumrpgs.com/blog/backyard-ai/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "AI Insights News, Backyard AI review, by Zyra Lane",
+          "url": "https://aiinsightsnews.net/backyard-ai/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Pomomi, what happened to Backyard AI",
+          "url": "https://pomomi.com/guides/what-happened-to-backyard-ai",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "SillyTavern documentation",
+          "url": "https://docs.sillytavern.app/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "SillyTavern on GitHub, character import code with the .byaf importer",
+          "url": "https://github.com/SillyTavern/SillyTavern/blob/release/src/endpoints/characters.js",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "KoboldCpp on GitHub",
+          "url": "https://github.com/LostRuins/koboldcpp",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Front Porch AI on GitHub",
+          "url": "https://github.com/linux4life1/front-porch-AI",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "HammerAI, desktop app page on itch.io",
+          "url": "https://hammerai.itch.io/hammerai-desktop",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "HammerAI, desktop release notes",
+          "url": "https://hammerai.itch.io/hammerai-desktop/devlog",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, HammerAI listing",
+          "url": "https://apps.apple.com/us/app/hammerai/id6770699376",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Google Play, HammerAI listing",
+          "url": "https://play.google.com/store/apps/details?id=com.hammerai.app&hl=en_US&gl=US",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "RisuAI on GitHub",
+          "url": "https://github.com/kwaroran/RisuAI",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Janitor AI help centre, Limited and Limitless",
+          "url": "https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, Janitor: Interactive Stories listing",
+          "url": "https://apps.apple.com/us/app/janitor-interactive-stories/id6692609366",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Google Play, Janitor: Interactive Stories listing",
+          "url": "https://play.google.com/store/apps/details?id=com.janitor.ai&hl=en_US&gl=US",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "title": "Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)",
+      "url": "https://roleplaya.com/blog/hi-ai-alternative/",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "title": "Internet Archive, original Hi.AI App Store listing, 15 March 2026 copy",
+          "url": "https://web.archive.org/web/20260315080938/https://apps.apple.com/us/app/hi-ai-chat-with-ai-character/id6456452376",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Internet Archive, original Hi.AI Google Play listing, 13 December 2024 copy",
+          "url": "https://web.archive.org/web/20241213155418/https://play.google.com/store/apps/details?id=com.baiyu.yutang",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Internet Archive, Hi.AI terms of use, 14 April 2026 copy",
+          "url": "https://web.archive.org/web/20260414002702/https://www.seeai.cc/documents/user_agreement_20230831.html",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Internet Archive, Hi.AI website, 3 May 2026 copy",
+          "url": "https://web.archive.org/web/20260503180559/https://gohiai.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, Hi.AI listing and reviews",
+          "url": "https://apps.apple.com/us/app/-/id6764791806",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Google Play, Hi AI listing and reviews",
+          "url": "https://play.google.com/store/apps/details?id=com.hiai_chatcharacte",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "JustUseApp Forums, Hi AI won't work thread",
+          "url": "https://forums.justuseapp.com/en/post/FQTDPMFHVX/hi-ai-won-t-work-they-say-check-your-internet-but-it-s-totally-fine-please-fix-the-problem",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, Character AI listing",
+          "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "RoboRhythms, Character AI filter for verified adults, by Noah Albert",
+          "url": "https://www.roborhythms.com/character-ai-nsfw-filter-removed/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "RoboRhythms, Character AI Story Memory, by Noah Albert",
+          "url": "https://www.roborhythms.com/character-ai-adds-chat-memories/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Tech Times, Character.AI chat auction, by Joshua Mitchell",
+          "url": "https://techtimes.com/articles/331804/20261130/characterai-chat-auction-opens-tuesday-10m-contract-puts-no-privacy-duty-buyer.htm",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Janitor AI help centre, subscriptions FAQ",
+          "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, Janitor listing",
+          "url": "https://apps.apple.com/us/app/janitor-interactive-stories/id6692609366",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Chai, safety page",
+          "url": "https://www.chai-research.com/safety",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "RoboRhythms, Chai AI review, by Nathan Cole",
+          "url": "https://www.roborhythms.com/chai-ai-review/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Google Play, Talkie listing",
+          "url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Techloy, Apple removes Talkie worldwide",
+          "url": "https://www.techloy.com/brief/apple-removes-talkie-ai-app-from-app-store-worldwide-1psxq29/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "SpicyChat docs, September 2026 pricing update",
+          "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "SpicyChat docs, tokens and context",
+          "url": "https://docs.spicychat.ai/advanced/tokens-and-context",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "SpicyChat docs, age verification",
+          "url": "https://docs.spicychat.ai/advanced/age-verification",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "SpicyChat docs, mobile apps",
+          "url": "https://docs.spicychat.ai/advanced/mobile-apps",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Nomi, home page",
+          "url": "https://nomi.ai/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Apple App Store, Nomi listing",
+          "url": "https://apps.apple.com/us/app/nomi-ai-companion-with-a-soul/id6450270929",
+          "checked": "2026-12-14"
         }
       ]
     }

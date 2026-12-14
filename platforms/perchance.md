@@ -40,8 +40,8 @@ Published facts about Perchance, last checked 9 December 2026. Part of the [AI r
 ## Comparison tables that include Perchance
 
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
-- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
-- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [The 8 Janitor AI alternatives at a glance](../data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
+- [Price comparison](../data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/)
 - [Talkie alternatives at a glance](../data/comparisons/talkie_alternative__talkie_alternatives_at_a_glance.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
 - [PolyBuzz alternatives at a glance](../data/comparisons/polybuzz_alternative__polybuzz_alternatives_at_a_glance.csv), from [PolyBuzz Alternatives: 8 Options Compared (2026)](https://roleplaya.com/polybuzz-alternative/)

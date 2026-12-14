@@ -1,0 +1,11 @@
+Question,"Backyard AI, checked 14 December 2026",row_source_urls,page_sources_note,checked,published_at
+Status,Shut down. New accounts and cloud features closed; the self-service download window has closed (its own site),,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Price,Nothing to buy. New paid plans were unavailable by October 2026 (reported); refunds for unused time handled by email (its own site),,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Free use,None now. In October 2026 its FAQ still offered 300 free messages a week (reported),,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Content rules,"Adults only under its terms. Every character had to be over 18, explicit characters had to be marked mature, and rape, non-consent and hate speech were banned (its guidelines). Its FAQ said it did not filter text replies (reported)",,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Age check,Self-declared 18 or over in its terms; no verification method published,,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Memory,"Lorebooks and author's notes, with recall set by the model you chose (reported)",,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Desktop app,Marked deprecated before the shutdown (reported); its download page now shows the shutdown notice,,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+App Store,"The listing returns ""not found"" and Apple's search lookup finds no Backyard character chat app",,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Google Play,No Backyard character chat app found in a Google Play search,,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/
+Export,"A one-off archive of JSONL data plus .byaf files for single-character chats (reported). Group ""party"" chats may exist only in the JSONL (reported)",,see data/sources.csv for this page,2026-12-14,https://roleplaya.com/blog/backyard-ai-alternative/

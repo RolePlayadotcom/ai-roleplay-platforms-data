@@ -41,6 +41,8 @@ Published facts about Talkie, last checked 9 December 2026. Part of the [AI role
 
 - [What each site publishes about memory](../data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/)
 - [Prices compared, with Talkie as the baseline](../data/comparisons/talkie_alternative__prices_compared_with_talkie_as_the_baseline.csv), from [Talkie Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/talkie-alternative/)
+- [Eight options side by side](../data/comparisons/emochi_alternative__eight_options_side_by_side.csv), from [Emochi Alternatives: 8 Options Compared on Filters, Memory and Price (2026)](https://roleplaya.com/blog/emochi-alternative/)
+- [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
 
 ## Sources
 
