@@ -1,6 +1,6 @@
 # Character.AI: prices, content rules, platforms and memory
 
-Published facts about Character.AI, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Character.AI, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
@@ -32,8 +32,8 @@ Published facts about Character.AI, last checked 9 December 2026. Part of the [A
 
 | Fact | Character.AI |
 |---|---|
-| Context and memory | Basic in-session memory free, up to 15 pinned messages per chat; enhanced memory on c.ai+ |
-| Group chats | Yes, rooms with several characters (reported cap of 10) |
+| Context and memory | Story Memory and pinned messages for everyone; c.ai+ adds twice as many pins, more memory and saved Facts |
+| Group chats | Yes, up to 10 characters, in the mobile app only (reported) |
 | Voice | Yes, voice calls; unlimited on c.ai+ |
 | Character card import | Not published |
 
@@ -71,11 +71,14 @@ Published facts about Character.AI, last checked 9 December 2026. Part of the [A
 
 ## Sources
 
-- [Apple App Store, Character AI: Chat, Talk, Text listing](https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818), checked 9 December 2026
-- [Google Play, Character AI listing](https://play.google.com/store/apps/details?id=ai.character.app), checked 9 December 2026
-- [eesel, Character AI pricing](https://www.eesel.ai/blog/character-ai-pricing), checked 9 December 2026
+- [Apple App Store, Character AI: Chat, Talk, Text listing](https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818), checked 19 December 2026
+- [Google Play, Character AI listing](https://play.google.com/store/apps/details?id=ai.character.app), checked 19 December 2026
+- [eesel, Character AI pricing](https://www.eesel.ai/blog/character-ai-pricing), checked 19 December 2026
 - [All About Cookies, Character.AI age verification](https://allaboutcookies.org/character-ai-age-verification), checked 9 December 2026
 - [ConductAtlas, Character.AI community guidelines](https://conductatlas.com/platform/characterai/characterai-community-guidelines/), checked 9 December 2026
-- [AI Companion Pick, Character AI Rooms guide](https://aicompanionpick.com/character-ai-rooms-feature-full-guide), checked 9 December 2026
+- [AI Companion Pick, Character AI Rooms guide](https://aicompanionpick.com/character-ai-rooms-feature-full-guide), checked 19 December 2026
+- [Character.AI blog, memory](https://blog.character.ai/memory/), checked 19 December 2026
+- [Character.AI blog, Lorebook](https://blog.character.ai/lorebook/), checked 19 December 2026
+- [AI Insights News, Character AI group chats](https://aiinsightsnews.net/how-to-make-a-group-chat-on-character-ai/), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

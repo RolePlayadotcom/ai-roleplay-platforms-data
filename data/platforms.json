@@ -1,6 +1,6 @@
 {
   "description": "Published facts about AI roleplay and character chat products: prices, content rules and age checks, where each runs, memory and features.",
-  "checked": "2026-12-09",
+  "checked": "2026-12-19",
   "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/",
   "currency": "USD",
   "products": [
@@ -24,26 +24,33 @@
         "other_install": "None"
       },
       "memory_features": {
-        "context_and_memory": "Basic in-session memory free, up to 15 pinned messages per chat; enhanced memory on c.ai+",
-        "group_chats": "Yes, rooms with several characters (reported cap of 10)",
+        "context_and_memory": "Story Memory and pinned messages for everyone; c.ai+ adds twice as many pins, more memory and saved Facts",
+        "group_chats": "Yes, up to 10 characters, in the mobile app only (reported)",
         "voice": "Yes, voice calls; unlimited on c.ai+",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes",
+        "chat_without_an_account": "Not published",
+        "lorebook_or_world_info": "Yes, in beta, c.ai+ first",
+        "pictures_in_the_chat": "Yes, Imagine",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "Apple App Store, Character AI: Chat, Talk, Text listing",
           "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Google Play, Character AI listing",
           "url": "https://play.google.com/store/apps/details?id=ai.character.app",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "eesel, Character AI pricing",
           "url": "https://www.eesel.ai/blog/character-ai-pricing",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "All About Cookies, Character.AI age verification",
@@ -58,10 +65,25 @@
         {
           "title": "AI Companion Pick, Character AI Rooms guide",
           "url": "https://aicompanionpick.com/character-ai-rooms-feature-full-guide",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Character.AI blog, memory",
+          "url": "https://blog.character.ai/memory/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Character.AI blog, Lorebook",
+          "url": "https://blog.character.ai/lorebook/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "AI Insights News, Character AI group chats",
+          "url": "https://aiinsightsnews.net/how-to-make-a-group-chat-on-character-ai/",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
@@ -85,25 +107,32 @@
       },
       "memory_features": {
         "context_and_memory": "About 9K tokens free, five times that on Janitor+",
-        "group_chats": "Not published",
-        "voice": "Not published",
+        "group_chats": "No (reported)",
+        "voice": "No (reported)",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "None stated; its Google Play listing carries no advert label",
+        "chat_without_an_account": "Not published",
+        "lorebook_or_world_info": "Yes, through Scripts",
+        "pictures_in_the_chat": "No (reported)",
+        "needs_an_api_key": "No; your own key is optional"
       },
       "sources": [
         {
           "title": "Janitor AI help centre, subscriptions FAQ",
           "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Janitor AI help centre, age verification for Australia, Brazil and the UK",
           "url": "https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Janitor AI help centre, app FAQ",
           "url": "https://help.janitorai.com/en/article/faq-janitorai-app-xam5o9/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Janitor AI help centre, Limited and Limitless",
@@ -113,10 +142,20 @@
         {
           "title": "Apple App Store, Janitor: Interactive Stories listing",
           "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Janitor AI help centre, Scripts",
+          "url": "https://help.janitorai.com/en/article/what-are-scripts-a-beginner-friendly-overview-1s89w2x/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "DreamGen, Janitor AI review",
+          "url": "https://dreamgen.com/blog/articles/janitor-ai-review",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
@@ -144,54 +183,66 @@
         "voice": "Text to speech on I'm All In",
         "character_card_import": "PNG and JSON cards from Character.AI via the CAI Tools extension"
       },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes",
+        "chat_without_an_account": "Yes, about 80 to 100 messages (reported)",
+        "lorebook_or_world_info": "Yes, free plan included",
+        "pictures_in_the_chat": "Yes, from True Supporter up",
+        "needs_an_api_key": "No"
+      },
       "sources": [
         {
           "title": "SpicyChat docs, September 2026 pricing update FAQ",
           "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, age verification",
           "url": "https://docs.spicychat.ai/advanced/age-verification.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, mobile apps",
           "url": "https://docs.spicychat.ai/advanced/mobile-apps.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, group chat",
           "url": "https://docs.spicychat.ai/product-guides/group-chat.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, importing characters",
           "url": "https://docs.spicychat.ai/advanced/importing-characters.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, premium features",
           "url": "https://docs.spicychat.ai/product-guides/premium-features.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, conversation images",
           "url": "https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "SpicyChat docs, tokens and context",
           "url": "https://docs.spicychat.ai/advanced/tokens-and-context.md",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "RoboRhythms, SpicyChat free user limits",
           "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "SpicyChat docs, lorebook",
+          "url": "https://docs.spicychat.ai/product-guides/lorebook",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
@@ -205,7 +256,7 @@
       "content_rules": {
         "adult_text_allowed": "Yes (reported)",
         "explicit_images": "Not confirmed",
-        "age_check_method_and_regions": "Self-declared at sign-up; a selfie, ID or card check before adult content in some countries (reported)"
+        "age_check_method_and_regions": "Where a check applies: a free selfie or ID check, or an optional $0.99 card payment; ID is required in West Virginia (reported)"
       },
       "platforms": {
         "web": "Yes",
@@ -215,42 +266,59 @@
       },
       "memory_features": {
         "context_and_memory": "8K free, 16K paid (reported)",
-        "group_chats": "Not published",
-        "voice": "Not published",
-        "character_card_import": "Not published"
+        "group_chats": "Yes, 3 to 4 characters on paid plans (reported)",
+        "voice": "Character voices (reported)",
+        "character_card_import": "PNG and JSON cards (reported)"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes (reported)",
+        "chat_without_an_account": "Not published",
+        "lorebook_or_world_info": "Not confirmed",
+        "pictures_in_the_chat": "Not confirmed",
+        "needs_an_api_key": "No (reported)"
       },
       "sources": [
         {
           "title": "RoboRhythms, CrushOn AI free tier change",
           "url": "https://www.roborhythms.com/crushon-ai-free-tier-change-2026/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "DreamGen, CrushOn AI review",
           "url": "https://dreamgen.com/blog/articles/crushon-ai-review",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "StartupHub, CrushOn AI review 2026",
-          "url": "https://www.startuphub.ai/news/crushon-ai-review-2026",
-          "checked": "2026-12-09"
+          "url": "https://www.startuphub.ai/ai-news/reviews/2026/crushon-ai-review-2026",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "AndroidExperto, CrushOn AI",
+          "url": "https://androidexperto.com/apps/crushon-ai/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "RoboRhythms, CrushOn AI age verification",
+          "url": "https://www.roborhythms.com/crushon-ai-age-verification/",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Chub AI",
       "prices": {
-        "free_tier": "20 messages a day on a lighter model (reported)",
-        "cheapest_paid_plan": "Mercury $5 a month was the reported entry plan until 28 June 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026",
-        "top_plan": "Mars $20 a month (reported)",
-        "annual_option": "Not published"
+        "free_tier": "One-time trial credit worth a few dozen messages, then nothing free unless you bring your own API key",
+        "cheapest_paid_plan": "Mars $20 a month, the only plan on its subscription page",
+        "top_plan": "Mars $20 a month",
+        "annual_option": "Yearly billing at 16% off, total not confirmed"
       },
       "content_rules": {
-        "adult_text_allowed": "Mostly 18+ content (reported)",
+        "adult_text_allowed": "Yes; it calls itself uncensored and its terms are 18+ only",
         "explicit_images": "Partly; the Mars plan lists multimedia generation (reported)",
-        "age_check_method_and_regions": "Not published"
+        "age_check_method_and_regions": "A Persona check exists on its site; where it applies is not published. Some content is restricted in Canada, the UK and New Zealand (reported)"
       },
       "platforms": {
         "web": "Yes",
@@ -260,27 +328,49 @@
       },
       "memory_features": {
         "context_and_memory": "Up to 60K on its top model; lorebooks",
-        "group_chats": "Yes (reported)",
+        "group_chats": "Yes; limit not published",
         "voice": "Text to speech on Mars (reported)",
         "character_card_import": "It is a card marketplace: upload, share and fork cards"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Not published",
+        "chat_without_an_account": "No",
+        "lorebook_or_world_info": "Yes",
+        "pictures_in_the_chat": "Yes",
+        "needs_an_api_key": "Yes, unless you pay for Mars"
       },
       "sources": [
         {
           "title": "WeavAI, Chub AI 2026 review",
           "url": "https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Chub AI docs, API connections",
+          "url": "https://docs.chub.ai/docs/the-basics/api-connections",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Chub AI docs, chatting",
+          "url": "https://docs.chub.ai/docs/the-basics/just-chatting",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "RoboRhythms, Chub AI regional blocks",
+          "url": "https://www.roborhythms.com/chub-ai-blocking-content-canada-uk-new-zealand/",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Chai",
       "prices": {
         "free_tier": "20 pieces every 8 hours or 70 a day from a check-in, depending on the account, plus rewarded adverts; paywalled for free users in 22 countries (reported)",
-        "cheapest_paid_plan": "Premium $13.99 a month (US App Store, reported)",
-        "top_plan": "Ultra $29.99 a month (reported)",
-        "annual_option": "Premium $134.99 a year (reported)"
+        "cheapest_paid_plan": "Ruby $9.99 a week, 900 pieces a week (reported)",
+        "top_plan": "Diamond $19.99 a week, 1,800 pieces a week (reported)",
+        "annual_option": "Ruby $134.99 or Diamond $254.99 a year (reported)"
       },
       "content_rules": {
         "adult_text_allowed": "No; its models are built to refuse sexually explicit content",
@@ -296,14 +386,21 @@
       "memory_features": {
         "context_and_memory": "Not published; extra memory can cost pieces (reported)",
         "group_chats": "Not published",
-        "voice": "Not published",
+        "voice": "Paid voice package on its web version",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes, in the app",
+        "chat_without_an_account": "No on the web version",
+        "lorebook_or_world_info": "Not published",
+        "pictures_in_the_chat": "Not confirmed",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "Chai, safety page",
           "url": "https://www.chai-research.com/safety",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "RoboRhythms, Chai subscription paywall",
@@ -314,35 +411,52 @@
           "title": "RoboRhythms, what happened to Chai",
           "url": "https://www.roborhythms.com/what-happened-to-chai/",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Chai web version, FAQ",
+          "url": "https://chai-ai.com/faq",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Chai web version, terms",
+          "url": "https://chai-ai.com/terms",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "PolyBuzz",
       "prices": {
         "free_tier": "Yes, free to start",
-        "cheapest_paid_plan": "Poly Standard $9.90 a month (old iOS listing, reported)",
+        "cheapest_paid_plan": "Basic, Premium and Ultimate on its website; US price $9.90 a month on the old iOS listing (reported)",
         "top_plan": "Poly Ultimate $29.90 a month (old iOS listing, reported)",
-        "annual_option": "Not published"
+        "annual_option": "Yes; US price not confirmed"
       },
       "content_rules": {
-        "adult_text_allowed": "No; its terms ban pornography and sexual acts for all users (reported)",
+        "adult_text_allowed": "No; its terms ban pornography and sexual acts for all users",
         "explicit_images": "No, same ban",
-        "age_check_method_and_regions": "Date of birth for everyone; UK users check through Ondato or Yoti (reported)"
+        "age_check_method_and_regions": "Adults only; date of birth for everyone, guests included. UK users check through Ondato or Yoti"
       },
       "platforms": {
         "web": "Yes",
         "ios_app_store": "Left on 15 October 2026",
-        "google_play": "Gone since 5 December 2026 (reported)",
+        "google_play": "Gone since 4 December 2026 (reported)",
         "other_install": "Older installed Android copies still worked on 5 December (reported)"
       },
       "memory_features": {
-        "context_and_memory": "Not published",
+        "context_and_memory": "Permanent Memory and Long Memory models on its membership page; sizes not published",
         "group_chats": "Not published",
-        "voice": "Not published",
+        "voice": "Voice playback in chat; unlimited listening is a membership perk",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes (reported)",
+        "chat_without_an_account": "Guest use is allowed; amount not published",
+        "lorebook_or_world_info": "Not published",
+        "pictures_in_the_chat": "Not confirmed",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
@@ -354,18 +468,28 @@
           "title": "RoboRhythms, PolyBuzz compliance policy",
           "url": "https://www.roborhythms.com/polybuzz-compliance-policy/",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "PolyBuzz, membership page",
+          "url": "https://www.polybuzz.ai/membership",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "PolyBuzz, terms of use",
+          "url": "https://www.polybuzz.ai/terms-of-use",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Talkie",
       "prices": {
-        "free_tier": "Not published",
+        "free_tier": "Yes, with adverts; 50 messages a day (reported)",
         "cheapest_paid_plan": "$9.99 a month (old iOS listing, reported)",
         "top_plan": "Talkie+ Pro $24.99 a month (old iOS listing, reported)",
-        "annual_option": "Not published"
+        "annual_option": "$95.99 a year (reported)"
       },
       "content_rules": {
         "adult_text_allowed": "No; its terms ban pornographic content",
@@ -373,16 +497,23 @@
         "age_check_method_and_regions": "Minimum age 16 in its terms, with parental permission under 18; age checks do not unlock adult content (reported)"
       },
       "platforms": {
-        "web": "Yes (reported)",
+        "web": "Yes, but blocked in the UK and Australia since 26 November 2026 (reported)",
         "ios_app_store": "Removed worldwide in November 2026",
         "google_play": "Listed as \"Talkie: Creative AI Community\", rated Teen",
         "other_install": "None"
       },
       "memory_features": {
-        "context_and_memory": "Not published",
+        "context_and_memory": "About 10,000 tokens on the free plan (reported)",
         "group_chats": "Not published",
-        "voice": "Voice chat (reported)",
+        "voice": "Voice calls (reported)",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes",
+        "chat_without_an_account": "Yes, with a daily cap (reported)",
+        "lorebook_or_world_info": "Not published",
+        "pictures_in_the_chat": "Not confirmed",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
@@ -393,15 +524,30 @@
         {
           "title": "RoboRhythms, does Talkie allow NSFW",
           "url": "https://www.roborhythms.com/does-talkie-allow-nsfw/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Google Play, SUBSUP developer page (Talkie)",
           "url": "https://play.google.com/store/apps/developer?id=SUBSUP",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Google Play, Talkie listing",
+          "url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "RoboRhythms, is Talkie AI free",
+          "url": "https://www.roborhythms.com/is-talkie-ai-free/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "RoboRhythms, Talkie without signing in",
+          "url": "https://www.roborhythms.com/talkie-ai-without-signing-in/",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
@@ -413,61 +559,88 @@
         "annual_option": "$159.99 a year, or $42.99 for 3 months (App Store)"
       },
       "content_rules": {
-        "adult_text_allowed": "Yes, between adults, with three named red lines",
-        "explicit_images": "Policy does not say; media is scanned",
-        "age_check_method_and_regions": "Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID; worldwide"
+        "adult_text_allowed": "Yes, between adults, with three named red lines; hidden by default on accounts made in the mobile apps and turned on from the website",
+        "explicit_images": "Never in the mobile apps; nude images made on the website open only there, and all media is scanned",
+        "age_check_method_and_regions": "Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID"
       },
       "platforms": {
         "web": "Yes",
         "ios_app_store": "Listed, rated 18+",
         "google_play": "Listed",
-        "other_install": "None"
+        "other_install": "Desktop app for Windows, Mac and Linux"
       },
       "memory_features": {
-        "context_and_memory": "Backstory, key memories and long-term recall; Cascaded Memory for subscribers",
-        "group_chats": "Yes, plus Rooms",
+        "context_and_memory": "Backstory, key memories and long-term recall; a journal of up to 500 keyword entries; Cascaded Memory for subscribers",
+        "group_chats": "Yes, up to 10 Kindroids in a group, plus Rooms",
         "voice": "Voice messages, voice calls and video calls",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "No",
+        "chat_without_an_account": "Not published",
+        "lorebook_or_world_info": "Yes, a keyword journal",
+        "pictures_in_the_chat": "Yes, selfies",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "Kindroid, home page",
           "url": "https://kindroid.ai/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Kindroid docs, subscriptions",
           "url": "https://kindroid.ai/v2/docs/subscriptions/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Kindroid docs, age verification",
           "url": "https://kindroid.ai/v2/docs/age-verification/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Kindroid docs, moderation guidelines",
           "url": "https://kindroid.ai/v2/docs/moderation-guidelines/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Apple App Store, Kindroid listing",
           "url": "https://apps.apple.com/us/app/kindroid/id6451038161",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "WeavAI, Kindroid 2026 review",
           "url": "https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Kindroid docs, content in the mobile apps",
+          "url": "https://kindroid.ai/v2/docs/content-in-the-mobile-apps/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Kindroid docs, memory",
+          "url": "https://kindroid.ai/v2/docs/memory/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Kindroid docs, group chats",
+          "url": "https://kindroid.ai/v2/docs/groupchats/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Google Play, Kindroid listing",
+          "url": "https://play.google.com/store/apps/details?id=com.kindroid.app",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Nomi",
       "prices": {
-        "free_tier": "Free to start, no card; limits not published by Nomi",
+        "free_tier": "Free to start, no card; messages up to 400 characters each, daily number not published",
         "cheapest_paid_plan": "Launch Plan $9.99 a month (App Store)",
         "top_plan": "Standard Plan $15.99 a month (App Store)",
         "annual_option": "Launch $59.99 or Standard $99.99 a year (App Store)"
@@ -485,25 +658,32 @@
       },
       "memory_features": {
         "context_and_memory": "Short, medium and long-term memory",
-        "group_chats": "Yes",
+        "group_chats": "Yes; up to 10 active group chats on paid accounts",
         "voice": "Voice messages and hands-free calls",
-        "character_card_import": "Not published"
+        "character_card_import": "No; Nomi says an AI cannot be transferred directly"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "No",
+        "chat_without_an_account": "No",
+        "lorebook_or_world_info": "Similar: Mind Maps with a Lore category",
+        "pictures_in_the_chat": "Yes, selfies",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "Nomi, home page",
           "url": "https://nomi.ai/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Apple App Store, Nomi listing",
           "url": "https://apps.apple.com/us/app/id6450270929",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Nomipedia, what platforms does Nomi support",
           "url": "https://wiki.nomi.ai/What_platforms_does_Nomi_support%3F",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Nomipedia, nude or NSFW photos",
@@ -513,92 +693,131 @@
         {
           "title": "Nomi, terms of service",
           "url": "https://nomi.ai/terms-of-service/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "DreamGen, Nomi AI review",
           "url": "https://dreamgen.com/blog/articles/nomi-ai-review",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Nomipedia, adverts",
+          "url": "https://wiki.nomi.ai/Will_there_be_ads_on_the_Nomi_site%3F",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Nomipedia, message limits",
+          "url": "https://wiki.nomi.ai/Are_there_message_character_limits%3F",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Nomipedia, moving another AI to Nomi",
+          "url": "https://wiki.nomi.ai/How_do_I_move_another_AI_to_Nomi%3F",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Replika",
       "prices": {
-        "free_tier": "To start only: around 100 messages (its own site)",
+        "free_tier": "Yes; its help centre says chatting is free, while newer accounts are reported to hit a limit of unpublished size",
         "cheapest_paid_plan": "$7.99 a month (App Store, plan name not shown)",
         "top_plan": "$14.99 a month; a $89.99 Platinum purchase is also listed (App Store)",
         "annual_option": "$49.99 and $69.99 a year (App Store)"
       },
       "content_rules": {
-        "adult_text_allowed": "Explicit rules not published",
+        "adult_text_allowed": "No published rule on adult roleplay text; its terms ban uploading pornographic content",
         "explicit_images": "Not published",
-        "age_check_method_and_regions": "Rated 18+ on the US App Store; method not published"
+        "age_check_method_and_regions": "Rated 18+ on the US App Store and Teen on Google Play; asks for a birthday, method of checking not published"
       },
       "platforms": {
         "web": "Legacy web app",
         "ios_app_store": "Listed, rated 18+",
         "google_play": "Listed",
-        "other_install": "None"
+        "other_install": "Meta Quest VR app (beta)"
       },
       "memory_features": {
         "context_and_memory": "Remembers people, routines and goals (its own description)",
-        "group_chats": "Not published",
+        "group_chats": "None published; one Replika per account",
         "voice": "Voice and video calls (its own site)",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Not published",
+        "chat_without_an_account": "No",
+        "lorebook_or_world_info": "Not published",
+        "pictures_in_the_chat": "Yes, selfies on paid plans",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "Replika, home page",
           "url": "https://replika.com/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "Apple App Store, Replika listing",
-          "url": "https://apps.apple.com/us/app/replika-virtual-ai-friend/id1158555867",
-          "checked": "2026-12-09"
+          "url": "https://apps.apple.com/us/app/replika-ai-friend/id1158555867",
+          "checked": "2026-12-19"
         },
         {
           "title": "AI Companion Pick, Replika relationship modes",
           "url": "https://aicompanionpick.com/replika-relationship-mode-features-explained",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Replika help centre, is Replika free",
+          "url": "https://help.replika.com/hc/en-us/articles/115001094511-Is-Replika-free",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Replika, terms",
+          "url": "https://replika.com/legal/terms/en",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Candy AI",
       "prices": {
-        "free_tier": "5 messages in total, one character and one image (reported)",
+        "free_tier": "5 messages in total, one character and one image",
         "cheapest_paid_plan": "Premium $13.99 a month, $9.99 for the first month (reported)",
-        "top_plan": "Premium is the only plan; images and calls cost tokens",
+        "top_plan": "Premium Plus, with 330 tokens a month; price not published. Images and calls cost tokens on both plans",
         "annual_option": "$3.99 a month billed yearly, $47.88 (reported)"
       },
       "content_rules": {
         "adult_text_allowed": "Yes, on Premium (reported)",
-        "explicit_images": "Yes, paid with tokens (reported)",
-        "age_check_method_and_regions": "18+ checkbox (reported)"
+        "explicit_images": "Yes, paid with tokens",
+        "age_check_method_and_regions": "Users confirm they are over 18; further checks where local rules require them"
       },
       "platforms": {
         "web": "Yes",
-        "ios_app_store": "No native app (reported)",
-        "google_play": "No native app (reported)",
-        "other_install": "None"
+        "ios_app_store": "No native app",
+        "google_play": "No native app",
+        "other_install": "Home screen web app"
       },
       "memory_features": {
         "context_and_memory": "Strong visual consistency; stories reset after 48 to 72 hours (reported)",
         "group_chats": "Not published",
-        "voice": "Voice calls in beta, paid in tokens (reported)",
+        "voice": "Voice messages and voice calls (beta), paid in tokens",
         "character_card_import": "Not published"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Not published",
+        "chat_without_an_account": "Browsing only",
+        "lorebook_or_world_info": "Not published",
+        "pictures_in_the_chat": "Yes, for tokens",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "RoboRhythms, Candy AI pricing",
           "url": "https://www.roborhythms.com/candy-ai-pricing/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "RoboRhythms, is Candy AI free",
@@ -609,16 +828,26 @@
           "title": "AirDroid, is Candy AI safe",
           "url": "https://www.airdroid.com/parent-control/is-candy-ai-safe/",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Candy AI help centre, free users",
+          "url": "https://everai.zendesk.com/hc/en-us/articles/44221410602649-What-can-I-do-as-a-free-user",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Candy AI help centre, Premium Plus",
+          "url": "https://everai.zendesk.com/hc/en-us/articles/55659274151961-What-is-Premium-Plus",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "SillyTavern",
       "prices": {
         "free_tier": "Free, open-source software",
-        "cheapest_paid_plan": "None; you pay for the model service or your own hardware",
+        "cheapest_paid_plan": "None; most people pay a model service or use their own hardware, and the volunteer-run AI Horde is free with no key",
         "top_plan": "None",
         "annual_option": "Not applicable"
       },
@@ -639,31 +868,43 @@
         "voice": "Text to speech through an extension",
         "character_card_import": "Yes, PNG and JSON cards"
       },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Not applicable; software you run yourself",
+        "chat_without_an_account": "Yes",
+        "lorebook_or_world_info": "Yes, World Info",
+        "pictures_in_the_chat": "Yes, with an image service connected",
+        "needs_an_api_key": "Usually"
+      },
       "sources": [
         {
           "title": "SillyTavern documentation",
           "url": "https://docs.sillytavern.app/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "RoboRhythms, SillyTavern character cards",
           "url": "https://www.roborhythms.com/sillytavern-character-cards/",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "SillyTavern documentation, AI Horde",
+          "url": "https://docs.sillytavern.app/usage/api-connections/horde/",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
       "name": "Perchance",
       "prices": {
-        "free_tier": "Free with no account; unlimited messages and images (reported)",
+        "free_tier": "Free with no account; unlimited messages and images, with adverts for logged-out users (reported)",
         "cheapest_paid_plan": "None",
         "top_plan": "None",
         "annual_option": "Not applicable"
       },
       "content_rules": {
-        "adult_text_allowed": "Not published; shared characters pass a moderation check",
+        "adult_text_allowed": "The site warns that its model may write adult content if prompted (reported); shared characters pass a moderation check",
         "explicit_images": "Not published",
         "age_check_method_and_regions": "Not published"
       },
@@ -676,17 +917,29 @@
       "memory_features": {
         "context_and_memory": "Long-term memory off by default and kept to one thread; about 6,000 tokens in total (reported)",
         "group_chats": "Yes, by adding more characters to a chat",
-        "voice": "Not published",
+        "voice": "Text to speech through custom character code (reported)",
         "character_card_import": "Tavern PNG cards (reported)"
+      },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "Yes, for logged-out users (reported)",
+        "chat_without_an_account": "Yes, no limit published (reported)",
+        "lorebook_or_world_info": "Yes (reported)",
+        "pictures_in_the_chat": "Yes (reported)",
+        "needs_an_api_key": "No"
       },
       "sources": [
         {
           "title": "RoboRhythms, Perchance AI character chat",
           "url": "https://www.roborhythms.com/perchance-ai-character-chat/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Stork, Perchance AI character chat",
+          "url": "https://www.stork.ai/en/perchance-org-ai-character-chat",
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     },
     {
@@ -714,19 +967,26 @@
         "voice": "64 character voices on Total Playa; voice calls",
         "character_card_import": "PNG and JSON cards in V2 and V3 formats, including Janitor AI, Chub AI and SillyTavern cards"
       },
+      "feature_checklist": {
+        "adverts_on_the_free_plan": "No, on every plan including free",
+        "chat_without_an_account": "A message or two to try a character, then a free account",
+        "lorebook_or_world_info": "Yes, World Lorebook with up to 2,000 entries per World; building a World needs a paid plan",
+        "pictures_in_the_chat": "Yes, Snapshots for Playa Points, plus free images every day from the Image Generator",
+        "needs_an_api_key": "No"
+      },
       "sources": [
         {
           "title": "RolePlaya pricing page",
           "url": "https://roleplaya.com/pricing/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         },
         {
           "title": "RolePlaya comparison facts page",
           "url": "https://roleplaya.com/blog/ai-roleplay-sites-facts/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-19"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "published_at": "https://roleplaya.com/blog/ai-roleplay-sites-facts/"
     }
   ],
@@ -734,17 +994,17 @@
     {
       "title": "Apple App Store, Character AI: Chat, Talk, Text listing",
       "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Google Play, Character AI listing",
       "url": "https://play.google.com/store/apps/details?id=ai.character.app",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "eesel, Character AI pricing",
       "url": "https://www.eesel.ai/blog/character-ai-pricing",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "All About Cookies, Character.AI age verification",
@@ -759,22 +1019,22 @@
     {
       "title": "AI Companion Pick, Character AI Rooms guide",
       "url": "https://aicompanionpick.com/character-ai-rooms-feature-full-guide",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Janitor AI help centre, subscriptions FAQ",
       "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Janitor AI help centre, age verification for Australia, Brazil and the UK",
       "url": "https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Janitor AI help centre, app FAQ",
       "url": "https://help.janitorai.com/en/article/faq-janitorai-app-xam5o9/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Janitor AI help centre, Limited and Limitless",
@@ -784,77 +1044,77 @@
     {
       "title": "Apple App Store, Janitor: Interactive Stories listing",
       "url": "https://apps.apple.com/us/app/janitor-ai/id6692609366",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, September 2026 pricing update FAQ",
       "url": "https://docs.spicychat.ai/september-2026-pricing-update-faq.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, age verification",
       "url": "https://docs.spicychat.ai/advanced/age-verification.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, mobile apps",
       "url": "https://docs.spicychat.ai/advanced/mobile-apps.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, group chat",
       "url": "https://docs.spicychat.ai/product-guides/group-chat.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, importing characters",
       "url": "https://docs.spicychat.ai/advanced/importing-characters.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, premium features",
       "url": "https://docs.spicychat.ai/product-guides/premium-features.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, conversation images",
       "url": "https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "SpicyChat docs, tokens and context",
       "url": "https://docs.spicychat.ai/advanced/tokens-and-context.md",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "RoboRhythms, SpicyChat free user limits",
       "url": "https://www.roborhythms.com/spicychat-free-user-limits/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "RoboRhythms, CrushOn AI free tier change",
       "url": "https://www.roborhythms.com/crushon-ai-free-tier-change-2026/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "DreamGen, CrushOn AI review",
       "url": "https://dreamgen.com/blog/articles/crushon-ai-review",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "StartupHub, CrushOn AI review 2026",
-      "url": "https://www.startuphub.ai/news/crushon-ai-review-2026",
-      "checked": "2026-12-09"
+      "url": "https://www.startuphub.ai/ai-news/reviews/2026/crushon-ai-review-2026",
+      "checked": "2026-12-19"
     },
     {
       "title": "WeavAI, Chub AI 2026 review",
       "url": "https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Chai, safety page",
       "url": "https://www.chai-research.com/safety",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "RoboRhythms, Chai subscription paywall",
@@ -884,7 +1144,7 @@
     {
       "title": "RoboRhythms, does Talkie allow NSFW",
       "url": "https://www.roborhythms.com/does-talkie-allow-nsfw/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Google Play, SUBSUP developer page (Talkie)",
@@ -894,27 +1154,27 @@
     {
       "title": "Kindroid, home page",
       "url": "https://kindroid.ai/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Kindroid docs, subscriptions",
       "url": "https://kindroid.ai/v2/docs/subscriptions/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Kindroid docs, age verification",
       "url": "https://kindroid.ai/v2/docs/age-verification/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Kindroid docs, moderation guidelines",
       "url": "https://kindroid.ai/v2/docs/moderation-guidelines/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Apple App Store, Kindroid listing",
       "url": "https://apps.apple.com/us/app/kindroid/id6451038161",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "WeavAI, Kindroid 2026 review",
@@ -924,17 +1184,17 @@
     {
       "title": "Nomi, home page",
       "url": "https://nomi.ai/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Apple App Store, Nomi listing",
       "url": "https://apps.apple.com/us/app/id6450270929",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Nomipedia, what platforms does Nomi support",
       "url": "https://wiki.nomi.ai/What_platforms_does_Nomi_support%3F",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Nomipedia, nude or NSFW photos",
@@ -944,7 +1204,7 @@
     {
       "title": "Nomi, terms of service",
       "url": "https://nomi.ai/terms-of-service/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "DreamGen, Nomi AI review",
@@ -954,12 +1214,12 @@
     {
       "title": "Replika, home page",
       "url": "https://replika.com/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "Apple App Store, Replika listing",
-      "url": "https://apps.apple.com/us/app/replika-virtual-ai-friend/id1158555867",
-      "checked": "2026-12-09"
+      "url": "https://apps.apple.com/us/app/replika-ai-friend/id1158555867",
+      "checked": "2026-12-19"
     },
     {
       "title": "AI Companion Pick, Replika relationship modes",
@@ -969,7 +1229,7 @@
     {
       "title": "RoboRhythms, Candy AI pricing",
       "url": "https://www.roborhythms.com/candy-ai-pricing/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "RoboRhythms, is Candy AI free",
@@ -984,7 +1244,7 @@
     {
       "title": "SillyTavern documentation",
       "url": "https://docs.sillytavern.app/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     {
       "title": "RoboRhythms, SillyTavern character cards",
@@ -994,7 +1254,162 @@
     {
       "title": "RoboRhythms, Perchance AI character chat",
       "url": "https://www.roborhythms.com/perchance-ai-character-chat/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Character.AI blog, memory",
+      "url": "https://blog.character.ai/memory/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Character.AI blog, Lorebook",
+      "url": "https://blog.character.ai/lorebook/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "AI Insights News, Character AI group chats",
+      "url": "https://aiinsightsnews.net/how-to-make-a-group-chat-on-character-ai/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Janitor AI help centre, Scripts",
+      "url": "https://help.janitorai.com/en/article/what-are-scripts-a-beginner-friendly-overview-1s89w2x/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "DreamGen, Janitor AI review",
+      "url": "https://dreamgen.com/blog/articles/janitor-ai-review",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "SpicyChat docs, lorebook",
+      "url": "https://docs.spicychat.ai/product-guides/lorebook",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "AndroidExperto, CrushOn AI",
+      "url": "https://androidexperto.com/apps/crushon-ai/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "RoboRhythms, CrushOn AI age verification",
+      "url": "https://www.roborhythms.com/crushon-ai-age-verification/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Chub AI docs, API connections",
+      "url": "https://docs.chub.ai/docs/the-basics/api-connections",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Chub AI docs, chatting",
+      "url": "https://docs.chub.ai/docs/the-basics/just-chatting",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "RoboRhythms, Chub AI regional blocks",
+      "url": "https://www.roborhythms.com/chub-ai-blocking-content-canada-uk-new-zealand/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Chai web version, FAQ",
+      "url": "https://chai-ai.com/faq",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Chai web version, terms",
+      "url": "https://chai-ai.com/terms",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "PolyBuzz, membership page",
+      "url": "https://www.polybuzz.ai/membership",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "PolyBuzz, terms of use",
+      "url": "https://www.polybuzz.ai/terms-of-use",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Google Play, Talkie listing",
+      "url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "RoboRhythms, is Talkie AI free",
+      "url": "https://www.roborhythms.com/is-talkie-ai-free/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "RoboRhythms, Talkie without signing in",
+      "url": "https://www.roborhythms.com/talkie-ai-without-signing-in/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Kindroid docs, content in the mobile apps",
+      "url": "https://kindroid.ai/v2/docs/content-in-the-mobile-apps/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Kindroid docs, memory",
+      "url": "https://kindroid.ai/v2/docs/memory/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Kindroid docs, group chats",
+      "url": "https://kindroid.ai/v2/docs/groupchats/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Google Play, Kindroid listing",
+      "url": "https://play.google.com/store/apps/details?id=com.kindroid.app",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Nomipedia, adverts",
+      "url": "https://wiki.nomi.ai/Will_there_be_ads_on_the_Nomi_site%3F",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Nomipedia, message limits",
+      "url": "https://wiki.nomi.ai/Are_there_message_character_limits%3F",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Nomipedia, moving another AI to Nomi",
+      "url": "https://wiki.nomi.ai/How_do_I_move_another_AI_to_Nomi%3F",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Replika help centre, is Replika free",
+      "url": "https://help.replika.com/hc/en-us/articles/115001094511-Is-Replika-free",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Replika, terms",
+      "url": "https://replika.com/legal/terms/en",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Candy AI help centre, free users",
+      "url": "https://everai.zendesk.com/hc/en-us/articles/44221410602649-What-can-I-do-as-a-free-user",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Candy AI help centre, Premium Plus",
+      "url": "https://everai.zendesk.com/hc/en-us/articles/55659274151961-What-is-Premium-Plus",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "SillyTavern documentation, AI Horde",
+      "url": "https://docs.sillytavern.app/usage/api-connections/horde/",
+      "checked": "2026-12-19"
+    },
+    {
+      "title": "Stork, Perchance AI character chat",
+      "url": "https://www.stork.ai/en/perchance-org-ai-character-chat",
+      "checked": "2026-12-19"
     }
   ]
 }

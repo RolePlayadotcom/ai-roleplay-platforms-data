@@ -51,8 +51,8 @@
         },
         {
           "Product": "Character.AI",
-          "Recent chat it keeps in view": "Basic in-session memory on the free plan",
-          "Saved long-term memory": "Up to 15 pinned messages per chat; enhanced memory on c.ai+",
+          "Recent chat it keeps in view": "Story Memory on every plan",
+          "Saved long-term memory": "Pinned messages for everyone; c.ai+ adds twice as many pins and saved Facts",
           "What you pay for more": "c.ai+ subscription",
           "row_source_urls": []
         },
@@ -124,7 +124,7 @@
     {
       "page": "Best Character AI Alternatives: 8 Apps Compared (December 2026)",
       "published_at": "https://roleplaya.com/character-ai-alternative/",
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "table": "Character AI alternatives at a glance",
       "file": "data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv",
       "columns": [
@@ -145,7 +145,7 @@
           "Entry paid price": "Shown in the app",
           "Adult content rules": "Community guidelines reported to ban sexual content for all users",
           "Memory": "Not published",
-          "Platforms": "Web only for now; off the App Store since October and Google Play since 5 December",
+          "Platforms": "Web only for now; off the App Store since October and Google Play since 4 December",
           "Source": "CompanionHunt, RoboRhythms",
           "row_source_urls": []
         },
@@ -153,7 +153,7 @@
           "App": "Chai",
           "Best for": "Quick, short chats with lots of bots",
           "Free tier": "Partly: daily pieces, about one per message, plus ads",
-          "Entry paid price": "$13.99 a month (US App Store, reported)",
+          "Entry paid price": "Ruby, $9.99 a week or $134.99 a year (reported)",
           "Adult content rules": "November 2026 rules ban explicit romantic and sexual themes in public bots",
           "Memory": "Not published",
           "Platforms": "Android and web; iPhone app unavailable since 22 October",
@@ -231,7 +231,7 @@
     {
       "page": "Best Character AI Alternatives: 8 Apps Compared (December 2026)",
       "published_at": "https://roleplaya.com/character-ai-alternative/",
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "table": "Price comparison",
       "file": "data/comparisons/character_ai_alternative__price_comparison.csv",
       "columns": [
@@ -264,10 +264,10 @@
         {
           "App": "Chai",
           "Free option": "Partly, metered",
-          "Entry plan": "Premium $13.99 (reported)",
-          "Main or top plan": "Ultra $29.99 (reported)",
+          "Entry plan": "Ruby $9.99 a week (reported)",
+          "Main or top plan": "Diamond $19.99 a week (reported)",
           "Adverts on free": "Yes",
-          "Notes": "Premium unlimited ends 11 January 2027",
+          "Notes": "New plans have a weekly allowance, not unlimited chat",
           "row_source_urls": []
         },
         {
@@ -1266,17 +1266,31 @@
           "row_source_urls": []
         },
         {
-          "Plan": "Chai Premium",
-          "Monthly": "$13.99",
+          "Plan": "Chai Ruby (new subscribers)",
+          "Monthly": "$9.99 a week",
           "Yearly": "$134.99",
-          "What you get": "Unlimited messages (reported, US App Store)",
+          "What you get": "900 pieces a week, no adverts (reported, US Android app)",
           "row_source_urls": []
         },
         {
-          "Plan": "Chai Ultra",
+          "Plan": "Chai Diamond (new subscribers)",
+          "Monthly": "$19.99 a week",
+          "Yearly": "$254.99",
+          "What you get": "1,800 pieces a week, new features first (reported, US Android app)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Chai Premium (existing members only)",
+          "Monthly": "$13.99",
+          "Yearly": "$134.99",
+          "What you get": "Unlimited messages, unchanged for the rest of 2026 (reported price)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Chai Ultra (existing members only)",
           "Monthly": "$29.99",
           "Yearly": "Not published",
-          "What you get": "Unlimited messages (reported)",
+          "What you get": "Unlimited messages, unchanged for the rest of 2026 (reported price)",
           "row_source_urls": []
         },
         {
@@ -1555,7 +1569,7 @@
         },
         {
           "Option": "RisuAI",
-          "Best for": "A lighter client on every device",
+          "Best for": "A lighter client, with a web version for phones",
           "Free tier": "Free software",
           "Entry paid price": "None; you pay your model service",
           "Takes Chub cards": "Yes",
@@ -2135,7 +2149,7 @@
       "rows": [
         {
           "Option": "RisuAI",
-          "Best for": "A lighter client on every device",
+          "Best for": "A lighter client, with a web version for phones",
           "Setup": "Install an app or use the web version",
           "What you pay": "Free software, plus your model service",
           "Imports SillyTavern cards": "Yes",
@@ -2330,7 +2344,7 @@
         {
           "Product": "Chai",
           "Free use": "Pieces per message from a daily check-in and adverts (reported)",
-          "Cheapest paid plan": "Premium $13.99 a month (reported)",
+          "Cheapest paid plan": "Ruby $9.99 a week or $134.99 a year (reported)",
           "Adult content": "No; its models refuse sexually explicit content",
           "Memory": "Not published",
           "Apps": "Web, Android; off the App Store since 22 October 2026 (reported)",
@@ -3526,6 +3540,12 @@
         {
           "Date": "9 December 2026",
           "What happened": "xoul.ai loaded, with current terms, support pages and plan prices",
+          "Where it comes from": "Our own check",
+          "row_source_urls": []
+        },
+        {
+          "Date": "20 December 2026",
+          "What happened": "xoul.ai loaded again, so Xoul AI was not down",
           "Where it comes from": "Our own check",
           "row_source_urls": []
         }
@@ -4895,7 +4915,7 @@
         },
         {
           "Product": "Chai",
-          "Price": "Premium $13.99 a month, Ultra $29.99 (reported)",
+          "Price": "Ruby $9.99 a week, Diamond $19.99 a week (reported)",
           "Free use": "70 messages per 2.5 to 3 hours, with adverts (reported)",
           "Content rules": "18+ with a selfie or ID check; built to refuse sexually explicit content",
           "Memory": "Context lost after 20 to 40 messages (reported)",
@@ -4939,6 +4959,284 @@
           "row_source_urls": []
         }
       ]
+    },
+    {
+      "page": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "published_at": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "What OurDream costs now",
+      "file": "data/comparisons/ourdream_ai_alternative__what_ourdream_costs_now.csv",
+      "columns": [
+        "Plan",
+        "Price",
+        "Coins",
+        "What it covers"
+      ],
+      "rows": [
+        {
+          "Plan": "Free",
+          "Price": "$0, no card",
+          "Coins": "55, once",
+          "What it covers": "1 coin a message; replies blurred after five messages with a character (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Premium",
+          "Price": "$19.99 a month or $119.88 a year",
+          "Coins": "1,000 a month",
+          "What it covers": "No coin charge for chat on the standard models",
+          "row_source_urls": []
+        },
+        {
+          "Plan": "Deluxe",
+          "Price": "$59.99 a month or $359.88 a year (reported)",
+          "Coins": "5,000 a month (reported)",
+          "What it covers": "Premium chat models with no coin charge and \"3X CHAT MEMORY\" (reported)",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "published_at": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "What 1,000 dreamcoins buy",
+      "file": "data/comparisons/ourdream_ai_alternative__what_1_000_dreamcoins_buy.csv",
+      "columns": [
+        "What you do",
+        "Cost in coins",
+        "1,000 coins gets you"
+      ],
+      "rows": [
+        {
+          "What you do": "Picture inside a chat",
+          "Cost in coins": "5",
+          "1,000 coins gets you": "200 pictures",
+          "row_source_urls": []
+        },
+        {
+          "What you do": "Reply from one of the better chat models on Premium",
+          "Cost in coins": "1",
+          "1,000 coins gets you": "1,000 replies",
+          "row_source_urls": []
+        },
+        {
+          "What you do": "Voice call",
+          "Cost in coins": "50 a minute",
+          "1,000 coins gets you": "20 minutes",
+          "row_source_urls": []
+        },
+        {
+          "What you do": "Standard video",
+          "Cost in coins": "100 for 5 seconds",
+          "1,000 coins gets you": "50 seconds",
+          "row_source_urls": []
+        },
+        {
+          "What you do": "Premium voice narration",
+          "Cost in coins": "5 a paragraph",
+          "1,000 coins gets you": "200 paragraphs",
+          "row_source_urls": []
+        },
+        {
+          "What you do": "Community picture pack for one character",
+          "Cost in coins": "250 to 1,000",
+          "1,000 coins gets you": "1 to 4 packs",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "published_at": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "Seven alternatives side by side",
+      "file": "data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv",
+      "columns": [
+        "Product",
+        "Free use",
+        "Cheapest paid plan",
+        "Explicit pictures"
+      ],
+      "rows": [
+        {
+          "Product": "OurDream AI",
+          "Free use": "55 coins, five messages a character (reported)",
+          "Cheapest paid plan": "$19.99 a month or $119.88 a year",
+          "Explicit pictures": "Yes, paid with coins",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Candy AI",
+          "Free use": "About 5 messages in total (reported)",
+          "Cheapest paid plan": "$13.99 a month, first month $9.99, or $47.88 a year (reported)",
+          "Explicit pictures": "Yes, paid with tokens (reported)",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SpicyChat",
+          "Free use": "2,000 messages a day with adverts (reported)",
+          "Cheapest paid plan": "$5.95 a month or $60 a year",
+          "Explicit pictures": "Yes, on its two higher plans",
+          "row_source_urls": []
+        },
+        {
+          "Product": "CrushOn AI",
+          "Free use": "Unlimited on basic models, with adverts (reported)",
+          "Cheapest paid plan": "$5.99 a month, up to 47% off yearly (reported)",
+          "Explicit pictures": "Not confirmed",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Free use": "Unlimited on standard models",
+          "Cheapest paid plan": "$12.99 a month or $99 a year (App Store)",
+          "Explicit pictures": "No picture generator",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Kindroid",
+          "Free use": "One-time preview of 50 messages",
+          "Cheapest paid plan": "$15.99 a month or $159.99 a year (App Store)",
+          "Explicit pictures": "Its policy does not say",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Nomi",
+          "Free use": "Free to start, limits not published",
+          "Cheapest paid plan": "$9.99 a month or $59.99 a year (App Store)",
+          "Explicit pictures": "No nude photos",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Free use": "50 messages a day, no adverts",
+          "Cheapest paid plan": "$11.99 a month or $89.99 a year; $2.49 for 24 hours",
+          "Explicit pictures": "No, images never contain nudity",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "published_at": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "Memory, voice and where each one runs",
+      "file": "data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv",
+      "columns": [
+        "Product",
+        "Memory",
+        "Voice",
+        "Where it runs"
+      ],
+      "rows": [
+        {
+          "Product": "OurDream AI",
+          "Memory": "Size not published",
+          "Voice": "Calls at 50 coins a minute",
+          "Where it runs": "Browser only",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Candy AI",
+          "Memory": "Stories reset after 48 to 72 hours (reported)",
+          "Voice": "Messages, with calls in beta (reported)",
+          "Where it runs": "Browser only",
+          "row_source_urls": []
+        },
+        {
+          "Product": "SpicyChat",
+          "Memory": "4K tokens free, up to 32K on the top plan",
+          "Voice": "Text to speech on the top plan",
+          "Where it runs": "Browser and an Android download",
+          "row_source_urls": []
+        },
+        {
+          "Product": "CrushOn AI",
+          "Memory": "8K free, 16K paid (reported)",
+          "Voice": "Not published",
+          "Where it runs": "Browser",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Janitor AI",
+          "Memory": "About 9K tokens free, five times that on its paid plan",
+          "Voice": "Not published",
+          "Where it runs": "Browser, App Store, Google Play",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Kindroid",
+          "Memory": "Backstory, key memories and long-term recall",
+          "Voice": "Voice messages, voice calls and video calls",
+          "Where it runs": "Browser, App Store, Google Play",
+          "row_source_urls": []
+        },
+        {
+          "Product": "Nomi",
+          "Memory": "Short, medium and long-term",
+          "Voice": "Voice messages and hands-free calls",
+          "Where it runs": "Browser, App Store, Google Play",
+          "row_source_urls": []
+        },
+        {
+          "Product": "RolePlaya",
+          "Memory": "40 recent messages free, the whole conversation on Total Playa, up to 150 saved memories per character",
+          "Voice": "Voice calls, and 64 character voices on Total Playa",
+          "Where it runs": "Browser and an Android download",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "published_at": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "Match the reason to the replacement",
+      "file": "data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv",
+      "columns": [
+        "If this is why you are leaving",
+        "Try first",
+        "Because"
+      ],
+      "rows": [
+        {
+          "If this is why you are leaving": "The free messages ran out",
+          "Try first": "Janitor AI, then RolePlaya",
+          "Because": "No daily limit on standard models, or 50 a day with no adverts",
+          "row_source_urls": []
+        },
+        {
+          "If this is why you are leaving": "Coins go too fast on calls",
+          "Try first": "Kindroid",
+          "Because": "Voice and video calls are part of the product",
+          "row_source_urls": []
+        },
+        {
+          "If this is why you are leaving": "It costs too much each month",
+          "Try first": "SpicyChat or Candy AI's yearly plan",
+          "Because": "$5.95 a month, or a reported $47.88 a year",
+          "row_source_urls": []
+        },
+        {
+          "If this is why you are leaving": "The story forgets things",
+          "Try first": "RolePlaya, Kindroid or Nomi",
+          "Because": "All three describe memory that lasts beyond the recent messages",
+          "row_source_urls": []
+        },
+        {
+          "If this is why you are leaving": "You want an app from the store",
+          "Try first": "Janitor AI, Kindroid or Nomi",
+          "Because": "Listed on both the App Store and Google Play",
+          "row_source_urls": []
+        },
+        {
+          "If this is why you are leaving": "You mainly want explicit pictures",
+          "Try first": "Candy AI or SpicyChat, or stay",
+          "Because": "Those are the two others here where we could confirm it",
+          "row_source_urls": []
+        }
+      ]
     }
   ],
   "pages": [
@@ -4951,7 +5249,7 @@
     {
       "title": "Best Character AI Alternatives: 8 Apps Compared (December 2026)",
       "url": "https://roleplaya.com/character-ai-alternative/",
-      "checked": "2026-12-09",
+      "checked": "2026-12-19",
       "sources": [
         {
           "title": "Character.AI, An update on Character.ai",
@@ -5497,6 +5795,11 @@
           "checked": "2026-12-09"
         },
         {
+          "title": "Google Play, Talkie: Creative AI Community listing",
+          "url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
+          "checked": "2026-12-15"
+        },
+        {
           "title": "Apple App Store, Character AI listing",
           "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818",
           "checked": "2026-12-09"
@@ -5607,6 +5910,16 @@
           "title": "Chai, Safety Center",
           "url": "https://www.chai-research.com/safety",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Chai, letter to users on Premium and Ultra (24 November 2026)",
+          "url": "https://www.chai-ai.com/nov_2026_announcement",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "CompanionHunt, Chai AI prices and timeline",
+          "url": "https://companionhunt.com/apps/chai-ai/",
+          "checked": "2026-12-19"
         },
         {
           "title": "RoboRhythms, Chai subscription paywall",
@@ -5830,7 +6143,7 @@
         {
           "title": "Chub AI, subscription page",
           "url": "https://chub.ai/subscription",
-          "checked": "2026-12-09"
+          "checked": "2026-12-15"
         },
         {
           "title": "WeavAI, Chub AI 2026 review",
@@ -6880,6 +7193,16 @@
           "checked": "2026-12-09"
         },
         {
+          "title": "WallBreaker, Saucepan AI vs Janitor AI (published 16 December 2026)",
+          "url": "https://wallbreakerai.com/blog/saucepan-ai-vs-janitor-ai",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Janitor AI help centre, what the free tier includes",
+          "url": "https://help.janitorai.com/en/article/faq-subscription-janitorai-1o8ccf2/",
+          "checked": "2026-12-19"
+        },
+        {
           "title": "Google Play, Janitor: Interactive Stories listing",
           "url": "https://play.google.com/store/apps/details?id=com.janitor.ai&hl=en_US&gl=US",
           "checked": "2026-12-09"
@@ -7454,6 +7777,21 @@
           "checked": "2026-12-12"
         },
         {
+          "title": "Cycle AI, plans and owner",
+          "url": "https://www.cycleai.ai/pricing",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Google Play, Bala Chat listing, last update",
+          "url": "https://play.google.com/store/apps/details?id=com.balchat.android&hl=en_US&gl=US",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "AppleCensorship, storefront record for BALA AI",
+          "url": "https://applecensorship.com/app-store-monitor/app/6470903137",
+          "checked": "2026-12-19"
+        },
+        {
           "title": "MWM, BALA AI app record and review summary",
           "url": "https://mwm.ai/apps/bala-ai-chat-with-soulful-ai/6470903137",
           "checked": "2026-12-12"
@@ -7777,6 +8115,58 @@
         {
           "title": "Apple App Store, Nomi listing",
           "url": "https://apps.apple.com/us/app/nomi-ai-companion-with-a-soul/id6450270929",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "title": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "url": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "title": "OurDream help centre, monthly and annual subscriptions",
+          "url": "https://help.ourdream.ai/en/articles/8757441",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "OurDream help centre, what costs coins",
+          "url": "https://help.ourdream.ai/en/articles/10808513",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "OurDream help centre, pictures and videos without a subscription",
+          "url": "https://help.ourdream.ai/en/articles/8788033",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "OurDream help centre, what happens when a subscription expires",
+          "url": "https://help.ourdream.ai/en/articles/8832193",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "OurDream help centre, how to request a refund",
+          "url": "https://help.ourdream.ai/en/articles/8717377",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "OurDream, refund policy",
+          "url": "https://ourdream.ai/terms/refund-policy",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "OurDream, privacy at a glance",
+          "url": "https://safety.ourdream.ai/your-account/privacy-summary",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "RoboRhythms, OurDream AI review",
+          "url": "https://www.roborhythms.com/ourdream-ai-review/",
+          "checked": "2026-12-14"
+        },
+        {
+          "title": "Crushella, OurDream AI review",
+          "url": "https://crushella.com/blog/ourdream-ai-review",
           "checked": "2026-12-14"
         }
       ]

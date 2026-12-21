@@ -1,6 +1,6 @@
 # RolePlaya: prices, content rules, platforms and memory
 
-Published facts about RolePlaya, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about RolePlaya, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
@@ -46,7 +46,7 @@ Written by the RolePlaya team about its own product, from its public [pricing](h
 | What it is | An AI roleplay site for adults (18 and over), built for long, story-driven roleplay with characters that remember you |
 | Address | [roleplaya.com](https://roleplaya.com/), runs in any browser and installs to the home screen; not on the App Store or Google Play |
 | Open since | July 2025 |
-| Members | More than 55,000 registered accounts and more than 10,000 public characters as of December 2026 |
+| Members | More than 60,000 registered accounts and more than 10,000 public characters as of December 2026 |
 | Who runs it | Built and run by its founder, known as Captain. Independent, funded by its members, not owned by a larger company. Contact: info@roleplaya.com |
 | Free plan | 50 messages a day, no card needed, no time limit, no adverts |
 | Paid plans | Bit of a Playa $11.99 a month or $89.99 a year; Total Playa $21.99 a month or $189.99 a year |
@@ -131,10 +131,13 @@ RolePlaya (roleplaya.com) and RolePlai (a mobile app) are different products fro
 - [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
 - [Backyard AI and seven alternatives side by side](../data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv), from [Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)](https://roleplaya.com/blog/backyard-ai-alternative/)
 - [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
+- [Seven alternatives side by side](../data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Memory, voice and where each one runs](../data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Match the reason to the replacement](../data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources
 
-- [RolePlaya pricing page](https://roleplaya.com/pricing/), checked 9 December 2026
-- [RolePlaya comparison facts page](https://roleplaya.com/blog/ai-roleplay-sites-facts/), checked 9 December 2026
+- [RolePlaya pricing page](https://roleplaya.com/pricing/), checked 19 December 2026
+- [RolePlaya comparison facts page](https://roleplaya.com/blog/ai-roleplay-sites-facts/), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

@@ -1,13 +1,13 @@
 # SillyTavern: prices, content rules, platforms and memory
 
-Published facts about SillyTavern, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about SillyTavern, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
 | Fact | SillyTavern |
 |---|---|
 | Free tier | Free, open-source software |
-| Cheapest paid plan | None; you pay for the model service or your own hardware |
+| Cheapest paid plan | None; most people pay a model service or use their own hardware, and the volunteer-run AI Horde is free with no key |
 | Top plan | None |
 | Annual option | Not applicable |
 
@@ -69,7 +69,8 @@ Published facts about SillyTavern, last checked 9 December 2026. Part of the [AI
 
 ## Sources
 
-- [SillyTavern documentation](https://docs.sillytavern.app/), checked 9 December 2026
+- [SillyTavern documentation](https://docs.sillytavern.app/), checked 19 December 2026
 - [RoboRhythms, SillyTavern character cards](https://www.roborhythms.com/sillytavern-character-cards/), checked 9 December 2026
+- [SillyTavern documentation, AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

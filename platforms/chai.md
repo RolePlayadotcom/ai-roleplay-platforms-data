@@ -1,15 +1,15 @@
 # Chai: prices, content rules, platforms and memory
 
-Published facts about Chai, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Chai, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
 | Fact | Chai |
 |---|---|
 | Free tier | 20 pieces every 8 hours or 70 a day from a check-in, depending on the account, plus rewarded adverts; paywalled for free users in 22 countries (reported) |
-| Cheapest paid plan | Premium $13.99 a month (US App Store, reported) |
-| Top plan | Ultra $29.99 a month (reported) |
-| Annual option | Premium $134.99 a year (reported) |
+| Cheapest paid plan | Ruby $9.99 a week, 900 pieces a week (reported) |
+| Top plan | Diamond $19.99 a week, 1,800 pieces a week (reported) |
+| Annual option | Ruby $134.99 or Diamond $254.99 a year (reported) |
 
 ## Content rules and age checks
 
@@ -34,7 +34,7 @@ Published facts about Chai, last checked 9 December 2026. Part of the [AI rolepl
 |---|---|
 | Context and memory | Not published; extra memory can cost pieces (reported) |
 | Group chats | Not published |
-| Voice | Not published |
+| Voice | Paid voice package on its web version |
 | Character card import | Not published |
 
 ## Comparison tables that include Chai
@@ -48,8 +48,10 @@ Published facts about Chai, last checked 9 December 2026. Part of the [AI rolepl
 
 ## Sources
 
-- [Chai, safety page](https://www.chai-research.com/safety), checked 9 December 2026
+- [Chai, safety page](https://www.chai-research.com/safety), checked 19 December 2026
 - [RoboRhythms, Chai subscription paywall](https://www.roborhythms.com/chai-ai-subscription-paywall-2026/), checked 9 December 2026
 - [RoboRhythms, what happened to Chai](https://www.roborhythms.com/what-happened-to-chai/), checked 9 December 2026
+- [Chai web version, FAQ](https://chai-ai.com/faq), checked 19 December 2026
+- [Chai web version, terms](https://chai-ai.com/terms), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

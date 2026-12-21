@@ -1,6 +1,6 @@
 # CrushOn AI: prices, content rules, platforms and memory
 
-Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about CrushOn AI, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
@@ -17,7 +17,7 @@ Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI 
 |---|---|
 | Adult text allowed | Yes (reported) |
 | Explicit images | Not confirmed |
-| Age check, method and regions | Self-declared at sign-up; a selfie, ID or card check before adult content in some countries (reported) |
+| Age check, method and regions | Where a check applies: a free selfie or ID check, or an optional $0.99 card payment; ID is required in West Virginia (reported) |
 
 ## Where it runs
 
@@ -33,9 +33,9 @@ Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI 
 | Fact | CrushOn AI |
 |---|---|
 | Context and memory | 8K free, 16K paid (reported) |
-| Group chats | Not published |
-| Voice | Not published |
-| Character card import | Not published |
+| Group chats | Yes, 3 to 4 characters on paid plans (reported) |
+| Voice | Character voices (reported) |
+| Character card import | PNG and JSON cards (reported) |
 
 ## Comparison tables that include CrushOn AI
 
@@ -50,11 +50,15 @@ Published facts about CrushOn AI, last checked 9 December 2026. Part of the [AI 
 - [Prices side by side](../data/comparisons/moescape_alternative__prices_side_by_side.csv), from [Moescape Alternatives: 7 Options Compared, and Where Yodayo Fits (2026)](https://roleplaya.com/blog/moescape-alternative/)
 - [Prices and limits side by side](../data/comparisons/saucepan_ai_alternative__prices_and_limits_side_by_side.csv), from [Saucepan AI Alternatives: 7 Sites Compared, Plus Saucepan vs Janitor AI](https://roleplaya.com/blog/saucepan-ai-alternative/)
 - [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
+- [Seven alternatives side by side](../data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Memory, voice and where each one runs](../data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources
 
-- [RoboRhythms, CrushOn AI free tier change](https://www.roborhythms.com/crushon-ai-free-tier-change-2026/), checked 9 December 2026
-- [DreamGen, CrushOn AI review](https://dreamgen.com/blog/articles/crushon-ai-review), checked 9 December 2026
-- [StartupHub, CrushOn AI review 2026](https://www.startuphub.ai/news/crushon-ai-review-2026), checked 9 December 2026
+- [RoboRhythms, CrushOn AI free tier change](https://www.roborhythms.com/crushon-ai-free-tier-change-2026/), checked 19 December 2026
+- [DreamGen, CrushOn AI review](https://dreamgen.com/blog/articles/crushon-ai-review), checked 19 December 2026
+- [StartupHub, CrushOn AI review 2026](https://www.startuphub.ai/ai-news/reviews/2026/crushon-ai-review-2026), checked 19 December 2026
+- [AndroidExperto, CrushOn AI](https://androidexperto.com/apps/crushon-ai/), checked 19 December 2026
+- [RoboRhythms, CrushOn AI age verification](https://www.roborhythms.com/crushon-ai-age-verification/), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

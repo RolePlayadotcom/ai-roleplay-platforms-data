@@ -1,12 +1,12 @@
 # Perchance: prices, content rules, platforms and memory
 
-Published facts about Perchance, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Perchance, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
 | Fact | Perchance |
 |---|---|
-| Free tier | Free with no account; unlimited messages and images (reported) |
+| Free tier | Free with no account; unlimited messages and images, with adverts for logged-out users (reported) |
 | Cheapest paid plan | None |
 | Top plan | None |
 | Annual option | Not applicable |
@@ -15,7 +15,7 @@ Published facts about Perchance, last checked 9 December 2026. Part of the [AI r
 
 | Fact | Perchance |
 |---|---|
-| Adult text allowed | Not published; shared characters pass a moderation check |
+| Adult text allowed | The site warns that its model may write adult content if prompted (reported); shared characters pass a moderation check |
 | Explicit images | Not published |
 | Age check, method and regions | Not published |
 
@@ -34,7 +34,7 @@ Published facts about Perchance, last checked 9 December 2026. Part of the [AI r
 |---|---|
 | Context and memory | Long-term memory off by default and kept to one thread; about 6,000 tokens in total (reported) |
 | Group chats | Yes, by adding more characters to a chat |
-| Voice | Not published |
+| Voice | Text to speech through custom character code (reported) |
 | Character card import | Tavern PNG cards (reported) |
 
 ## Comparison tables that include Perchance
@@ -56,6 +56,7 @@ Published facts about Perchance, last checked 9 December 2026. Part of the [AI r
 
 ## Sources
 
-- [RoboRhythms, Perchance AI character chat](https://www.roborhythms.com/perchance-ai-character-chat/), checked 9 December 2026
+- [RoboRhythms, Perchance AI character chat](https://www.roborhythms.com/perchance-ai-character-chat/), checked 19 December 2026
+- [Stork, Perchance AI character chat](https://www.stork.ai/en/perchance-org-ai-character-chat), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

@@ -1,15 +1,15 @@
 # Talkie: prices, content rules, platforms and memory
 
-Published facts about Talkie, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Talkie, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
 | Fact | Talkie |
 |---|---|
-| Free tier | Not published |
+| Free tier | Yes, with adverts; 50 messages a day (reported) |
 | Cheapest paid plan | $9.99 a month (old iOS listing, reported) |
 | Top plan | Talkie+ Pro $24.99 a month (old iOS listing, reported) |
-| Annual option | Not published |
+| Annual option | $95.99 a year (reported) |
 
 ## Content rules and age checks
 
@@ -23,7 +23,7 @@ Published facts about Talkie, last checked 9 December 2026. Part of the [AI role
 
 | Fact | Talkie |
 |---|---|
-| Web | Yes (reported) |
+| Web | Yes, but blocked in the UK and Australia since 26 November 2026 (reported) |
 | iOS App Store | Removed worldwide in November 2026 |
 | Google Play | Listed as "Talkie: Creative AI Community", rated Teen |
 | Other install | None |
@@ -32,9 +32,9 @@ Published facts about Talkie, last checked 9 December 2026. Part of the [AI role
 
 | Fact | Talkie |
 |---|---|
-| Context and memory | Not published |
+| Context and memory | About 10,000 tokens on the free plan (reported) |
 | Group chats | Not published |
-| Voice | Voice chat (reported) |
+| Voice | Voice calls (reported) |
 | Character card import | Not published |
 
 ## Comparison tables that include Talkie
@@ -47,7 +47,10 @@ Published facts about Talkie, last checked 9 December 2026. Part of the [AI role
 ## Sources
 
 - [Tech Times, Apple removes Talkie from the App Store](https://www.techtimes.com/articles/331557/20261126/apple-removes-chinese-ai-app-talkie-app-store-over-child-safety-concerns.htm), checked 9 December 2026
-- [RoboRhythms, does Talkie allow NSFW](https://www.roborhythms.com/does-talkie-allow-nsfw/), checked 9 December 2026
+- [RoboRhythms, does Talkie allow NSFW](https://www.roborhythms.com/does-talkie-allow-nsfw/), checked 19 December 2026
 - [Google Play, SUBSUP developer page (Talkie)](https://play.google.com/store/apps/developer?id=SUBSUP), checked 9 December 2026
+- [Google Play, Talkie listing](https://play.google.com/store/apps/details?id=com.weaver.app.prod), checked 19 December 2026
+- [RoboRhythms, is Talkie AI free](https://www.roborhythms.com/is-talkie-ai-free/), checked 19 December 2026
+- [RoboRhythms, Talkie without signing in](https://www.roborhythms.com/talkie-ai-without-signing-in/), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

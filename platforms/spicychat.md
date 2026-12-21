@@ -1,6 +1,6 @@
 # SpicyChat: prices, content rules, platforms and memory
 
-Published facts about SpicyChat, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about SpicyChat, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
@@ -79,17 +79,21 @@ Published facts about SpicyChat, last checked 9 December 2026. Part of the [AI r
 - [Bala AI and six other options side by side](../data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/)
 - [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
 - [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
+- [Seven alternatives side by side](../data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Memory, voice and where each one runs](../data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Match the reason to the replacement](../data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources
 
-- [SpicyChat docs, September 2026 pricing update FAQ](https://docs.spicychat.ai/september-2026-pricing-update-faq.md), checked 9 December 2026
-- [SpicyChat docs, age verification](https://docs.spicychat.ai/advanced/age-verification.md), checked 9 December 2026
-- [SpicyChat docs, mobile apps](https://docs.spicychat.ai/advanced/mobile-apps.md), checked 9 December 2026
-- [SpicyChat docs, group chat](https://docs.spicychat.ai/product-guides/group-chat.md), checked 9 December 2026
-- [SpicyChat docs, importing characters](https://docs.spicychat.ai/advanced/importing-characters.md), checked 9 December 2026
-- [SpicyChat docs, premium features](https://docs.spicychat.ai/product-guides/premium-features.md), checked 9 December 2026
-- [SpicyChat docs, conversation images](https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md), checked 9 December 2026
-- [SpicyChat docs, tokens and context](https://docs.spicychat.ai/advanced/tokens-and-context.md), checked 9 December 2026
-- [RoboRhythms, SpicyChat free user limits](https://www.roborhythms.com/spicychat-free-user-limits/), checked 9 December 2026
+- [SpicyChat docs, September 2026 pricing update FAQ](https://docs.spicychat.ai/september-2026-pricing-update-faq.md), checked 19 December 2026
+- [SpicyChat docs, age verification](https://docs.spicychat.ai/advanced/age-verification.md), checked 19 December 2026
+- [SpicyChat docs, mobile apps](https://docs.spicychat.ai/advanced/mobile-apps.md), checked 19 December 2026
+- [SpicyChat docs, group chat](https://docs.spicychat.ai/product-guides/group-chat.md), checked 19 December 2026
+- [SpicyChat docs, importing characters](https://docs.spicychat.ai/advanced/importing-characters.md), checked 19 December 2026
+- [SpicyChat docs, premium features](https://docs.spicychat.ai/product-guides/premium-features.md), checked 19 December 2026
+- [SpicyChat docs, conversation images](https://docs.spicychat.ai/product-guides/premium-features/conversation-images.md), checked 19 December 2026
+- [SpicyChat docs, tokens and context](https://docs.spicychat.ai/advanced/tokens-and-context.md), checked 19 December 2026
+- [RoboRhythms, SpicyChat free user limits](https://www.roborhythms.com/spicychat-free-user-limits/), checked 19 December 2026
+- [SpicyChat docs, lorebook](https://docs.spicychat.ai/product-guides/lorebook), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

@@ -1,12 +1,12 @@
 # Replika: prices, content rules, platforms and memory
 
-Published facts about Replika, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Replika, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
 | Fact | Replika |
 |---|---|
-| Free tier | To start only: around 100 messages (its own site) |
+| Free tier | Yes; its help centre says chatting is free, while newer accounts are reported to hit a limit of unpublished size |
 | Cheapest paid plan | $7.99 a month (App Store, plan name not shown) |
 | Top plan | $14.99 a month; a $89.99 Platinum purchase is also listed (App Store) |
 | Annual option | $49.99 and $69.99 a year (App Store) |
@@ -15,9 +15,9 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 
 | Fact | Replika |
 |---|---|
-| Adult text allowed | Explicit rules not published |
+| Adult text allowed | No published rule on adult roleplay text; its terms ban uploading pornographic content |
 | Explicit images | Not published |
-| Age check, method and regions | Rated 18+ on the US App Store; method not published |
+| Age check, method and regions | Rated 18+ on the US App Store and Teen on Google Play; asks for a birthday, method of checking not published |
 
 ## Where it runs
 
@@ -26,14 +26,14 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 | Web | Legacy web app |
 | iOS App Store | Listed, rated 18+ |
 | Google Play | Listed |
-| Other install | None |
+| Other install | Meta Quest VR app (beta) |
 
 ## Memory and features
 
 | Fact | Replika |
 |---|---|
 | Context and memory | Remembers people, routines and goals (its own description) |
-| Group chats | Not published |
+| Group chats | None published; one Replika per account |
 | Voice | Voice and video calls (its own site) |
 | Character card import | Not published |
 
@@ -54,8 +54,10 @@ Published facts about Replika, last checked 9 December 2026. Part of the [AI rol
 
 ## Sources
 
-- [Replika, home page](https://replika.com/), checked 9 December 2026
-- [Apple App Store, Replika listing](https://apps.apple.com/us/app/replika-virtual-ai-friend/id1158555867), checked 9 December 2026
+- [Replika, home page](https://replika.com/), checked 19 December 2026
+- [Apple App Store, Replika listing](https://apps.apple.com/us/app/replika-ai-friend/id1158555867), checked 19 December 2026
 - [AI Companion Pick, Replika relationship modes](https://aicompanionpick.com/replika-relationship-mode-features-explained), checked 9 December 2026
+- [Replika help centre, is Replika free](https://help.replika.com/hc/en-us/articles/115001094511-Is-Replika-free), checked 19 December 2026
+- [Replika, terms](https://replika.com/legal/terms/en), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

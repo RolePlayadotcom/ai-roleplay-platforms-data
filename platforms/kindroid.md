@@ -1,6 +1,6 @@
 # Kindroid: prices, content rules, platforms and memory
 
-Published facts about Kindroid, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Kindroid, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
@@ -15,9 +15,9 @@ Published facts about Kindroid, last checked 9 December 2026. Part of the [AI ro
 
 | Fact | Kindroid |
 |---|---|
-| Adult text allowed | Yes, between adults, with three named red lines |
-| Explicit images | Policy does not say; media is scanned |
-| Age check, method and regions | Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID; worldwide |
+| Adult text allowed | Yes, between adults, with three named red lines; hidden by default on accounts made in the mobile apps and turned on from the website |
+| Explicit images | Never in the mobile apps; nude images made on the website open only there, and all media is scanned |
+| Age check, method and regions | Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID |
 
 ## Where it runs
 
@@ -26,14 +26,14 @@ Published facts about Kindroid, last checked 9 December 2026. Part of the [AI ro
 | Web | Yes |
 | iOS App Store | Listed, rated 18+ |
 | Google Play | Listed |
-| Other install | None |
+| Other install | Desktop app for Windows, Mac and Linux |
 
 ## Memory and features
 
 | Fact | Kindroid |
 |---|---|
-| Context and memory | Backstory, key memories and long-term recall; Cascaded Memory for subscribers |
-| Group chats | Yes, plus Rooms |
+| Context and memory | Backstory, key memories and long-term recall; a journal of up to 500 keyword entries; Cascaded Memory for subscribers |
+| Group chats | Yes, up to 10 Kindroids in a group, plus Rooms |
 | Voice | Voice messages, voice calls and video calls |
 | Character card import | Not published |
 
@@ -66,14 +66,21 @@ Published facts about Kindroid, last checked 9 December 2026. Part of the [AI ro
 - [Saylo and six alternatives side by side](../data/comparisons/saylo_alternative__saylo_and_six_alternatives_side_by_side.csv), from [Saylo Alternatives: 6 Apps Like Saylo Compared (2026)](https://roleplaya.com/blog/saylo-alternative/)
 - [Bala AI and six other options side by side](../data/comparisons/bala_ai_alternative__bala_ai_and_six_other_options_side_by_side.csv), from [Bala AI Alternatives: 6 Options Now the App Has Left Both Stores (2026)](https://roleplaya.com/blog/bala-ai-alternative/)
 - [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
+- [Seven alternatives side by side](../data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Memory, voice and where each one runs](../data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Match the reason to the replacement](../data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources
 
-- [Kindroid, home page](https://kindroid.ai/), checked 9 December 2026
-- [Kindroid docs, subscriptions](https://kindroid.ai/v2/docs/subscriptions/), checked 9 December 2026
-- [Kindroid docs, age verification](https://kindroid.ai/v2/docs/age-verification/), checked 9 December 2026
-- [Kindroid docs, moderation guidelines](https://kindroid.ai/v2/docs/moderation-guidelines/), checked 9 December 2026
-- [Apple App Store, Kindroid listing](https://apps.apple.com/us/app/kindroid/id6451038161), checked 9 December 2026
+- [Kindroid, home page](https://kindroid.ai/), checked 19 December 2026
+- [Kindroid docs, subscriptions](https://kindroid.ai/v2/docs/subscriptions/), checked 19 December 2026
+- [Kindroid docs, age verification](https://kindroid.ai/v2/docs/age-verification/), checked 19 December 2026
+- [Kindroid docs, moderation guidelines](https://kindroid.ai/v2/docs/moderation-guidelines/), checked 19 December 2026
+- [Apple App Store, Kindroid listing](https://apps.apple.com/us/app/kindroid/id6451038161), checked 19 December 2026
 - [WeavAI, Kindroid 2026 review](https://weavai.app/blog/en/2026/10/29/kindroid-2026-review-memory-price-free-tier-changes/), checked 9 December 2026
+- [Kindroid docs, content in the mobile apps](https://kindroid.ai/v2/docs/content-in-the-mobile-apps/), checked 19 December 2026
+- [Kindroid docs, memory](https://kindroid.ai/v2/docs/memory/), checked 19 December 2026
+- [Kindroid docs, group chats](https://kindroid.ai/v2/docs/groupchats/), checked 19 December 2026
+- [Google Play, Kindroid listing](https://play.google.com/store/apps/details?id=com.kindroid.app), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

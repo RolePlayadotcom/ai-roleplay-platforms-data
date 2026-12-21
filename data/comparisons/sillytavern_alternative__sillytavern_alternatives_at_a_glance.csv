@@ -1,5 +1,5 @@
 Option,Best for,Setup,What you pay,Imports SillyTavern cards,row_source_urls,page_sources_note,checked,published_at
-RisuAI,A lighter client on every device,Install an app or use the web version,"Free software, plus your model service",Yes,,see data/sources.csv for this page,2026-12-12,https://roleplaya.com/blog/sillytavern-alternative/
+RisuAI,"A lighter client, with a web version for phones",Install an app or use the web version,"Free software, plus your model service",Yes,,see data/sources.csv for this page,2026-12-12,https://roleplaya.com/blog/sillytavern-alternative/
 Agnaistic,Group scenes in the browser,Use the hosted site or self-host,"Free to start, plus your model service",Yes,,see data/sources.csv for this page,2026-12-12,https://roleplaya.com/blog/sillytavern-alternative/
 KoboldCpp,Running a model on your own computer,"One download, then a model file",Free; your own hardware,Through a front end,,see data/sources.csv for this page,2026-12-12,https://roleplaya.com/blog/sillytavern-alternative/
 Chub AI,"The biggest card library, hosted",Sign up,"Free tier; Mars $20 a month (Chub, 9 Dec)",Yes,,see data/sources.csv for this page,2026-12-12,https://roleplaya.com/blog/sillytavern-alternative/

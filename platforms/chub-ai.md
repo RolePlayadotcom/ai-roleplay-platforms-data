@@ -1,23 +1,23 @@
 # Chub AI: prices, content rules, platforms and memory
 
-Published facts about Chub AI, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Chub AI, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
 | Fact | Chub AI |
 |---|---|
-| Free tier | 20 messages a day on a lighter model (reported) |
-| Cheapest paid plan | Mercury $5 a month was the reported entry plan until 28 June 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026 |
-| Top plan | Mars $20 a month (reported) |
-| Annual option | Not published |
+| Free tier | One-time trial credit worth a few dozen messages, then nothing free unless you bring your own API key |
+| Cheapest paid plan | Mars $20 a month, the only plan on its subscription page |
+| Top plan | Mars $20 a month |
+| Annual option | Yearly billing at 16% off, total not confirmed |
 
 ## Content rules and age checks
 
 | Fact | Chub AI |
 |---|---|
-| Adult text allowed | Mostly 18+ content (reported) |
+| Adult text allowed | Yes; it calls itself uncensored and its terms are 18+ only |
 | Explicit images | Partly; the Mars plan lists multimedia generation (reported) |
-| Age check, method and regions | Not published |
+| Age check, method and regions | A Persona check exists on its site; where it applies is not published. Some content is restricted in Canada, the UK and New Zealand (reported) |
 
 ## Where it runs
 
@@ -33,7 +33,7 @@ Published facts about Chub AI, last checked 9 December 2026. Part of the [AI rol
 | Fact | Chub AI |
 |---|---|
 | Context and memory | Up to 60K on its top model; lorebooks |
-| Group chats | Yes (reported) |
+| Group chats | Yes; limit not published |
 | Voice | Text to speech on Mars (reported) |
 | Character card import | It is a card marketplace: upload, share and fork cards |
 
@@ -58,6 +58,9 @@ Published facts about Chub AI, last checked 9 December 2026. Part of the [AI rol
 
 ## Sources
 
-- [WeavAI, Chub AI 2026 review](https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/), checked 9 December 2026
+- [WeavAI, Chub AI 2026 review](https://weavai.app/blog/en/2026/11/05/chub-ai-2026-review-pricing-credits-guide/), checked 19 December 2026
+- [Chub AI docs, API connections](https://docs.chub.ai/docs/the-basics/api-connections), checked 19 December 2026
+- [Chub AI docs, chatting](https://docs.chub.ai/docs/the-basics/just-chatting), checked 19 December 2026
+- [RoboRhythms, Chub AI regional blocks](https://www.roborhythms.com/chub-ai-blocking-content-canada-uk-new-zealand/), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

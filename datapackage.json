@@ -3,8 +3,8 @@
   "title": "AI roleplay platforms: comparison data",
   "description": "Dated, sourced facts about 15 AI roleplay and character chat products: prices, free tiers, content rules, age checks, platforms, memory, group chats, voice and character card import.",
   "homepage": "https://github.com/RolePlayadotcom/ai-roleplay-platforms-data",
-  "version": "2026-12-09",
-  "created": "2026-12-09",
+  "version": "2026-12-19",
+  "created": "2026-12-19",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -54,14 +54,14 @@
       "path": "data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Character AI alternatives at a glance (Best Character AI Alternatives: 8 Apps Compared (December 2026)), checked 2026-12-09."
+      "description": "Character AI alternatives at a glance (Best Character AI Alternatives: 8 Apps Compared (December 2026)), checked 2026-12-19."
     },
     {
       "name": "character-ai-alternative-price-comparison",
       "path": "data/comparisons/character_ai_alternative__price_comparison.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Price comparison (Best Character AI Alternatives: 8 Apps Compared (December 2026)), checked 2026-12-09."
+      "description": "Price comparison (Best Character AI Alternatives: 8 Apps Compared (December 2026)), checked 2026-12-19."
     },
     {
       "name": "janitor-ai-alternative-the-8-janitor-ai-alternatives-at-a-glance",
@@ -468,6 +468,41 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Hi AI and seven alternatives side by side (Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)), checked 2026-12-14."
+    },
+    {
+      "name": "ourdream-ai-alternative-what-ourdream-costs-now",
+      "path": "data/comparisons/ourdream_ai_alternative__what_ourdream_costs_now.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What OurDream costs now (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
+    },
+    {
+      "name": "ourdream-ai-alternative-what-1-000-dreamcoins-buy",
+      "path": "data/comparisons/ourdream_ai_alternative__what_1_000_dreamcoins_buy.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "What 1,000 dreamcoins buy (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
+    },
+    {
+      "name": "ourdream-ai-alternative-seven-alternatives-side-by-side",
+      "path": "data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Seven alternatives side by side (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
+    },
+    {
+      "name": "ourdream-ai-alternative-memory-voice-and-where-each-one-runs",
+      "path": "data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Memory, voice and where each one runs (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
+    },
+    {
+      "name": "ourdream-ai-alternative-match-the-reason-to-the-replacement",
+      "path": "data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Match the reason to the replacement (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
     }
   ]
 }

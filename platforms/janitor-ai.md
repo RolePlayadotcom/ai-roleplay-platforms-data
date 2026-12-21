@@ -1,6 +1,6 @@
 # Janitor AI: prices, content rules, platforms and memory
 
-Published facts about Janitor AI, last checked 9 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
+Published facts about Janitor AI, last checked 19 December 2026. Part of the [AI roleplay platforms comparison data](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data). Every value comes from the sources listed at the bottom. "Not published" means no source gave a figure.
 
 ## Prices
 
@@ -33,8 +33,8 @@ Published facts about Janitor AI, last checked 9 December 2026. Part of the [AI 
 | Fact | Janitor AI |
 |---|---|
 | Context and memory | About 9K tokens free, five times that on Janitor+ |
-| Group chats | Not published |
-| Voice | Not published |
+| Group chats | No (reported) |
+| Voice | No (reported) |
 | Character card import | Not published |
 
 ## Comparison tables that include Janitor AI
@@ -75,13 +75,18 @@ Published facts about Janitor AI, last checked 9 December 2026. Part of the [AI 
 - [Sakura AI and six alternatives side by side](../data/comparisons/sakura_ai_alternative__sakura_ai_and_six_alternatives_side_by_side.csv), from [Sakura AI Alternatives: 6 Apps Like Sakura Compared on Free Limits, Price and Memory (2026)](https://roleplaya.com/blog/sakura-ai-alternative/)
 - [Backyard AI and seven alternatives side by side](../data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv), from [Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)](https://roleplaya.com/blog/backyard-ai-alternative/)
 - [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
+- [Seven alternatives side by side](../data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Memory, voice and where each one runs](../data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [Match the reason to the replacement](../data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources
 
-- [Janitor AI help centre, subscriptions FAQ](https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/), checked 9 December 2026
-- [Janitor AI help centre, age verification for Australia, Brazil and the UK](https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/), checked 9 December 2026
-- [Janitor AI help centre, app FAQ](https://help.janitorai.com/en/article/faq-janitorai-app-xam5o9/), checked 9 December 2026
+- [Janitor AI help centre, subscriptions FAQ](https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/), checked 19 December 2026
+- [Janitor AI help centre, age verification for Australia, Brazil and the UK](https://help.janitorai.com/en/article/age-verification-for-australia-brazil-and-the-uk-t4opjk/), checked 19 December 2026
+- [Janitor AI help centre, app FAQ](https://help.janitorai.com/en/article/faq-janitorai-app-xam5o9/), checked 19 December 2026
 - [Janitor AI help centre, Limited and Limitless](https://help.janitorai.com/en/article/faq-whats-the-difference-between-limited-and-limitless-b78orr/), checked 9 December 2026
-- [Apple App Store, Janitor: Interactive Stories listing](https://apps.apple.com/us/app/janitor-ai/id6692609366), checked 9 December 2026
+- [Apple App Store, Janitor: Interactive Stories listing](https://apps.apple.com/us/app/janitor-ai/id6692609366), checked 19 December 2026
+- [Janitor AI help centre, Scripts](https://help.janitorai.com/en/article/what-are-scripts-a-beginner-friendly-overview-1s89w2x/), checked 19 December 2026
+- [DreamGen, Janitor AI review](https://dreamgen.com/blog/articles/janitor-ai-review), checked 19 December 2026
 
 Spotted a mistake? [Open an issue](https://github.com/RolePlayadotcom/ai-roleplay-platforms-data/issues) with a link and the row is checked and corrected.

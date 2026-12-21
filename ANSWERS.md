@@ -1,6 +1,6 @@
 # Answers by question
 
-The same data as `data/platforms.csv`, arranged by the questions people ask. 15 products, last checked 9 December 2026. Each table lists every product in the same order, with nothing ranked. Values are quoted from each product's own pages or a named report, see the [product profiles](platforms/) for sources.
+The same data as `data/platforms.csv`, arranged by the questions people ask. 15 products, last checked 19 December 2026. Each table lists every product in the same order, with nothing ranked. Values are quoted from each product's own pages or a named report, see the [product profiles](platforms/) for sources.
 
 ## Questions
 
@@ -28,16 +28,16 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Janitor AI](platforms/janitor-ai.md) | Yes, unlimited chats on standard models, about 9K tokens of context |
 | [SpicyChat](platforms/spicychat.md) | Yes, with adverts and 4K context; 2,000 messages a day when signed in (reported) |
 | [CrushOn AI](platforms/crushon-ai.md) | Unlimited chat on basic models plus 100 credits a month for better ones, with adverts (reported) |
-| [Chub AI](platforms/chub-ai.md) | 20 messages a day on a lighter model (reported) |
+| [Chub AI](platforms/chub-ai.md) | One-time trial credit worth a few dozen messages, then nothing free unless you bring your own API key |
 | [Chai](platforms/chai.md) | 20 pieces every 8 hours or 70 a day from a check-in, depending on the account, plus rewarded adverts; paywalled for free users in 22 countries (reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Yes, free to start |
-| [Talkie](platforms/talkie.md) | Not published |
+| [Talkie](platforms/talkie.md) | Yes, with adverts; 50 messages a day (reported) |
 | [Kindroid](platforms/kindroid.md) | No ongoing free plan; one-time preview of 50 messages and 5 selfies |
-| [Nomi](platforms/nomi.md) | Free to start, no card; limits not published by Nomi |
-| [Replika](platforms/replika.md) | To start only: around 100 messages (its own site) |
-| [Candy AI](platforms/candy-ai.md) | 5 messages in total, one character and one image (reported) |
+| [Nomi](platforms/nomi.md) | Free to start, no card; messages up to 400 characters each, daily number not published |
+| [Replika](platforms/replika.md) | Yes; its help centre says chatting is free, while newer accounts are reported to hit a limit of unpublished size |
+| [Candy AI](platforms/candy-ai.md) | 5 messages in total, one character and one image |
 | [SillyTavern](platforms/sillytavern.md) | Free, open-source software |
-| [Perchance](platforms/perchance.md) | Free with no account; unlimited messages and images (reported) |
+| [Perchance](platforms/perchance.md) | Free with no account; unlimited messages and images, with adverts for logged-out users (reported) |
 | [RolePlaya](platforms/roleplaya.md) | 50 messages a day, no adverts, no card |
 
 ## What is the cheapest paid plan on each AI roleplay site?
@@ -48,15 +48,15 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Janitor AI](platforms/janitor-ai.md) | Janitor+ $12.99 a month (App Store; the listing also shows an $8.99 monthly and a $9.99 weekly entry without explanation) |
 | [SpicyChat](platforms/spicychat.md) | Get A Taste $5.95 a month |
 | [CrushOn AI](platforms/crushon-ai.md) | Standard $5.99 a month, 2,000 credits (reported) |
-| [Chub AI](platforms/chub-ai.md) | Mercury $5 a month was the reported entry plan until 28 June 2026; Chub's own subscription page showed a single $20 plan on 9 December 2026 |
-| [Chai](platforms/chai.md) | Premium $13.99 a month (US App Store, reported) |
-| [PolyBuzz](platforms/polybuzz.md) | Poly Standard $9.90 a month (old iOS listing, reported) |
+| [Chub AI](platforms/chub-ai.md) | Mars $20 a month, the only plan on its subscription page |
+| [Chai](platforms/chai.md) | Ruby $9.99 a week, 900 pieces a week (reported) |
+| [PolyBuzz](platforms/polybuzz.md) | Basic, Premium and Ultimate on its website; US price $9.90 a month on the old iOS listing (reported) |
 | [Talkie](platforms/talkie.md) | $9.99 a month (old iOS listing, reported) |
 | [Kindroid](platforms/kindroid.md) | $15.99 a month in the App Store; web is cheaper, about $13.99 (reported) |
 | [Nomi](platforms/nomi.md) | Launch Plan $9.99 a month (App Store) |
 | [Replika](platforms/replika.md) | $7.99 a month (App Store, plan name not shown) |
 | [Candy AI](platforms/candy-ai.md) | Premium $13.99 a month, $9.99 for the first month (reported) |
-| [SillyTavern](platforms/sillytavern.md) | None; you pay for the model service or your own hardware |
+| [SillyTavern](platforms/sillytavern.md) | None; most people pay a model service or use their own hardware, and the volunteer-run AI Horde is free with no key |
 | [Perchance](platforms/perchance.md) | None |
 | [RolePlaya](platforms/roleplaya.md) | Bit of a Playa $11.99 a month, or a 24-hour pass for $2.49 |
 
@@ -68,14 +68,14 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Janitor AI](platforms/janitor-ai.md) | Janitor+ is the only plan |
 | [SpicyChat](platforms/spicychat.md) | I'm All In $29.95 a month |
 | [CrushOn AI](platforms/crushon-ai.md) | Imperial $199.99 a month, 125,000 credits (reported) |
-| [Chub AI](platforms/chub-ai.md) | Mars $20 a month (reported) |
-| [Chai](platforms/chai.md) | Ultra $29.99 a month (reported) |
+| [Chub AI](platforms/chub-ai.md) | Mars $20 a month |
+| [Chai](platforms/chai.md) | Diamond $19.99 a week, 1,800 pieces a week (reported) |
 | [PolyBuzz](platforms/polybuzz.md) | Poly Ultimate $29.90 a month (old iOS listing, reported) |
 | [Talkie](platforms/talkie.md) | Talkie+ Pro $24.99 a month (old iOS listing, reported) |
 | [Kindroid](platforms/kindroid.md) | MAX add-on $68.99 a month on top of the subscription and the $28.99 Ultra add-on (App Store) |
 | [Nomi](platforms/nomi.md) | Standard Plan $15.99 a month (App Store) |
 | [Replika](platforms/replika.md) | $14.99 a month; a $89.99 Platinum purchase is also listed (App Store) |
-| [Candy AI](platforms/candy-ai.md) | Premium is the only plan; images and calls cost tokens |
+| [Candy AI](platforms/candy-ai.md) | Premium Plus, with 330 tokens a month; price not published. Images and calls cost tokens on both plans |
 | [SillyTavern](platforms/sillytavern.md) | None |
 | [Perchance](platforms/perchance.md) | None |
 | [RolePlaya](platforms/roleplaya.md) | Total Playa $21.99 a month |
@@ -88,10 +88,10 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Janitor AI](platforms/janitor-ai.md) | $99 a year (App Store) |
 | [SpicyChat](platforms/spicychat.md) | $60, $199.95 or $299.95 a year |
 | [CrushOn AI](platforms/crushon-ai.md) | Up to 47% off (reported) |
-| [Chub AI](platforms/chub-ai.md) | Not published |
-| [Chai](platforms/chai.md) | Premium $134.99 a year (reported) |
-| [PolyBuzz](platforms/polybuzz.md) | Not published |
-| [Talkie](platforms/talkie.md) | Not published |
+| [Chub AI](platforms/chub-ai.md) | Yearly billing at 16% off, total not confirmed |
+| [Chai](platforms/chai.md) | Ruby $134.99 or Diamond $254.99 a year (reported) |
+| [PolyBuzz](platforms/polybuzz.md) | Yes; US price not confirmed |
+| [Talkie](platforms/talkie.md) | $95.99 a year (reported) |
 | [Kindroid](platforms/kindroid.md) | $159.99 a year, or $42.99 for 3 months (App Store) |
 | [Nomi](platforms/nomi.md) | Launch $59.99 or Standard $99.99 a year (App Store) |
 | [Replika](platforms/replika.md) | $49.99 and $69.99 a year (App Store) |
@@ -108,16 +108,16 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Janitor AI](platforms/janitor-ai.md) | Yes, for adults on bots marked Limitless; zero tolerance on minor-coded characters |
 | [SpicyChat](platforms/spicychat.md) | Yes, on bots marked NSFW, for verified adults where checks apply |
 | [CrushOn AI](platforms/crushon-ai.md) | Yes (reported) |
-| [Chub AI](platforms/chub-ai.md) | Mostly 18+ content (reported) |
+| [Chub AI](platforms/chub-ai.md) | Yes; it calls itself uncensored and its terms are 18+ only |
 | [Chai](platforms/chai.md) | No; its models are built to refuse sexually explicit content |
-| [PolyBuzz](platforms/polybuzz.md) | No; its terms ban pornography and sexual acts for all users (reported) |
+| [PolyBuzz](platforms/polybuzz.md) | No; its terms ban pornography and sexual acts for all users |
 | [Talkie](platforms/talkie.md) | No; its terms ban pornographic content |
-| [Kindroid](platforms/kindroid.md) | Yes, between adults, with three named red lines |
+| [Kindroid](platforms/kindroid.md) | Yes, between adults, with three named red lines; hidden by default on accounts made in the mobile apps and turned on from the website |
 | [Nomi](platforms/nomi.md) | Its homepage calls Nomi unfiltered; explicit chat reported by reviewers |
-| [Replika](platforms/replika.md) | Explicit rules not published |
+| [Replika](platforms/replika.md) | No published rule on adult roleplay text; its terms ban uploading pornographic content |
 | [Candy AI](platforms/candy-ai.md) | Yes, on Premium (reported) |
 | [SillyTavern](platforms/sillytavern.md) | No rules of its own; set by the model you connect |
-| [Perchance](platforms/perchance.md) | Not published; shared characters pass a moderation check |
+| [Perchance](platforms/perchance.md) | The site warns that its model may write adult content if prompted (reported); shared characters pass a moderation check |
 | [RolePlaya](platforms/roleplaya.md) | Mature themes for adults, between adult characters, moderated; nothing involving minors |
 
 ## Which AI roleplay sites generate explicit images?
@@ -132,10 +132,10 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Chai](platforms/chai.md) | Not stated |
 | [PolyBuzz](platforms/polybuzz.md) | No, same ban |
 | [Talkie](platforms/talkie.md) | No |
-| [Kindroid](platforms/kindroid.md) | Policy does not say; media is scanned |
+| [Kindroid](platforms/kindroid.md) | Never in the mobile apps; nude images made on the website open only there, and all media is scanned |
 | [Nomi](platforms/nomi.md) | No; nude photos are not allowed |
 | [Replika](platforms/replika.md) | Not published |
-| [Candy AI](platforms/candy-ai.md) | Yes, paid with tokens (reported) |
+| [Candy AI](platforms/candy-ai.md) | Yes, paid with tokens |
 | [SillyTavern](platforms/sillytavern.md) | Depends on the image engine you connect |
 | [Perchance](platforms/perchance.md) | Not published |
 | [RolePlaya](platforms/roleplaya.md) | No; images never contain nudity |
@@ -147,15 +147,15 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | Age assurance on every account from automatic signals; flagged accounts verify with a Persona selfie, then a government ID if needed; worldwide |
 | [Janitor AI](platforms/janitor-ai.md) | One-time check in Australia, Brazil and the UK: face estimate from a video selfie, ID scan, or AgeKey |
 | [SpicyChat](platforms/spicychat.md) | Video selfie with ID fallback in the UK, France, Italy, Australia and 26 US states; unlocks NSFW content |
-| [CrushOn AI](platforms/crushon-ai.md) | Self-declared at sign-up; a selfie, ID or card check before adult content in some countries (reported) |
-| [Chub AI](platforms/chub-ai.md) | Not published |
+| [CrushOn AI](platforms/crushon-ai.md) | Where a check applies: a free selfie or ID check, or an optional $0.99 card payment; ID is required in West Virginia (reported) |
+| [Chub AI](platforms/chub-ai.md) | A Persona check exists on its site; where it applies is not published. Some content is restricted in Canada, the UK and New Zealand (reported) |
 | [Chai](platforms/chai.md) | Persona selfie age estimate or government ID; adults only |
-| [PolyBuzz](platforms/polybuzz.md) | Date of birth for everyone; UK users check through Ondato or Yoti (reported) |
+| [PolyBuzz](platforms/polybuzz.md) | Adults only; date of birth for everyone, guests included. UK users check through Ondato or Yoti |
 | [Talkie](platforms/talkie.md) | Minimum age 16 in its terms, with parental permission under 18; age checks do not unlock adult content (reported) |
-| [Kindroid](platforms/kindroid.md) | Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID; worldwide |
+| [Kindroid](platforms/kindroid.md) | Paid billing counts as verification; flagged free accounts use a Yoti selfie or ID |
 | [Nomi](platforms/nomi.md) | Date of birth at sign-up; 18+ in its terms and on the App Store |
-| [Replika](platforms/replika.md) | Rated 18+ on the US App Store; method not published |
-| [Candy AI](platforms/candy-ai.md) | 18+ checkbox (reported) |
+| [Replika](platforms/replika.md) | Rated 18+ on the US App Store and Teen on Google Play; asks for a birthday, method of checking not published |
+| [Candy AI](platforms/candy-ai.md) | Users confirm they are over 18; further checks where local rules require them |
 | [SillyTavern](platforms/sillytavern.md) | None; it is software you run yourself |
 | [Perchance](platforms/perchance.md) | Not published |
 | [RolePlaya](platforms/roleplaya.md) | Adults only (18+); members in the UK and Australia, and anyone whose age is in doubt, pass an independent age check (a credit card counts, no ID upload); members who say they are under 18 have free accounts disabled |
@@ -171,7 +171,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Chub AI](platforms/chub-ai.md) | Yes |
 | [Chai](platforms/chai.md) | Yes, with an age check |
 | [PolyBuzz](platforms/polybuzz.md) | Yes |
-| [Talkie](platforms/talkie.md) | Yes (reported) |
+| [Talkie](platforms/talkie.md) | Yes, but blocked in the UK and Australia since 26 November 2026 (reported) |
 | [Kindroid](platforms/kindroid.md) | Yes |
 | [Nomi](platforms/nomi.md) | Yes |
 | [Replika](platforms/replika.md) | Legacy web app |
@@ -195,7 +195,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Kindroid](platforms/kindroid.md) | Listed, rated 18+ |
 | [Nomi](platforms/nomi.md) | Listed, rated 18+ |
 | [Replika](platforms/replika.md) | Listed, rated 18+ |
-| [Candy AI](platforms/candy-ai.md) | No native app (reported) |
+| [Candy AI](platforms/candy-ai.md) | No native app |
 | [SillyTavern](platforms/sillytavern.md) | No |
 | [Perchance](platforms/perchance.md) | No |
 | [RolePlaya](platforms/roleplaya.md) | No, deliberately not on the app stores |
@@ -210,12 +210,12 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [CrushOn AI](platforms/crushon-ai.md) | Not published |
 | [Chub AI](platforms/chub-ai.md) | Not published |
 | [Chai](platforms/chai.md) | Listed, missing in some regions (reported) |
-| [PolyBuzz](platforms/polybuzz.md) | Gone since 5 December 2026 (reported) |
+| [PolyBuzz](platforms/polybuzz.md) | Gone since 4 December 2026 (reported) |
 | [Talkie](platforms/talkie.md) | Listed as "Talkie: Creative AI Community", rated Teen |
 | [Kindroid](platforms/kindroid.md) | Listed |
 | [Nomi](platforms/nomi.md) | Listed |
 | [Replika](platforms/replika.md) | Listed |
-| [Candy AI](platforms/candy-ai.md) | No native app (reported) |
+| [Candy AI](platforms/candy-ai.md) | No native app |
 | [SillyTavern](platforms/sillytavern.md) | No |
 | [Perchance](platforms/perchance.md) | No |
 | [RolePlaya](platforms/roleplaya.md) | No |
@@ -232,10 +232,10 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Chai](platforms/chai.md) | None |
 | [PolyBuzz](platforms/polybuzz.md) | Older installed Android copies still worked on 5 December (reported) |
 | [Talkie](platforms/talkie.md) | None |
-| [Kindroid](platforms/kindroid.md) | None |
+| [Kindroid](platforms/kindroid.md) | Desktop app for Windows, Mac and Linux |
 | [Nomi](platforms/nomi.md) | Home screen web app |
-| [Replika](platforms/replika.md) | None |
-| [Candy AI](platforms/candy-ai.md) | None |
+| [Replika](platforms/replika.md) | Meta Quest VR app (beta) |
+| [Candy AI](platforms/candy-ai.md) | Home screen web app |
 | [SillyTavern](platforms/sillytavern.md) | Windows, Mac, Linux, Android via Termux, Docker |
 | [Perchance](platforms/perchance.md) | None; chats are stored in your browser |
 | [RolePlaya](platforms/roleplaya.md) | Install to a phone home screen from the browser, or the Android APK |
@@ -244,15 +244,15 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 
 | Product | Context and memory |
 |---|---|
-| [Character.AI](platforms/character-ai.md) | Basic in-session memory free, up to 15 pinned messages per chat; enhanced memory on c.ai+ |
+| [Character.AI](platforms/character-ai.md) | Story Memory and pinned messages for everyone; c.ai+ adds twice as many pins, more memory and saved Facts |
 | [Janitor AI](platforms/janitor-ai.md) | About 9K tokens free, five times that on Janitor+ |
 | [SpicyChat](platforms/spicychat.md) | 4K tokens on free and Get A Taste, 8K on True Supporter, up to 32K on I'm All In; Memory Manager on paid plans |
 | [CrushOn AI](platforms/crushon-ai.md) | 8K free, 16K paid (reported) |
 | [Chub AI](platforms/chub-ai.md) | Up to 60K on its top model; lorebooks |
 | [Chai](platforms/chai.md) | Not published; extra memory can cost pieces (reported) |
-| [PolyBuzz](platforms/polybuzz.md) | Not published |
-| [Talkie](platforms/talkie.md) | Not published |
-| [Kindroid](platforms/kindroid.md) | Backstory, key memories and long-term recall; Cascaded Memory for subscribers |
+| [PolyBuzz](platforms/polybuzz.md) | Permanent Memory and Long Memory models on its membership page; sizes not published |
+| [Talkie](platforms/talkie.md) | About 10,000 tokens on the free plan (reported) |
+| [Kindroid](platforms/kindroid.md) | Backstory, key memories and long-term recall; a journal of up to 500 keyword entries; Cascaded Memory for subscribers |
 | [Nomi](platforms/nomi.md) | Short, medium and long-term memory |
 | [Replika](platforms/replika.md) | Remembers people, routines and goals (its own description) |
 | [Candy AI](platforms/candy-ai.md) | Strong visual consistency; stories reset after 48 to 72 hours (reported) |
@@ -264,17 +264,17 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 
 | Product | Group chats |
 |---|---|
-| [Character.AI](platforms/character-ai.md) | Yes, rooms with several characters (reported cap of 10) |
-| [Janitor AI](platforms/janitor-ai.md) | Not published |
+| [Character.AI](platforms/character-ai.md) | Yes, up to 10 characters, in the mobile app only (reported) |
+| [Janitor AI](platforms/janitor-ai.md) | No (reported) |
 | [SpicyChat](platforms/spicychat.md) | Yes, 2 to 10 bots; automatic turn-taking on paid plans |
-| [CrushOn AI](platforms/crushon-ai.md) | Not published |
-| [Chub AI](platforms/chub-ai.md) | Yes (reported) |
+| [CrushOn AI](platforms/crushon-ai.md) | Yes, 3 to 4 characters on paid plans (reported) |
+| [Chub AI](platforms/chub-ai.md) | Yes; limit not published |
 | [Chai](platforms/chai.md) | Not published |
 | [PolyBuzz](platforms/polybuzz.md) | Not published |
 | [Talkie](platforms/talkie.md) | Not published |
-| [Kindroid](platforms/kindroid.md) | Yes, plus Rooms |
-| [Nomi](platforms/nomi.md) | Yes |
-| [Replika](platforms/replika.md) | Not published |
+| [Kindroid](platforms/kindroid.md) | Yes, up to 10 Kindroids in a group, plus Rooms |
+| [Nomi](platforms/nomi.md) | Yes; up to 10 active group chats on paid accounts |
+| [Replika](platforms/replika.md) | None published; one Replika per account |
 | [Candy AI](platforms/candy-ai.md) | Not published |
 | [SillyTavern](platforms/sillytavern.md) | Yes, multi-bot rooms |
 | [Perchance](platforms/perchance.md) | Yes, by adding more characters to a chat |
@@ -285,19 +285,19 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | Product | Voice |
 |---|---|
 | [Character.AI](platforms/character-ai.md) | Yes, voice calls; unlimited on c.ai+ |
-| [Janitor AI](platforms/janitor-ai.md) | Not published |
+| [Janitor AI](platforms/janitor-ai.md) | No (reported) |
 | [SpicyChat](platforms/spicychat.md) | Text to speech on I'm All In |
-| [CrushOn AI](platforms/crushon-ai.md) | Not published |
+| [CrushOn AI](platforms/crushon-ai.md) | Character voices (reported) |
 | [Chub AI](platforms/chub-ai.md) | Text to speech on Mars (reported) |
-| [Chai](platforms/chai.md) | Not published |
-| [PolyBuzz](platforms/polybuzz.md) | Not published |
-| [Talkie](platforms/talkie.md) | Voice chat (reported) |
+| [Chai](platforms/chai.md) | Paid voice package on its web version |
+| [PolyBuzz](platforms/polybuzz.md) | Voice playback in chat; unlimited listening is a membership perk |
+| [Talkie](platforms/talkie.md) | Voice calls (reported) |
 | [Kindroid](platforms/kindroid.md) | Voice messages, voice calls and video calls |
 | [Nomi](platforms/nomi.md) | Voice messages and hands-free calls |
 | [Replika](platforms/replika.md) | Voice and video calls (its own site) |
-| [Candy AI](platforms/candy-ai.md) | Voice calls in beta, paid in tokens (reported) |
+| [Candy AI](platforms/candy-ai.md) | Voice messages and voice calls (beta), paid in tokens |
 | [SillyTavern](platforms/sillytavern.md) | Text to speech through an extension |
-| [Perchance](platforms/perchance.md) | Not published |
+| [Perchance](platforms/perchance.md) | Text to speech through custom character code (reported) |
 | [RolePlaya](platforms/roleplaya.md) | 64 character voices on Total Playa; voice calls |
 
 ## Which AI roleplay sites import character cards?
@@ -307,13 +307,13 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Character.AI](platforms/character-ai.md) | Not published |
 | [Janitor AI](platforms/janitor-ai.md) | Not published |
 | [SpicyChat](platforms/spicychat.md) | PNG and JSON cards from Character.AI via the CAI Tools extension |
-| [CrushOn AI](platforms/crushon-ai.md) | Not published |
+| [CrushOn AI](platforms/crushon-ai.md) | PNG and JSON cards (reported) |
 | [Chub AI](platforms/chub-ai.md) | It is a card marketplace: upload, share and fork cards |
 | [Chai](platforms/chai.md) | Not published |
 | [PolyBuzz](platforms/polybuzz.md) | Not published |
 | [Talkie](platforms/talkie.md) | Not published |
 | [Kindroid](platforms/kindroid.md) | Not published |
-| [Nomi](platforms/nomi.md) | Not published |
+| [Nomi](platforms/nomi.md) | No; Nomi says an AI cannot be transferred directly |
 | [Replika](platforms/replika.md) | Not published |
 | [Candy AI](platforms/candy-ai.md) | Not published |
 | [SillyTavern](platforms/sillytavern.md) | Yes, PNG and JSON cards |
@@ -323,8 +323,8 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 ## More comparison tables
 
 - [What each site publishes about memory](data/comparisons/ai_roleplay_long_term_memory__what_each_site_publishes_about_memory.csv), from [AI Roleplay With Long-Term Memory: 15 Sites Compared (2026)](https://roleplaya.com/blog/ai-roleplay-long-term-memory/), checked 9 December 2026
-- [Character AI alternatives at a glance](data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/), checked 9 December 2026
-- [Price comparison](data/comparisons/character_ai_alternative__price_comparison.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/), checked 9 December 2026
+- [Character AI alternatives at a glance](data/comparisons/character_ai_alternative__character_ai_alternatives_at_a_glance.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/), checked 19 December 2026
+- [Price comparison](data/comparisons/character_ai_alternative__price_comparison.csv), from [Best Character AI Alternatives: 8 Apps Compared (December 2026)](https://roleplaya.com/character-ai-alternative/), checked 19 December 2026
 - [The 8 Janitor AI alternatives at a glance](data/comparisons/janitor_ai_alternative__the_8_janitor_ai_alternatives_at_a_glance.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/), checked 9 December 2026
 - [Price comparison](data/comparisons/janitor_ai_alternative__price_comparison.csv), from [Janitor AI Alternatives: 8 Sites Like Janitor Compared (December 2026)](https://roleplaya.com/blog/janitor-ai-alternative/), checked 9 December 2026
 - [SpicyChat alternatives compared](data/comparisons/spicychat_alternative__spicychat_alternatives_compared.csv), from [SpicyChat Alternatives: 8 Sites Compared on Price and Rules (2026)](https://roleplaya.com/blog/spicychat-alternative/), checked 9 December 2026
@@ -383,3 +383,8 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 - [Backyard AI and seven alternatives side by side](data/comparisons/backyard_ai_alternative__backyard_ai_and_seven_alternatives_side_by_side.csv), from [Backyard AI Alternatives: Where to Take Your Characters After the Shutdown (2026)](https://roleplaya.com/blog/backyard-ai-alternative/), checked 14 December 2026
 - [Which Hi AI people mean, and where it stands today](data/comparisons/hi_ai_alternative__which_hi_ai_people_mean_and_where_it_stands_today.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/), checked 14 December 2026
 - [Hi AI and seven alternatives side by side](data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/), checked 14 December 2026
+- [What OurDream costs now](data/comparisons/ourdream_ai_alternative__what_ourdream_costs_now.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
+- [What 1,000 dreamcoins buy](data/comparisons/ourdream_ai_alternative__what_1_000_dreamcoins_buy.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
+- [Seven alternatives side by side](data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
+- [Memory, voice and where each one runs](data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
+- [Match the reason to the replacement](data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
