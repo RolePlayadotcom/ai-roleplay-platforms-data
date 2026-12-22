@@ -53,7 +53,7 @@ Written by the RolePlaya team about its own product, from its public [pricing](h
 | Day passes | All Access Pass from $2.49 for 24 hours up to $8.99 for 7 days, ends on its own with no recurring charge |
 | Adverts | None on any plan |
 | Setup | None. No API key, no proxy, nothing to install |
-| Payment | Card, PayPal, Apple Pay or Google Pay; passes and points packs can also be paid in crypto. Card payments show as ROLEPLAYA |
+| Payment | Card, PayPal, Apple Pay or Google Pay. Card payments show as ROLEPLAYA |
 | Cancelling and refunds | Members cancel a plan themselves on the cancellations page; it takes effect at once and access runs to the end of the paid period. Payments already taken are not refunded except where the law requires it |
 | Content rules | Adults only. Romantic and mature roleplay between adult characters. Never allowed: anything sexual or romantic involving someone under 18, sexual content between blood relatives, rape or sexual assault, hate, characters or photos of real people. Images never contain nudity or pornography |
 | Age check | Every member confirms they are 18 or over at sign-up. Members in the UK and Australia, and anyone whose age is in doubt, pass a one-off check with an independent age-check provider. Paying by credit card counts, no photo or ID has to be sent, and only a yes or no is kept. A free account that says in chat it is under 18 is disabled |
