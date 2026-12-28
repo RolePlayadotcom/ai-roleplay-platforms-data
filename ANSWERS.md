@@ -298,7 +298,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 | [Candy AI](platforms/candy-ai.md) | Voice messages and voice calls (beta), paid in tokens |
 | [SillyTavern](platforms/sillytavern.md) | Text to speech through an extension |
 | [Perchance](platforms/perchance.md) | Text to speech through custom character code (reported) |
-| [RolePlaya](platforms/roleplaya.md) | 64 character voices on Total Playa; voice calls |
+| [RolePlaya](platforms/roleplaya.md) | 70 character voices on Total Playa; voice calls |
 
 ## Which AI roleplay sites import character cards?
 
@@ -306,7 +306,7 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 |---|---|
 | [Character.AI](platforms/character-ai.md) | Not published |
 | [Janitor AI](platforms/janitor-ai.md) | Not published |
-| [SpicyChat](platforms/spicychat.md) | PNG and JSON cards from Character.AI via the CAI Tools extension |
+| [SpicyChat](platforms/spicychat.md) | PNG and JSON cards, through its Import button |
 | [CrushOn AI](platforms/crushon-ai.md) | PNG and JSON cards (reported) |
 | [Chub AI](platforms/chub-ai.md) | It is a card marketplace: upload, share and fork cards |
 | [Chai](platforms/chai.md) | Not published |
@@ -387,4 +387,5 @@ The same data as `data/platforms.csv`, arranged by the questions people ask. 15 
 - [What 1,000 dreamcoins buy](data/comparisons/ourdream_ai_alternative__what_1_000_dreamcoins_buy.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
 - [Seven alternatives side by side](data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
 - [Memory, voice and where each one runs](data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
+- [OurDream compared with Kindroid, Nomi, Replika and Soulkyn](data/comparisons/ourdream_ai_alternative__ourdream_compared_with_kindroid_nomi_replika_and_soulkyn.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026
 - [Match the reason to the replacement](data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/), checked 14 December 2026

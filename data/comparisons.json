@@ -388,7 +388,7 @@
           "Adult content": "Allowed, age check for adult content in some regions",
           "Needs API key": "No",
           "Memory": "4K free and entry, 8K at $19.95, up to 32K at $29.95",
-          "Card import": "Not documented",
+          "Card import": "Yes, PNG and JSON",
           "Source": "RoboRhythms",
           "row_source_urls": []
         },
@@ -400,7 +400,7 @@
           "Adult content": "Markets \"NSFW chatbot companions\"",
           "Needs API key": "No",
           "Memory": "8K free, 16K paid, 24K on top tiers",
-          "Card import": "Not documented",
+          "Card import": "PNG (reported)",
           "Source": "RoboRhythms, Gulf News",
           "row_source_urls": []
         },
@@ -596,7 +596,7 @@
           "Site": "Chub AI",
           "Best for": "Card and lorebook library",
           "Free tier": "20 messages a day on a lighter model (reported)",
-          "Entry paid price": "$20 a month, the only plan listed",
+          "Entry paid price": "$20 a month, paid in crypto, the only plan listed",
           "Adult content": "Yes, mainly 18+ content (reported)",
           "Explicit images": "No real-time images (reported)",
           "Memory": "Up to 60K on its top model",
@@ -754,7 +754,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Annual": "$189.99",
-          "What it adds": "Whole-story memory, Enhanced Permanent Memory on every character, 64 voices, scene backgrounds",
+          "What it adds": "Whole-story memory, Enhanced Permanent Memory on every character, 70 voices, scene backgrounds",
           "row_source_urls": []
         }
       ]
@@ -802,7 +802,7 @@
           "Option": "Chub AI",
           "Best for": "Card hunters and lorebook users",
           "Free tier": "20 messages a day on a lighter model (reported)",
-          "Entry paid price": "$20 (Mars), the only plan listed",
+          "Entry paid price": "$20 (Mars), paid in crypto, the only plan listed",
           "Adult content rules": "Mostly 18+, with imperfect SFW filters (reported)",
           "Explicit images": "Partly: Mars lists multimedia generation",
           "Memory": "Up to 60K on its top model",
@@ -911,7 +911,7 @@
           "Plan": "SpicyChat Get A Taste",
           "Monthly": "$5.95",
           "Yearly": "$60.00",
-          "What you get": "No adverts or queue, same 4K memory as free",
+          "What you get": "No adverts, same 4K memory as free",
           "row_source_urls": []
         },
         {
@@ -1061,7 +1061,7 @@
           "Best for": "Long adult stories with no adverts",
           "Free tier": "50 messages a day, no adverts, no card",
           "Entry paid price": "Bit of a Playa $11.99 a month, or a $2.49 day pass",
-          "Voice": "64 character voices and voice calls on Total Playa",
+          "Voice": "70 character voices on Total Playa; voice calls for every member",
           "row_source_urls": []
         }
       ]
@@ -1160,7 +1160,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
+          "What you get": "Whole-conversation memory, long-term memory, 70 voices",
           "row_source_urls": []
         }
       ]
@@ -1304,7 +1304,7 @@
           "Plan": "SpicyChat Get A Taste",
           "Monthly": "$5.95",
           "Yearly": "$60.00",
-          "What you get": "No adverts or queue, same 4K memory as free",
+          "What you get": "No adverts, same 4K memory as free",
           "row_source_urls": []
         },
         {
@@ -1360,7 +1360,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Whole-conversation memory, long-term memory on every character, 64 voices",
+          "What you get": "Whole-conversation memory, long-term memory on every character, 70 voices",
           "row_source_urls": []
         }
       ]
@@ -1532,7 +1532,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
+          "What you get": "Whole-conversation memory, long-term memory, 70 voices",
           "row_source_urls": []
         }
       ]
@@ -1588,7 +1588,7 @@
           "Best for": "Adult roleplay with images and groups",
           "Free tier": "Yes, with adverts",
           "Entry paid price": "Get A Taste $5.95 a month",
-          "Takes Chub cards": "No",
+          "Takes Chub cards": "PNG and JSON, through its Import button",
           "row_source_urls": []
         },
         {
@@ -1692,7 +1692,7 @@
           "Best for": "Long adult stories, free every day",
           "Free tier": "50 messages a day, no adverts, no card",
           "Entry paid price": "Bit of a Playa $11.99 a month, or a $2.49 day pass",
-          "Voice": "64 character voices and voice calls on Total Playa",
+          "Voice": "70 character voices on Total Playa; voice calls for every member",
           "row_source_urls": []
         }
       ]
@@ -1784,7 +1784,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
+          "What you get": "Whole-conversation memory, long-term memory, 70 voices",
           "row_source_urls": []
         }
       ]
@@ -1956,7 +1956,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
+          "What you get": "Whole-conversation memory, long-term memory, 70 voices",
           "row_source_urls": []
         }
       ]
@@ -2128,7 +2128,7 @@
           "Plan": "RolePlaya Total Playa",
           "Monthly": "$21.99",
           "Yearly": "$189.99",
-          "What you get": "Whole-conversation memory, long-term memory, 64 voices",
+          "What you get": "Whole-conversation memory, long-term memory, 70 voices",
           "row_source_urls": []
         }
       ]
@@ -2175,7 +2175,7 @@
           "Option": "Chub AI",
           "Best for": "The biggest card library, hosted",
           "Setup": "Sign up",
-          "What you pay": "Free tier; Mars $20 a month (Chub, 9 Dec)",
+          "What you pay": "Free tier; Mars $20 a month, paid in crypto (Chub)",
           "Imports SillyTavern cards": "Yes",
           "row_source_urls": []
         },
@@ -2192,7 +2192,7 @@
           "Best for": "Adult chat with images and groups",
           "Setup": "Sign up",
           "What you pay": "Free with adverts; $5.95 to $29.95 a month",
-          "Imports SillyTavern cards": "No",
+          "Imports SillyTavern cards": "PNG and JSON, through its Import button",
           "row_source_urls": []
         },
         {
@@ -2398,12 +2398,12 @@
         },
         {
           "What": "Content rules",
-          "Emochi today": "The terms, effective 10 March 2026, ban sexually explicit content and pornography and let Emochi filter, modify or rewrite what you submit. No setting turns this off (reported)",
+          "Emochi today": "The terms, updated 12 December 2026, ban sexually explicit content and pornography and let Emochi filter, modify or rewrite what you submit. No setting turns this off (reported)",
           "row_source_urls": []
         },
         {
           "What": "Age rules",
-          "Emochi today": "The terms bar under 16s; the privacy policy says the service is not directed at under 18s. Google Play rates it Mature 17+ for sexual themes and strong language",
+          "Emochi today": "The terms and the privacy policy, both updated 12 December 2026, require you to be at least 18. Google Play rates it Mature 17+ for sexual themes and strong language",
           "row_source_urls": []
         },
         {
@@ -2515,7 +2515,7 @@
           "Product": "RolePlaya",
           "Price": "Bit of a Playa $11.99, Total Playa $21.99 a month; $89.99 or $189.99 a year; 24 hour pass $2.49",
           "Free use": "50 messages a day, no adverts, no card",
-          "Content rules": "Adults only, age checked, mature themes between adult characters, moderated; images never contain nudity; nothing involving minors",
+          "Content rules": "Adults only (18+), mature themes between adult characters, moderated; images never contain nudity; nothing involving minors",
           "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 saved memories per character",
           "Apps": "Web, home screen install, Android APK; not on the app stores",
           "row_source_urls": []
@@ -2675,7 +2675,7 @@
         {
           "Product": "RolePlaya",
           "Explicit images": "No; images never contain nudity",
-          "Voice": "64 character voices on Total Playa; voice calls",
+          "Voice": "70 character voices on Total Playa; voice calls",
           "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character",
           "How you install it": "Browser, home screen install or Android APK; not on the app stores",
           "row_source_urls": []
@@ -2762,7 +2762,7 @@
         },
         {
           "Product": "AI Dungeon",
-          "Free offer": "Wanderer, 4,000 tokens, 25 memories",
+          "Free offer": "Wanderer, 4,000 tokens, 100 memories",
           "Entry paid plan": "Journey $14.99 a month, 8,000 tokens",
           "Largest published window and its price": "32,000 tokens on Mythic, $49.99 a month",
           "How use is metered": "Credits for premium models and extra context",
@@ -3287,7 +3287,7 @@
         {
           "Product": "Chub AI",
           "Free tier": "20 messages a day on a lighter model (reported)",
-          "Cheapest paid plan": "$20 a month",
+          "Cheapest paid plan": "$20 a month, paid in crypto",
           "Top plan": "Same plan",
           "Where it runs": "Browser; Android APK (reported)",
           "row_source_urls": []
@@ -3454,7 +3454,7 @@
         {
           "Option": "Chub AI",
           "Free tier": "20 messages a day on a lighter model (reported)",
-          "Paid plans": "$20",
+          "Paid plans": "$20, paid in crypto",
           "Adult content": "Mostly adult content (reported)",
           "Where it runs": "Web, Android APK (reported)",
           "row_source_urls": []
@@ -3699,7 +3699,7 @@
         {
           "Option": "RolePlaya",
           "Better than Xoul at": "No adverts on any plan; shared Worlds with lorebooks of up to 2,000 entries; up to 150 permanent memories per character; card import; adults only (18+), with written rules that match what is allowed",
-          "Worse than Xoul at": "Group scenes stop at 3 characters and one person; no explicit images; smaller library of about 10,800 public characters; no store apps; cannot connect your own model",
+          "Worse than Xoul at": "Group scenes stop at 3 characters and one person; no explicit images; smaller library of over 11,000 public characters; no store apps; cannot connect your own model",
           "row_source_urls": []
         },
         {
@@ -3984,7 +3984,7 @@
           "Product": "RolePlaya",
           "Price": "Bit of a Playa $11.99 a month; Total Playa $21.99; day pass from $2.49",
           "Free use": "50 messages a day, no adverts, no card; account needed",
-          "Content rules": "Adults only, age checked; mature themes between adult characters; moderated",
+          "Content rules": "Adults only (18+); mature themes between adult characters; moderated",
           "Memory": "40 recent messages free, the whole conversation on Total Playa; up to 150 permanent memories per character",
           "Apps": "Browser, home screen install, Android APK; not on the app stores",
           "row_source_urls": []
@@ -4186,7 +4186,7 @@
           "Product": "RolePlaya",
           "Price": "$11.99 or $21.99 a month; day passes from $2.49",
           "Free use": "50 messages a day, no adverts, no card",
-          "Content rules": "Adults only, age checked, moderated; mature themes between adult characters; images never contain nudity",
+          "Content rules": "Adults only (18+), moderated; mature themes between adult characters; images never contain nudity",
           "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character",
           "Apps": "Browser, home screen install or Android APK; not on the app stores",
           "row_source_urls": []
@@ -4801,7 +4801,7 @@
           "Product": "RolePlaya",
           "Price": "$11.99 or $21.99 a month; day passes from $2.49",
           "Free use": "50 messages a day, no adverts, no card",
-          "Content rules": "Adults only, age checked, moderated; mature themes between adult characters; images never contain nudity; nothing involving minors",
+          "Content rules": "Adults only (18+), moderated; mature themes between adult characters; images never contain nudity; nothing involving minors",
           "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character",
           "Where it runs": "Browser, home screen install or Android app from roleplaya.app; not on the app stores",
           "row_source_urls": []
@@ -4953,7 +4953,7 @@
           "Product": "RolePlaya",
           "Price": "Bit of a Playa $11.99 a month, Total Playa $21.99; $89.99 or $189.99 a year; passes from $2.49",
           "Free use": "50 messages a day, no adverts, no card",
-          "Content rules": "Adults only, age checked; mature themes between adult characters, moderated; images never contain nudity",
+          "Content rules": "Adults only (18+); mature themes between adult characters, moderated; images never contain nudity",
           "Memory": "40 recent messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 saved memories per character",
           "Apps": "Browser, home screen install or Android download from its own site; not on the app stores",
           "row_source_urls": []
@@ -5182,8 +5182,52 @@
         {
           "Product": "RolePlaya",
           "Memory": "40 recent messages free, the whole conversation on Total Playa, up to 150 saved memories per character",
-          "Voice": "Voice calls, and 64 character voices on Total Playa",
+          "Voice": "Voice calls, and 70 character voices on Total Playa",
           "Where it runs": "Browser and an Android download",
+          "row_source_urls": []
+        }
+      ]
+    },
+    {
+      "page": "OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures",
+      "published_at": "https://roleplaya.com/blog/ourdream-ai-alternative/",
+      "checked": "2026-12-14",
+      "table": "OurDream compared with Kindroid, Nomi, Replika and Soulkyn",
+      "file": "data/comparisons/ourdream_ai_alternative__ourdream_compared_with_kindroid_nomi_replika_and_soulkyn.csv",
+      "columns": [
+        "Compared with OurDream",
+        "Listed price",
+        "What is different"
+      ],
+      "rows": [
+        {
+          "Compared with OurDream": "OurDream",
+          "Listed price": "$19.99 a month, or $119.88 a year",
+          "What is different": "Pictures and video need a subscription. Calls cost 50 dreamcoins a minute",
+          "row_source_urls": []
+        },
+        {
+          "Compared with OurDream": "OurDream vs Kindroid",
+          "Listed price": "$15.99 a month, or $159.99 a year",
+          "What is different": "Voice and video calls come with the subscription. New accounts get a one-time preview of 50 messages and 5 selfies",
+          "row_source_urls": []
+        },
+        {
+          "Compared with OurDream": "OurDream vs Nomi",
+          "Listed price": "Launch plan $9.99 a month or $59.99 a year. Standard plan $15.99 or $99.99",
+          "What is different": "Real-time voice messages, selfies and art. The listing does not mention video calls",
+          "row_source_urls": []
+        },
+        {
+          "Compared with OurDream": "OurDream vs Replika",
+          "Listed price": "Several plans, from $7.99 to $14.99 a month and $49.99 to $89.99 for the longer ones",
+          "What is different": "Built around friendship and daily conversation. Calls and picture making are both listed",
+          "row_source_urls": []
+        },
+        {
+          "Compared with OurDream": "OurDream vs Soulkyn",
+          "Listed price": "No price on its homepage",
+          "What is different": "The nearest of the four to OurDream in what it allows. Adults only, with pictures and voice chat",
           "row_source_urls": []
         }
       ]
@@ -5447,6 +5491,11 @@
           "title": "RoboRhythms, Janitor AI vs SpicyChat on price, memory and age checks",
           "url": "https://www.roborhythms.com/spicychat-vs-janitor-ai/",
           "checked": "2026-12-09"
+        },
+        {
+          "title": "Chub AI documentation, API connections",
+          "url": "https://docs.chub.ai/docs/the-basics/api-connections",
+          "checked": "2026-12-25"
         },
         {
           "title": "SillyTavern documentation, home",
@@ -5797,7 +5846,7 @@
         {
           "title": "Google Play, Talkie: Creative AI Community listing",
           "url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
-          "checked": "2026-12-15"
+          "checked": "2026-12-25"
         },
         {
           "title": "Apple App Store, Character AI listing",
@@ -5920,6 +5969,11 @@
           "title": "CompanionHunt, Chai AI prices and timeline",
           "url": "https://companionhunt.com/apps/chai-ai/",
           "checked": "2026-12-19"
+        },
+        {
+          "title": "Google Play, Chai listing",
+          "url": "https://play.google.com/store/apps/details?id=com.Beauchamp.Messenger.external",
+          "checked": "2026-12-25"
         },
         {
           "title": "RoboRhythms, Chai subscription paywall",
@@ -6152,7 +6206,7 @@
         },
         {
           "title": "RoboRhythms, Chub Venus AI review and billing",
-          "url": "https://www.roborhythms.com/?p=33301",
+          "url": "https://www.roborhythms.com/best-chub-ai-alternatives/",
           "checked": "2026-12-12"
         },
         {
@@ -6179,6 +6233,11 @@
           "title": "Agnaistic, hosted site",
           "url": "https://agnai.chat/",
           "checked": "2026-12-12"
+        },
+        {
+          "title": "SpicyChat docs, importing characters",
+          "url": "https://docs.spicychat.ai/advanced/importing-characters",
+          "checked": "2026-12-24"
         },
         {
           "title": "SpicyChat docs, September 2026 pricing update FAQ",
@@ -6471,7 +6530,7 @@
         {
           "title": "SillyTavern releases on GitHub",
           "url": "https://github.com/SillyTavern/SillyTavern/releases",
-          "checked": "2026-12-12"
+          "checked": "2026-12-23"
         },
         {
           "title": "SillyTavern documentation",
@@ -6512,6 +6571,11 @@
           "title": "Janitor AI help centre, subscriptions FAQ",
           "url": "https://help.janitorai.com/en/article/faq-subscriptions-1o8ccf2/",
           "checked": "2026-12-10"
+        },
+        {
+          "title": "SpicyChat docs, importing characters",
+          "url": "https://docs.spicychat.ai/advanced/importing-characters",
+          "checked": "2026-12-23"
         },
         {
           "title": "SpicyChat docs, September 2026 pricing update FAQ",
@@ -6857,11 +6921,6 @@
         {
           "title": "Apple App Store, Replika listing",
           "url": "https://apps.apple.com/us/app/replika-ai-friend/id1158555867",
-          "checked": "2026-12-09"
-        },
-        {
-          "title": "AI Companion Pick, Replika pricing in 2026",
-          "url": "https://aicompanionpick.com/replika-pricing-2026",
           "checked": "2026-12-09"
         }
       ]
@@ -7461,11 +7520,6 @@
           "checked": "2026-12-12"
         },
         {
-          "title": "Venice blog, Venice compared with Character.AI",
-          "url": "https://venice.ai/blog/venice-vs-character-ai",
-          "checked": "2026-12-12"
-        },
-        {
           "title": "Learn Venice, guide to Minds",
           "url": "https://learn.venice.ai/minds",
           "checked": "2026-12-12"
@@ -7651,7 +7705,7 @@
         },
         {
           "title": "Saylo, frequently asked questions",
-          "url": "https://www.sayloai.com/faq&wiki",
+          "url": "https://www.sayloai.com/en/faq_wiki",
           "checked": "2026-12-12"
         },
         {

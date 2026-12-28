@@ -64,6 +64,7 @@ Published facts about Nomi, last checked 19 December 2026. Part of the [AI rolep
 - [Hi AI and seven alternatives side by side](../data/comparisons/hi_ai_alternative__hi_ai_and_seven_alternatives_side_by_side.csv), from [Hi AI Alternatives: What Happened to the Hi.AI App and 7 Options Compared (2026)](https://roleplaya.com/blog/hi-ai-alternative/)
 - [Seven alternatives side by side](../data/comparisons/ourdream_ai_alternative__seven_alternatives_side_by_side.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 - [Memory, voice and where each one runs](../data/comparisons/ourdream_ai_alternative__memory_voice_and_where_each_one_runs.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
+- [OurDream compared with Kindroid, Nomi, Replika and Soulkyn](../data/comparisons/ourdream_ai_alternative__ourdream_compared_with_kindroid_nomi_replika_and_soulkyn.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 - [Match the reason to the replacement](../data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources

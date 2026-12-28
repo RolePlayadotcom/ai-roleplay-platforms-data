@@ -51,6 +51,7 @@ Published facts about Replika, last checked 19 December 2026. Part of the [AI ro
 - [Prices compared, with Replika as the baseline](../data/comparisons/replika_alternative__prices_compared_with_replika_as_the_baseline.csv), from [Replika Alternatives: 8 Options Compared (2026)](https://roleplaya.com/blog/replika-alternative/)
 - [Prices side by side](../data/comparisons/candy_ai_alternative__prices_side_by_side.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
 - [Images, voice, memory and apps](../data/comparisons/candy_ai_alternative__images_voice_memory_and_apps.csv), from [Candy AI Alternatives: 8 Options Compared on Price, Images and Memory (2026)](https://roleplaya.com/blog/candy-ai-alternative/)
+- [OurDream compared with Kindroid, Nomi, Replika and Soulkyn](../data/comparisons/ourdream_ai_alternative__ourdream_compared_with_kindroid_nomi_replika_and_soulkyn.csv), from [OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures](https://roleplaya.com/blog/ourdream-ai-alternative/)
 
 ## Sources
 

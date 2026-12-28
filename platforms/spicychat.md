@@ -35,7 +35,7 @@ Published facts about SpicyChat, last checked 19 December 2026. Part of the [AI 
 | Context and memory | 4K tokens on free and Get A Taste, 8K on True Supporter, up to 32K on I'm All In; Memory Manager on paid plans |
 | Group chats | Yes, 2 to 10 bots; automatic turn-taking on paid plans |
 | Voice | Text to speech on I'm All In |
-| Character card import | PNG and JSON cards from Character.AI via the CAI Tools extension |
+| Character card import | PNG and JSON cards, through its Import button |
 
 ## Comparison tables that include SpicyChat
 

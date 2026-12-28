@@ -34,7 +34,7 @@ Published facts about RolePlaya, last checked 19 December 2026. Part of the [AI 
 |---|---|
 | Context and memory | Recent memory of 40 messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character |
 | Group chats | Yes, 2 or 3 characters, open to every member |
-| Voice | 64 character voices on Total Playa; voice calls |
+| Voice | 70 character voices on Total Playa; voice calls |
 | Character card import | PNG and JSON cards in V2 and V3 formats, including Janitor AI, Chub AI and SillyTavern cards |
 
 ## RolePlaya fact sheet

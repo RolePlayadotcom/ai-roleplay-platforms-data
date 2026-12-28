@@ -181,7 +181,7 @@
         "context_and_memory": "4K tokens on free and Get A Taste, 8K on True Supporter, up to 32K on I'm All In; Memory Manager on paid plans",
         "group_chats": "Yes, 2 to 10 bots; automatic turn-taking on paid plans",
         "voice": "Text to speech on I'm All In",
-        "character_card_import": "PNG and JSON cards from Character.AI via the CAI Tools extension"
+        "character_card_import": "PNG and JSON cards, through its Import button"
       },
       "feature_checklist": {
         "adverts_on_the_free_plan": "Yes",
@@ -964,7 +964,7 @@
       "memory_features": {
         "context_and_memory": "Recent memory of 40 messages free, 100 on Bit of a Playa, the whole conversation on Total Playa; up to 150 permanent memories per character",
         "group_chats": "Yes, 2 or 3 characters, open to every member",
-        "voice": "64 character voices on Total Playa; voice calls",
+        "voice": "70 character voices on Total Playa; voice calls",
         "character_card_import": "PNG and JSON cards in V2 and V3 formats, including Janitor AI, Chub AI and SillyTavern cards"
       },
       "feature_checklist": {

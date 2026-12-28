@@ -498,6 +498,13 @@
       "description": "Memory, voice and where each one runs (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
     },
     {
+      "name": "ourdream-ai-alternative-ourdream-compared-with-kindroid-nomi-replika-and-soulkyn",
+      "path": "data/comparisons/ourdream_ai_alternative__ourdream_compared_with_kindroid_nomi_replika_and_soulkyn.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "OurDream compared with Kindroid, Nomi, Replika and Soulkyn (OurDream AI Alternatives: 7 Options Compared on Price, Memory and Pictures), checked 2026-12-14."
+    },
+    {
       "name": "ourdream-ai-alternative-match-the-reason-to-the-replacement",
       "path": "data/comparisons/ourdream_ai_alternative__match_the_reason_to_the_replacement.csv",
       "format": "csv",

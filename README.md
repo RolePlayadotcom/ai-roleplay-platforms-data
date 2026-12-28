@@ -25,7 +25,7 @@ The [RolePlaya](https://roleplaya.com/) team. RolePlaya is one of the products i
 | `datapackage.json`, `CITATION.cff` | Machine-readable description of the files and how to cite the data |
 | `data/platforms.csv` | One row per product: prices, content rules and age checks, platforms, memory and features, the source URLs for that row and the date checked |
 | `data/platforms.json` | The same facts grouped by topic, with each product's sources as title, URL and checked date |
-| `data/comparisons.json` | 66 comparison tables from the alternatives and memory guides, each with its page and checked date |
+| `data/comparisons.json` | 67 comparison tables from the alternatives and memory guides, each with its page and checked date |
 | `data/comparisons/*.csv` | The same tables, one CSV each |
 | `data/sources.csv` | Every source behind the data (355 distinct URLs), with the page that cites it and the date it was checked |
 | `app-store-checks/app_store_listings.csv` and `.json` | Daily check of whether AI chat apps removed from Apple's App Store are listed there in five countries and on Google Play, with the time of the check, a log of changes and the script that runs it. See [app-store-checks](app-store-checks/) |
